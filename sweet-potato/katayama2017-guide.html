@@ -360,5 +360,20 @@ footer p{max-width:60em;margin:0 0 8px}
   <p>작성일: 2026년 12월 8일. 함께 보기: <a href="https://claude.ai/artifact/Q8GkQ1ukrvV43f8sXih59t">1권 고구마 그림책</a>, <a href="https://claude.ai/artifact/GrbYDP7BLsRzz7AjehbJ4v">2권 고구마 육종 이해하기</a>.</p>
  </div>
 </footer>
+<script>
+{
+ const calm=matchMedia('(prefers-reduced-motion: reduce)');
+ document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[href^="#"]');
+  if(!a)return;
+  const id=decodeURIComponent(a.getAttribute('href').slice(1));
+  const t=id&&document.getElementById(id);
+  if(!t)return;
+  e.preventDefault();
+  t.scrollIntoView({behavior:calm.matches?'auto':'smooth',block:'start'});
+  if(/^https?:$/.test(location.protocol)){try{history.replaceState(null,'','#'+id)}catch(err){}}
+ });
+}
+</script>
 </body>
 </html>
