@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고구마 공부 그림책</title>
+<meta name="claude:search" content="고구마가 어떻게 자라는지 열두 장의 그림과 쉬운 글로 설명하는 그림책 페이지와, 고구마 육종과 재배를 새로 시작하는 연구자를 위한 공부 지도. 콩·수수와의 비교표, 고구마의 1년 달력, 육종 단계 흐름, 단계별 참고문헌 목록과 12주 공부 계획이 이어진다. 하늘과 흙의 단면 그림, 자주색 고구마와 노란 속살 색으로 꾸민 어린이 책 같은 화면.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning: a warm children's picture book first, then a calm study map for a researcher
+   IDEA a printed picture book about the sweet potato, each page a drawn spread with a grown-up note glued under it
+   PICTURE a cut-away field: vine, heart leaves and flower above, nodes, fine roots, pencil root and storage roots below
+   COLOUR white paper, sky blue and soil brown as full-width fields, sweet potato skin red-purple dominant, flesh yellow accent, leaf green support
+   TYPE Jua (rounded Korean display) + Noto Sans KR text
+   LAYOUT title across the sky, the cut-away full width beneath; book pages in a 3/2/1 column grid; study map as bands with tables, calendar, route and reading ladder */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#160f14);--ink:light-dark(#26161f,#f4e9ef);--muted:light-dark(#6a5560,#bfaab5);
+--line:light-dark(#eadde3,#3a2b33);--card:light-dark(#ffffff,#20171d);
+--sky:light-dark(#d6ecfb,#1b2846);--sun:light-dark(#ffc93c,#efe3a6);--cloud:light-dark(#ffffff,#2c3a5c);
+--soil:light-dark(#6e4529,#3b2618);--soiltop:light-dark(#8a5a34,#4e3321);--soilink:light-dark(#fff3e4,#f3dfc8);
+--leaf:light-dark(#3f8f3f,#5aac57);--leafd:light-dark(#2b6b2d,#3d8a3d);--stem:light-dark(#4c8a3a,#5c9c48);
+--skin:light-dark(#a32a5c,#c8487f);--skind:light-dark(#6e1a3f,#8f2a57);--skinl:light-dark(#d45f8d,#e07aa2);
+--flesh:light-dark(#f6b73c,#f2c05a);--memo:light-dark(#fff4d6,#33270f);--memoline:light-dark(#f1d68f,#5e4a1d);
+--petal:light-dark(#b98ad6,#c79ae0);--petall:light-dark(#efe2f7,#e9dcf3);--throat:light-dark(#6b2f86,#8a45a8);
+--mg:light-dark(#5b6fd6,#7d8fe6);--mgl:light-dark(#e2e7fb,#dfe4fb);
+--warm:light-dark(#ffe1cc,#4a2a1b);--cool:light-dark(#dcecff,#1d2c44);--sea:light-dark(#cfe6f7,#162238);--land:light-dark(#e7dcc0,#4a4130);
+--band:light-dark(#5b1838,#3d0f25)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--skin)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--flesh);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.sky{background:var(--sky);padding-bottom:6px}
+.sky h1{font-size:clamp(40px,7vw,72px);color:var(--skind)}
+:root[data-theme=dark] .sky h1{color:var(--flesh)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sky h1{color:var(--flesh)}}
+.lede{font-size:18px;max-width:46em;margin:12px 0 0}
+.scene{background:linear-gradient(to bottom,var(--sky) 0 39.58%,var(--soiltop) 39.58% 42.1%,var(--soil) 42.1%)}
+.scene svg{display:block;width:100%;max-width:980px;height:auto;margin:0 auto}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav.scroll a:hover{background:var(--memo)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+h2{font-size:clamp(32px,4vw,44px);margin-bottom:10px}
+.intro{color:var(--muted);max-width:44em;margin:0 0 26px}
+.book{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pg svg{display:block;width:100%;height:auto;background:var(--sky)}
+.pg .tx{padding:18px 20px 8px;flex:1}
+.pg h3{font-size:24px;margin-bottom:8px;color:var(--skind)}
+:root[data-theme=dark] .pg h3{color:var(--skinl)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pg h3{color:var(--skinl)}}
+.pg .kid{font-size:17px;margin:0}
+.memo{margin:14px 20px 0;background:var(--memo);border:1px solid var(--memoline);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.6}
+.memo b{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.pno{font-size:13px;color:var(--muted);text-align:right;padding:8px 20px 12px}
+.lb{font:500 17px "Noto Sans KR",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sky);stroke-width:4px;stroke-linejoin:round}
+.ls{font:500 17px "Noto Sans KR",sans-serif;fill:var(--soilink);paint-order:stroke;stroke:var(--soil);stroke-width:4px;stroke-linejoin:round}
+.lbig{font:500 24px "Noto Sans KR",sans-serif}
+@media(max-width:600px){.scene .lbig{font-size:30px}}
+.s-sky{fill:var(--sky)}.s-soil{fill:var(--soil)}.s-top{fill:var(--soiltop)}
+.st{stroke:var(--stem);fill:none;stroke-linecap:round}
+.rt{stroke:light-dark(#e9d2b4,#c9ad8a);fill:none;stroke-linecap:round}
+.ld{stroke:var(--ink);stroke-width:1.5;fill:none}
+.ldl{stroke:var(--soilink);stroke-width:1.5;fill:none}
+.flow circle{fill:var(--flesh);animation:down 2.4s linear infinite}
+.flow circle:nth-child(2){animation-delay:-.8s}.flow circle:nth-child(3){animation-delay:-1.6s}
+@keyframes down{from{transform:translateY(0);opacity:0}15%{opacity:1}85%{opacity:1}to{transform:translateY(64px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.flow circle{animation:none}}
+.mapband{background:var(--band);color:#fff}
+.mapband h2{font-size:clamp(34px,5vw,52px)}
+.mapband p{max-width:46em;margin:8px 0 0;font-size:17px;color:#f6e4ec}
+.sec{border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--muted);font-weight:700;border-bottom:2px solid var(--ink)}
+td:first-child{font-weight:700}
+.hl{background:var(--memo)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.cal{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}
+.crow{display:grid;grid-template-columns:11em minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line)}
+.crow:last-child{border-bottom:0}
+.clab{font-size:15px;line-height:1.35}.clab small{display:block;color:var(--muted);font-size:13px}
+.trk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));height:28px;border-radius:6px;background:repeating-linear-gradient(to right,transparent 0 calc(100%/12 - 1px),var(--line) calc(100%/12 - 1px) calc(100%/12))}
+.trk i{grid-column:var(--s)/var(--e);grid-row:1;border-radius:6px;background:var(--c,var(--skin))}
+.mh{height:auto;background:none;font-size:13px;color:var(--muted);text-align:center}
+.mh span{grid-row:1;border-radius:6px}
+.mh .now{background:var(--flesh);color:#2a1a10;font-weight:700}
+.calnote{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.route{list-style:none;margin:0;padding:0;position:relative}
+.route li{position:relative;padding:0 0 22px 58px}
+.route li::before{content:"";position:absolute;left:21px;top:34px;bottom:-4px;width:6px;background:var(--skinl);border-radius:3px}
+.route li:last-child::before{display:none}
+.route .dot{position:absolute;left:4px;top:0;width:40px;height:40px;border-radius:50%;background:var(--skin);color:#fff;font:20px Jua,sans-serif;display:grid;place-items:center}
+.route h3{font-size:23px;margin:4px 0 4px}
+.route p{margin:0}
+.route .tag{display:inline-block;margin-top:6px;font-size:13.5px;background:var(--memo);border:1px solid var(--memoline);border-radius:8px;padding:3px 9px}
+.side{display:grid;gap:18px}
+@media(min-width:861px){.side{position:sticky;top:84px}}
+.box{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card)}
+.box h3{font-size:22px;margin-bottom:8px}
+.box ol{margin:0;padding-left:1.3em}.box li{margin-bottom:8px}
+.bars{display:grid;gap:10px;margin-top:10px}
+.bar{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:15px}
+.bar .tr{height:22px;background:var(--line);border-radius:5px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--leaf);border-radius:5px}
+.bar.lo .tr i{background:var(--skin)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.src{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.step{border-radius:16px;border:1px solid var(--line);background:var(--card);overflow:hidden}
+.step header{padding:14px 16px;background:var(--c);color:#fff}
+.step header h3{font-size:22px}.step header p{margin:2px 0 0;font-size:14px;opacity:.92}
+.step ul{list-style:none;margin:0;padding:6px 16px 12px}
+.step li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55}
+.step li:last-child{border-bottom:0}
+.step li .why{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
+.step li a{overflow-wrap:anywhere}
+.star{display:inline-block;font-size:12.5px;font-weight:700;background:var(--flesh);color:#2a1a10;border-radius:6px;padding:0 6px;margin-right:4px}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 18px}
+button{font:500 16px "Noto Sans KR",sans-serif;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--skin);background:var(--skin);color:#fff;cursor:pointer}
+button:hover{background:var(--skind);border-color:var(--skind)}
+#copied{font-size:14px;color:var(--muted)}
+.plan{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.plan li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.plan .wk{font:30px/1.1 Jua,sans-serif;color:var(--skin);white-space:nowrap}
+.plan .wk small{display:block;font:13px "Noto Sans KR",sans-serif;color:var(--muted);margin-top:4px}
+.plan h3{font-size:21px;margin-bottom:4px}
+.plan p{margin:0}
+.plan .fld{display:block;margin-top:6px;font-size:14.5px;color:var(--muted)}
+footer{font-size:14px;color:var(--muted)}
+footer p{max-width:60em;margin:0 0 8px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){
+ table{font-size:13.5px}th,td{padding:8px 6px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .stack td{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;border:0;padding:3px 0}
+ .stack td::before{content:attr(data-l);color:var(--muted);font-weight:500}
+ .crow{grid-template-columns:minmax(0,1fr);gap:4px}
+ .plan li{grid-template-columns:minmax(0,1fr);gap:4px}
+ .bar{grid-template-columns:5.5em minmax(0,1fr) 2.6em}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs>
+  <linearGradient id="gT" x1="0" x2="1"><stop offset="0" style="stop-color:var(--skinl)"/><stop offset=".45" style="stop-color:var(--skin)"/><stop offset="1" style="stop-color:var(--skind)"/></linearGradient>
+  <radialGradient id="gF"><stop offset="0" style="stop-color:var(--petall)"/><stop offset=".55" style="stop-color:var(--petall)"/><stop offset="1" style="stop-color:var(--petal)"/></radialGradient>
+  <radialGradient id="gF2"><stop offset="0" style="stop-color:var(--mgl)"/><stop offset=".45" style="stop-color:var(--mgl)"/><stop offset="1" style="stop-color:var(--mg)"/></radialGradient>
+  <symbol id="tub" viewBox="-22 -64 44 128"><path d="M0 -60C14 -44 20 -16 19 12C18 38 9 54 0 60C-9 54-18 38-19 12C-20-16-14-44 0-60Z" fill="url(#gT)"/><path d="M-8-30q4 3 8 1M-12 4q5 3 10 1M-6 32q4 2 8 0" stroke="var(--skind)" stroke-width="1.6" fill="none" opacity=".7"/><path d="M-10-36C-14-12-14 14-8 36" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="leaf" viewBox="-32 -32 64 64"><path d="M0-30C14-16 28-2 26 12C24 26 10 28 0 18C-10 28-24 26-26 12C-28-2-14-16 0-30Z" fill="var(--leaf)"/><path d="M0-30C14-16 28-2 26 12C24 26 10 28 0 18Z" fill="var(--leafd)" opacity=".45"/><path d="M0 18V-24M0 2L12-8M0 2L-12-8M0 10L14 4M0 10L-14 4" stroke="#fff" stroke-opacity=".45" stroke-width="1.5" fill="none"/></symbol>
+  <symbol id="fl" viewBox="-32 -32 64 64"><circle r="28" fill="url(#gF)"/><path d="M0-28V28M-27-9L27 9M-17 23L17-23M27-9L-27 9M17 23L-17-23" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/><circle r="8" fill="var(--throat)"/></symbol>
+  <symbol id="fl2" viewBox="-32 -32 64 64"><circle r="28" fill="url(#gF2)"/><path d="M0-28V28M-27-9L27 9M-17 23L17-23M27-9L-27 9M17 23L-17-23" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/><circle r="7" fill="#fff" opacity=".9"/></symbol>
+  <symbol id="pot" viewBox="-32 -26 64 52"><ellipse rx="29" ry="22" fill="light-dark(#c99a5c,#b88a4e)"/><ellipse rx="29" ry="22" fill="none" stroke="light-dark(#8e6a3a,#6e5230)" stroke-width="2"/><circle cx="-10" cy="-6" r="2.4" fill="#7a5a30"/><circle cx="8" cy="4" r="2.4" fill="#7a5a30"/><circle cx="16" cy="-9" r="2.4" fill="#7a5a30"/></symbol>
+  <symbol id="spr" viewBox="-12 -22 24 24"><path d="M0 0V-12" stroke="var(--stem)" stroke-width="2.4"/><ellipse cx="-5" cy="-14" rx="6" ry="3.4" fill="var(--leaf)" transform="rotate(-25 -5 -14)"/><ellipse cx="5" cy="-15" rx="6" ry="3.4" fill="var(--leaf)" transform="rotate(25 5 -15)"/></symbol>
+ </defs>
+</svg>
+
+<header class="band sky">
+ <div class="wrap">
+  <h1>고구마 그림책</h1>
+  <p class="lede">초등학생에게 들려주듯 읽는 고구마 이야기 열두 장, 그리고 콩·수수 연구사가 고구마 육종과 재배로 넘어가기 위한 공부 지도입니다.</p>
+ </div>
+</header>
+
+<div class="scene" role="img" aria-label="고구마 밭 단면 그림: 땅 위에는 덩굴, 하트 모양 잎, 연보라 꽃이 있고, 땅속 마디에서 가는 뿌리, 연필뿌리, 덩이뿌리가 자란다">
+ <svg viewBox="0 0 760 480" aria-hidden="true">
+  <rect width="760" height="190" class="s-sky"/>
+  <circle cx="86" cy="76" r="38" fill="var(--sun)"/>
+  <g fill="var(--cloud)"><ellipse cx="236" cy="54" rx="44" ry="15"/><ellipse cx="262" cy="44" rx="26" ry="14"/><ellipse cx="660" cy="40" rx="40" ry="13"/></g>
+  <rect y="190" width="760" height="12" class="s-top"/>
+  <rect y="202" width="760" height="278" class="s-soil"/>
+  <g id="specks" fill="var(--soilink)" opacity=".18"></g>
+  <path class="rt" stroke-width="3" d="M188 194C150 250 110 300 58 340M192 194C172 280 156 360 150 420M150 266l-26 8M164 330l20 14M118 310l-18 22"/>
+  <path d="M190 192C186 200 180 206 178 214" class="st" stroke-width="5"/>
+  <use href="#tub" x="-27" y="-80" width="54" height="160" transform="translate(206 292) rotate(-22)"/>
+  <path d="M400 190C402 198 406 204 408 210" class="st" stroke-width="6"/>
+  <use href="#tub" x="-38" y="-114" width="76" height="228" transform="translate(412 322)"/>
+  <path d="M604 188C680 222 730 300 750 470" stroke="var(--skind)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path class="st" stroke-width="7" d="M0 190C110 176 170 196 300 186S520 174 620 186 720 180 760 176"/>
+  <g class="st" stroke-width="3.5"><path d="M70 186L70 150M150 182L150 134M260 190L262 150M340 186L340 130M470 182L470 148M540 184L540 128M660 184L660 146M730 178L730 132M420 184L430 92"/></g>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(70 130) rotate(-14)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(150 112) rotate(8)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(262 128) rotate(-6)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(340 108) rotate(10)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(470 126) rotate(-10)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(540 106) rotate(6)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(660 124) rotate(-12)"/>
+  <use href="#leaf" x="-32" y="-32" width="64" height="64" transform="translate(730 110) rotate(8)"/>
+  <use href="#fl" x="-30" y="-30" width="60" height="60" transform="translate(430 62)"/>
+  <g fill="var(--stem)"><circle cx="190" cy="190" r="6"/><circle cx="400" cy="187" r="6"/><circle cx="602" cy="186" r="6"/></g>
+  <text class="lb lbig" x="468" y="58">꽃</text>
+  <text class="lb lbig" x="578" y="98">잎</text>
+  <path class="ldl" d="M334 230L394 194"/>
+  <text class="ls lbig" x="328" y="244" text-anchor="end">마디</text>
+  <text class="ls lbig" x="462" y="400">덩이뿌리</text>
+  <text class="ls lbig" x="462" y="432">우리가 먹는 부분</text>
+  <text class="ls lbig" x="655" y="262" text-anchor="end">연필뿌리</text>
+  <text class="ls lbig" x="16" y="468">가는 뿌리</text>
+ </svg>
+</div>
+
+<nav class="scroll" aria-label="이 페이지의 부분">
+ <a href="#book">그림책</a><a href="#compare">콩·수수와 비교</a><a href="#year">고구마의 1년</a><a href="#breed">육종은 이렇게</a><a href="#read">읽을거리</a><a href="#plan">첫 12주</a>
+</nav>
+
+<main>
+<section class="band" id="book">
+ <div class="wrap">
+  <h2>그림책: 나는 고구마야</h2>
+  <p class="intro">위의 글은 아이에게 들려주는 말이고, 아래 노란 칸은 같은 내용을 연구 용어로 바꾼 메모입니다. 노란 칸의 숫자와 주장은 괄호 속 출처에서 가져왔습니다.</p>
+  <div class="book">
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect y="192" width="400" height="28" class="s-soil"/>
+     <path d="M150 64Q200 24 250 64" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+     <text class="lb" x="200" y="22" text-anchor="middle">같은 집안(고구마속)</text>
+     <path class="st" stroke-width="4" d="M20 192C60 186 90 194 120 190M110 190L112 104M60 188L58 150"/>
+     <use href="#leaf" x="-26" y="-26" width="52" height="52" transform="translate(58 134) rotate(-10)"/>
+     <use href="#leaf" x="-22" y="-22" width="44" height="44" transform="translate(150 160) rotate(14)"/>
+     <path class="st" stroke-width="3" d="M120 190C130 182 140 176 150 176"/>
+     <use href="#fl" x="-34" y="-34" width="68" height="68" transform="translate(112 84)"/>
+     <path d="M330 192V40" stroke="light-dark(#9a7b55,#7a6448)" stroke-width="4"/>
+     <path class="st" stroke-width="3" d="M330 190C350 170 312 150 330 128S350 100 330 80M330 128L296 112"/>
+     <use href="#leaf" x="-22" y="-22" width="44" height="44" transform="translate(352 150) rotate(20)"/>
+     <use href="#fl2" x="-34" y="-34" width="68" height="68" transform="translate(286 92)"/>
+     <text class="ls" x="112" y="213" text-anchor="middle">고구마 꽃</text>
+     <text class="ls" x="286" y="213" text-anchor="middle">나팔꽃</text>
+    </svg>
+    <div class="tx"><h3>나는 고구마야. 나팔꽃이랑 친척이야</h3>
+     <p class="kid">내 꽃을 본 적 있니? 나팔꽃처럼 생긴 연보라색 꽃이야. 그래서 나는 나팔꽃과 같은 집안이야. 덩굴을 길게 뻗으며 땅 위를 기어 다니고, 잎은 하트를 많이 닮았어.</p></div>
+    <div class="memo"><b>연구사 메모</b>메꽃과(Convolvulaceae) 고구마속(<i>Ipomoea</i>), 학명 <i>Ipomoea batatas</i> (L.) Lam. 나팔꽃(<i>I. nil</i>)과 같은 속이라, 꽃을 피울 때 나팔꽃을 대목으로 씁니다(10쪽). 잎 모양은 품종마다 하트형부터 깊게 갈라진 형까지 다양해서 품종을 구별하는 특성으로 씁니다.</div>
+    <div class="pno">1쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect y="90" width="400" height="130" class="s-soil"/><rect y="90" width="400" height="8" class="s-top"/>
+     <path d="M200 0V220" stroke="var(--line)" stroke-width="2" stroke-dasharray="4 6"/>
+     <path class="st" stroke-width="4" d="M100 92V40M100 60L80 46M100 52L122 38"/>
+     <g fill="var(--leaf)"><ellipse cx="74" cy="42" rx="12" ry="7"/><ellipse cx="128" cy="34" rx="12" ry="7"/><ellipse cx="100" cy="28" rx="9" ry="12"/></g>
+     <path class="st" stroke-width="4" d="M100 96C100 118 94 132 84 140"/>
+     <use href="#pot" x="-32" y="-26" width="64" height="52" transform="translate(70 150)"/>
+     <text class="ls" x="100" y="204" text-anchor="middle">감자: 줄기가 부푼 것</text>
+     <path class="st" stroke-width="5" d="M210 88C260 82 330 92 392 86"/>
+     <use href="#leaf" x="-24" y="-24" width="48" height="48" transform="translate(300 52) rotate(-6)"/>
+     <path class="st" stroke-width="3" d="M300 88V70"/>
+     <circle cx="300" cy="89" r="5" fill="var(--stem)"/>
+     <path d="M300 94C298 108 292 116 286 122" stroke="var(--skind)" stroke-width="3" fill="none"/>
+     <use href="#tub" x="-18" y="-55" width="36" height="110" transform="translate(276 150) rotate(-62)"/>
+     <path class="rt" stroke-width="2" d="M302 94C320 120 340 140 370 150M304 94C310 130 322 160 330 176"/>
+     <text class="ls" x="300" y="204" text-anchor="middle">고구마: 뿌리가 부푼 것</text>
+    </svg>
+    <div class="tx"><h3>우리가 먹는 건 뿌리야</h3>
+     <p class="kid">감자랑 나는 이름이 비슷하지만 사실 달라. 감자는 땅속 <b>줄기</b>가 뚱뚱해진 거고, 나는 <b>뿌리</b>가 뚱뚱해진 거야. 감자처럼 정해진 '눈'은 없지만, 따뜻한 곳에 두면 내 몸 여기저기서 싹이 터.</p></div>
+    <div class="memo"><b>연구사 메모</b>고구마 = 덩이뿌리(괴근, storage root 또는 tuberous root): 마디에서 나온 부정근이 비대한 것. 감자 = 덩이줄기(괴경, tuber): 땅속줄기 끝이 비대한 것. 영어 논문에서 고구마는 tuber가 아니라 storage root로 씁니다. 덩이뿌리에서 부정아(싹)가 나오기 때문에 씨고구마로 묘를 기를 수 있습니다.</div>
+    <div class="pno">2쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect width="400" height="220" fill="var(--sea)"/>
+     <path d="M20 100C30 70 70 64 96 80C120 96 118 130 104 160C92 186 60 206 40 196C22 186 30 150 22 130Z" fill="var(--land)"/>
+     <use href="#tub" x="-12" y="-36" width="24" height="72" transform="translate(66 134) rotate(-30)"/>
+     <path d="M346 0H400V120C384 120 372 108 364 96C352 80 344 60 346 0Z" fill="var(--land)"/>
+     <ellipse cx="320" cy="132" rx="16" ry="9" fill="var(--land)"/>
+     <path d="M106 108C150 10 262 14 314 120" stroke="var(--skin)" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+     <path d="M326 124L360 96" stroke="var(--skin)" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+     <path d="M354 92l10-2-2 10" stroke="var(--skin)" stroke-width="3" fill="none"/>
+     <g transform="translate(206 44)"><path d="M-20 4H20L13 14H-13Z" fill="var(--skind)"/><path d="M0 4V-22L14 0Z" fill="#fff"/><path d="M-2 4V-18L-14 0Z" fill="#fff" opacity=".8"/></g>
+     <text class="lb" x="66" y="212" text-anchor="middle" style="stroke:var(--sea)">중남미(고향)</text>
+     <text class="lb" x="320" y="164" text-anchor="middle" style="stroke:var(--sea)">대마도</text>
+     <text class="lb" x="396" y="30" text-anchor="end" style="stroke:var(--land)">부산</text>
+     <text class="lb" x="396" y="52" text-anchor="end" style="stroke:var(--land)">1763</text>
+    </svg>
+    <div class="tx"><h3>나는 아주 먼 곳에서 왔어</h3>
+     <p class="kid">내 고향은 지구 반대편 중남미야. 배를 타고 아시아로 건너왔고, 우리나라에는 1763년에 조엄이라는 선비가 일본 대마도에서 씨고구마를 구해 부산으로 보내면서 널리 퍼지기 시작했대.</p></div>
+    <div class="memo"><b>연구사 메모</b>원산지는 중남미이며, 여러 번 독립적으로 생겨났다는 견해가 있습니다(Roullier 외 2013; Muñoz-Rodríguez 외 2018). 1763년 통신사 정사 조엄의 도입이 통설이지만, 그보다 이른 시기에 알려졌다는 견해도 있습니다(한국민족문화대백과사전).</div>
+    <div class="pno">3쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect x="30" y="128" width="230" height="78" rx="6" class="s-soil"/>
+     <rect x="30" y="128" width="230" height="8" class="s-top"/>
+     <use href="#tub" x="-20" y="-82" width="40" height="164" transform="translate(146 162) rotate(90)"/>
+     <g class="st" stroke-width="3"><path d="M90 150C88 120 84 96 86 70M130 148C132 110 128 84 130 56M170 148C168 116 174 92 172 66M210 150C212 124 208 104 210 84"/></g>
+     <use href="#leaf" x="-17" y="-17" width="34" height="34" transform="translate(86 60) rotate(-12)"/>
+     <use href="#leaf" x="-17" y="-17" width="34" height="34" transform="translate(130 46) rotate(8)"/>
+     <use href="#leaf" x="-17" y="-17" width="34" height="34" transform="translate(172 56) rotate(-6)"/>
+     <use href="#leaf" x="-17" y="-17" width="34" height="34" transform="translate(210 74) rotate(10)"/>
+     <use href="#leaf" x="-13" y="-13" width="26" height="26" transform="translate(98 100) rotate(40)"/>
+     <use href="#leaf" x="-13" y="-13" width="26" height="26" transform="translate(160 104) rotate(-40)"/>
+     <text class="ls" x="146" y="198" text-anchor="middle">씨고구마</text>
+     <path class="st" stroke-width="3.5" d="M276 150L384 138"/>
+     <use href="#leaf" x="-14" y="-14" width="28" height="28" transform="translate(300 134) rotate(-20)"/>
+     <use href="#leaf" x="-14" y="-14" width="28" height="28" transform="translate(336 128) rotate(15)"/>
+     <use href="#leaf" x="-16" y="-16" width="32" height="32" transform="translate(378 122) rotate(60)"/>
+     <path d="M276 172V178H384V172" stroke="var(--ink)" stroke-width="1.5" fill="none"/>
+     <text class="lb" x="330" y="200" text-anchor="middle">순(묘) 약 30cm</text>
+     <g transform="translate(240 92) rotate(-30)" stroke="var(--ink)" stroke-width="2.4" fill="none"><circle cx="-14" cy="10" r="6"/><circle cx="-14" cy="-10" r="6"/><path d="M-9 7L18-6M-9-7L18 6"/></g>
+    </svg>
+    <div class="tx"><h3>나는 씨앗 대신 '순'으로 태어나</h3>
+     <p class="kid">봄이 오기 전에 농부는 씨고구마를 따뜻한 흙에 눕혀 묻어. 그러면 몸 여기저기서 싹이 올라와. 싹이 30cm쯤 자라면 가위로 잘라 밭에 심어. 잘라 심은 순은 엄마 고구마와 유전자가 똑같은 쌍둥이야.</p></div>
+    <div class="memo"><b>연구사 메모</b>영양번식(클론). 씨고구마(종서)에서 자란 줄기를 잘라 묘(삽수, slip)로 씁니다. 표준묘는 약 30cm이고(전북농업기술원 시험), 먼저 자란 것부터 3~4회 나눠 잘라 심습니다(농사로). 바이러스가 묘를 통해 대물림되므로 생장점 배양 무병묘를 쓰며, 무병묘가 일반묘보다 수량이 6~26% 많았습니다(농촌진흥청 매뉴얼 2011).</div>
+    <div class="pno">4쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect y="100" width="400" height="120" class="s-soil"/><rect y="100" width="400" height="8" class="s-top"/>
+     <use href="#leaf" x="-24" y="-24" width="48" height="48" transform="translate(52 52) rotate(-10)"/>
+     <use href="#leaf" x="-20" y="-20" width="40" height="40" transform="translate(96 66) rotate(14)"/>
+     <path class="st" stroke-width="5" d="M56 76C70 96 84 108 110 122S260 132 340 134"/>
+     <g class="rt" stroke-width="2.4"><path d="M140 126l-10 30M140 126l8 34M200 130l-12 28M200 130l4 40M200 130l18 26M260 132l-6 34M260 132l16 22M320 134l-4 30M320 134l14 18"/></g>
+     <g fill="var(--flesh)" stroke="var(--soil)" stroke-width="2"><circle cx="140" cy="126" r="6"/><circle cx="200" cy="130" r="6"/><circle cx="260" cy="132" r="6"/><circle cx="320" cy="134" r="6"/></g>
+     <text class="ls" x="200" y="204" text-anchor="middle">흙에 묻힌 마디마다 뿌리</text>
+     <rect x="272" y="22" width="110" height="52" rx="8" fill="var(--card)" stroke="var(--skin)" stroke-width="2"/>
+     <rect x="272" y="22" width="110" height="14" rx="6" fill="var(--skin)"/>
+     <text x="327" y="62" text-anchor="middle" style="font:500 17px 'Noto Sans KR',sans-serif;fill:var(--ink)">심고 5~7일</text>
+    </svg>
+    <div class="tx"><h3>땅에 묻힌 마디에서 뿌리가 나와</h3>
+     <p class="kid">순을 밭에 눕혀 심으면 흙에 묻힌 마디마다 뿌리가 쏙쏙 나와. 신기하게도 나중의 고구마는 대부분, 심고 첫 일주일 안에 나온 뿌리에서 생겨. 그래서 심은 직후의 흙 상태가 아주 중요해.</p></div>
+    <div class="memo"><b>연구사 메모</b>부정근(adventitious root). 정식 60~65일째 덩이뿌리의 86~89%가 정식 5~7일째 이미 있던 부정근에서 유래했고, 형성층 발달은 19~21일경 관찰됐습니다(Villordon 외 2009, 'Beauregard'·'Georgia Jet'). 즉 활착 초기 환경이 착서 수(달리는 고구마 수)를 좌우합니다.</div>
+    <div class="pno">5쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect width="400" height="60" class="s-sky"/>
+     <rect y="60" width="400" height="160" class="s-soil"/><rect y="60" width="400" height="7" class="s-top"/>
+     <path class="st" stroke-width="5" d="M0 58C100 52 250 62 400 54"/>
+     <use href="#leaf" x="-20" y="-20" width="40" height="40" transform="translate(120 32) rotate(-8)"/>
+     <use href="#leaf" x="-20" y="-20" width="40" height="40" transform="translate(250 30) rotate(10)"/>
+     <circle cx="170" cy="60" r="6" fill="var(--stem)"/>
+     <path class="rt" stroke-width="2.6" d="M168 66C120 100 90 140 50 190M124 98l-18-6M98 134l-6 18M80 160l-18-4"/>
+     <path d="M170 66C174 120 166 160 172 212" stroke="var(--skind)" stroke-width="7" fill="none" stroke-linecap="round"/>
+     <path d="M172 66C196 72 222 74 244 72" stroke="var(--skind)" stroke-width="3" fill="none"/>
+     <use href="#tub" x="-25" y="-72" width="50" height="144" transform="translate(280 134) rotate(-22)"/>
+     <text class="ls" x="16" y="100">가는 뿌리</text>
+     <text class="ls" x="160" y="200" text-anchor="end">연필뿌리</text>
+     <text class="ls" x="334" y="148">덩이</text>
+     <text class="ls" x="334" y="170">뿌리</text>
+    </svg>
+    <div class="tx"><h3>뿌리는 세 갈래 길 중 하나를 가</h3>
+     <p class="kid">마디에서 나온 뿌리는 셋 중 하나가 돼. 물을 빨아들이는 가는 뿌리, 길고 딱딱한 연필 뿌리, 그리고 통통한 고구마! 뿌리 속이 나무처럼 딱딱해지면 고구마가 못 되고, 말랑한 채로 녹말을 쌓으면 고구마가 돼.</p></div>
+    <div class="memo"><b>연구사 메모</b>섬유근(fibrous root), 연필뿌리(pencil root), 덩이뿌리(storage root). 덩이뿌리가 될 뿌리는 형성 초기에 리그닌(목질) 합성 유전자가 줄고 녹말 합성 유전자가 늘어납니다(Firon 외 2013). 지베렐린은 목질화를 촉진해 덩이뿌리 형성을 줄입니다(Singh 외 2019). 호르몬 조절 전반은 Mathura 외(2023) 리뷰.</div>
+    <div class="pno">6쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect y="112" width="400" height="108" class="s-soil"/><rect y="112" width="400" height="8" class="s-top"/>
+     <circle cx="46" cy="40" r="24" fill="var(--sun)"/>
+     <g stroke="var(--sun)" stroke-width="3" stroke-linecap="round"><path d="M80 40h12M46 4v-0M72 16l8-8M72 64l8 8M46 76v10"/></g>
+     <path class="st" stroke-width="5" d="M0 110C120 104 280 114 400 106"/>
+     <path class="st" stroke-width="3.5" d="M200 108V84"/>
+     <use href="#leaf" x="-44" y="-44" width="88" height="88" transform="translate(200 50)"/>
+     <path d="M200 112C200 124 204 132 210 138" stroke="var(--skind)" stroke-width="3" fill="none"/>
+     <use href="#tub" x="-22" y="-84" width="44" height="168" transform="translate(222 166) rotate(-86)"/>
+     <g class="flow"><circle cx="200" cy="78" r="4.5"/><circle cx="200" cy="78" r="4.5"/><circle cx="200" cy="78" r="4.5"/></g>
+     <text class="lb" x="252" y="44">잎 = 당 공장</text>
+     <text class="ls" x="222" y="210" text-anchor="middle">고구마 = 녹말 창고</text>
+    </svg>
+    <div class="tx"><h3>잎은 공장, 고구마는 창고</h3>
+     <p class="kid">잎은 햇빛으로 당을 만드는 공장이야. 만든 당은 줄기를 타고 내려가 고구마 창고에 녹말로 차곡차곡 쌓여. 그런데 거름(질소)을 너무 많이 주면 공장만 자꾸 넓히느라 창고가 작아져. 덩굴만 무성하고 고구마는 작게 달리는 거지.</p></div>
+    <div class="memo"><b>연구사 메모</b>소스(잎)와 싱크(덩이뿌리)의 관계. 질소가 많으면 지상부가 과번무하고 덩이뿌리 비대가 늦어집니다. 칼리(K)는 동화산물이 뿌리로 옮겨 가고 비대하는 데 중요한 양분입니다. 생리 전반은 Ravi &amp; Indira(1999) 리뷰가 교과서 역할을 합니다.</div>
+    <div class="pno">7쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect y="140" width="400" height="80" class="s-soil"/>
+     <g fill="var(--soiltop)"><ellipse cx="40" cy="142" rx="44" ry="16"/><ellipse cx="140" cy="142" rx="44" ry="16"/></g>
+     <g stroke="var(--ink)" stroke-width="2" fill="none" stroke-linecap="round"><path d="M300 30v20M290 40h20M293 33l14 14M307 33l-14 14"/><path d="M360 64v14M353 71h14M355 66l10 10M365 66l-10 10"/></g>
+     <rect x="70" y="30" width="18" height="78" rx="9" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/>
+     <circle cx="79" cy="112" r="13" fill="#4a7fd6" stroke="var(--ink)" stroke-width="2"/>
+     <rect x="75" y="78" width="10" height="32" fill="#4a7fd6"/>
+     <path d="M62 78h-8" stroke="var(--skin)" stroke-width="3"/>
+     <text class="lb" x="98" y="84">9℃ 아래는 싫어</text>
+     <path d="M232 150h110l-10 52h-90Z" fill="light-dark(#c79a5e,#8a6a40)" stroke="light-dark(#8e6a3a,#5e4728)" stroke-width="2"/>
+     <path d="M240 168h94M244 186h86" stroke="light-dark(#8e6a3a,#5e4728)" stroke-width="2"/>
+     <use href="#tub" x="-14" y="-44" width="28" height="88" transform="translate(262 142) rotate(70)"/>
+     <use href="#tub" x="-14" y="-44" width="28" height="88" transform="translate(302 136) rotate(-75)"/>
+     <use href="#tub" x="-12" y="-38" width="24" height="76" transform="translate(286 124) rotate(85)"/>
+     <text class="lb" x="320" y="100" text-anchor="middle">첫서리 전에 캐기</text>
+    </svg>
+    <div class="tx"><h3>서리가 오기 전에 캐야 해</h3>
+     <p class="kid">봄에 심은 고구마는 여름 내내 굵어져. 가을이 되면 서리가 내리기 전에 캐야 해. 나는 추위를 많이 타서, 차가운 기온에 오래 있으면 속이 상해서 오래 보관할 수 없어.</p></div>
+    <div class="memo"><b>연구사 메모</b>아주심기는 4월 중순~6월 중순, 정식 후 50~60일이 지나면 덩이뿌리가 눈에 띄게 굵어집니다(농사로). 9℃ 이하 저온에 노출되면 저장성이 떨어지므로 첫서리 전에 수확합니다. 재배 기간도 수량을 바꿉니다: '소담미'는 130일에서 150일로 늘리면 50g 이상 수량이 26% 늘었습니다(농촌진흥청).</div>
+    <div class="pno">8쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect width="400" height="220" fill="var(--card)"/>
+     <rect x="14" y="14" width="180" height="192" rx="12" fill="var(--warm)" stroke="light-dark(#f0a878,#8a4a2a)" stroke-width="2"/>
+     <rect x="206" y="14" width="180" height="192" rx="12" fill="var(--cool)" stroke="light-dark(#8ab8ea,#3a5a8a)" stroke-width="2"/>
+     <text x="104" y="42" text-anchor="middle" style="font:20px Jua,sans-serif;fill:var(--ink)">찜질방(큐어링)</text>
+     <text x="296" y="42" text-anchor="middle" style="font:20px Jua,sans-serif;fill:var(--ink)">서늘한 방(저장)</text>
+     <g style="font:500 16px 'Noto Sans KR',sans-serif;fill:var(--ink)" text-anchor="middle"><text x="104" y="72">30~33℃</text><text x="104" y="94">습도 90~95%</text><text x="104" y="116">3~5일</text><text x="296" y="72">12~15℃</text><text x="296" y="94">습도 85~90%</text></g>
+     <g fill="light-dark(#c79a5e,#8a6a40)"><rect x="44" y="166" width="120" height="30" rx="4"/><rect x="236" y="166" width="120" height="30" rx="4"/></g>
+     <use href="#tub" x="-12" y="-38" width="24" height="76" transform="translate(84 156) rotate(80)"/>
+     <use href="#tub" x="-12" y="-38" width="24" height="76" transform="translate(126 152) rotate(-82)"/>
+     <use href="#tub" x="-12" y="-38" width="24" height="76" transform="translate(276 156) rotate(80)"/>
+     <use href="#tub" x="-12" y="-38" width="24" height="76" transform="translate(318 152) rotate(-82)"/>
+    </svg>
+    <div class="tx"><h3>찜질방에서 쉬고, 서늘한 방에서 겨울잠</h3>
+     <p class="kid">캘 때 생긴 상처는 병균이 들어오는 문이야. 그래서 캔 고구마는 먼저 덥고 습한 찜질방에서 며칠 쉬면서 상처에 새 껍질을 만들어. 그다음엔 너무 춥지도 덥지도 않은 방에서 겨울을 나. 너무 추우면 상하고, 너무 따뜻하면 싹이 나.</p></div>
+    <div class="memo"><b>연구사 메모</b>큐어링(curing): 수확 후 1주일 안에 30~33℃, 상대습도 90~95%에서 3~5일. 저장: 12~15℃, 상대습도 85~90%(농촌진흥청 자료; 자료에 따라 큐어링 32~35℃로 안내하기도 함). 큐어링은 부패율과 감모율을 낮춥니다.</div>
+    <div class="pno">9쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect y="172" width="400" height="48" class="s-soil"/>
+     <path d="M130 172V114" stroke="light-dark(#6a7d3a,#7d9248)" stroke-width="6" stroke-linecap="round"/>
+     <path class="st" stroke-width="5" d="M130 106C128 80 120 64 112 50M128 84C150 74 170 64 184 56"/>
+     <rect x="122" y="104" width="16" height="12" rx="2" fill="var(--flesh)"/>
+     <use href="#leaf" x="-22" y="-22" width="44" height="44" transform="translate(88 92) rotate(-30)"/>
+     <use href="#leaf" x="-18" y="-18" width="36" height="36" transform="translate(96 46) rotate(-20)"/>
+     <use href="#fl" x="-22" y="-22" width="44" height="44" transform="translate(116 30)"/>
+     <use href="#fl" x="-22" y="-22" width="44" height="44" transform="translate(194 46)"/>
+     <text class="lb" x="150" y="106">고구마 줄기(접수)</text>
+     <text class="lb" x="150" y="150">나팔꽃 뿌리(대목)</text>
+     <path d="M346 30a26 26 0 1 0 22 40a20 20 0 1 1-22-40Z" fill="var(--sun)"/>
+     <text class="lb" x="344" y="106" text-anchor="middle">짧은 낮</text>
+    </svg>
+    <div class="tx"><h3>나는 꽃을 잘 안 피워</h3>
+     <p class="kid">우리나라처럼 여름 낮이 긴 곳에서는 나는 꽃을 잘 안 피워. 그런데 새 품종을 만들려면 꽃이 피어야 엄마·아빠를 섞을 수 있잖아? 그래서 과학자들은 친척인 나팔꽃 뿌리에 내 줄기를 붙여(접목) 꽃을 피워. 또 나는 내 꽃가루로는 씨앗을 잘 못 만들어서, 짝이 맞는 다른 고구마가 꼭 있어야 해.</p></div>
+    <div class="memo"><b>연구사 메모</b>단일 조건에서 개화가 촉진되나 온대에서는 잘 피지 않습니다. 국내 육성 33품종 조사에서 자근(제 뿌리)으로는 거의 안 피던 품종이 나팔꽃 대목에 접목하면 모두 개화했고, 인위적 10시간 단일보다 겨울 자연단일에서 개화가 더 좋았습니다(한국작물학회지 2009). 자가불화합성과 교잡불화합군이 있어 교배 전에 군을 확인합니다(Katayama 외 2017).</div>
+    <div class="pno">10쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect width="400" height="220" fill="var(--card)"/>
+     <g id="sprouts"></g>
+     <path d="M30 50H370L224 172H176Z" fill="var(--sky)" stroke="var(--line)" stroke-width="2"/>
+     <g stroke="#fff" stroke-width="1.5">
+      <ellipse cx="96" cy="72" rx="12" ry="7" fill="#a32a5c" transform="rotate(-15 96 72)"/><ellipse cx="126" cy="76" rx="10" ry="6" fill="#e58a2e" transform="rotate(20 126 76)"/><ellipse cx="156" cy="70" rx="13" ry="7" fill="#efe0c0" transform="rotate(-5 156 70)"/><ellipse cx="186" cy="76" rx="11" ry="7" fill="#6b2f86" transform="rotate(25 186 76)"/><ellipse cx="216" cy="70" rx="12" ry="6" fill="#c8487f" transform="rotate(-20 216 70)"/><ellipse cx="246" cy="76" rx="10" ry="7" fill="#f6b73c" transform="rotate(10 246 76)"/><ellipse cx="276" cy="70" rx="12" ry="7" fill="#8e5a3a" transform="rotate(-10 276 70)"/><ellipse cx="306" cy="76" rx="11" ry="6" fill="#a32a5c" transform="rotate(18 306 76)"/>
+      <ellipse cx="150" cy="108" rx="13" ry="7" fill="#a32a5c" transform="rotate(10 150 108)"/><ellipse cx="184" cy="112" rx="12" ry="7" fill="#6b2f86"/><ellipse cx="218" cy="108" rx="13" ry="7" fill="#e58a2e" transform="rotate(-12 218 108)"/><ellipse cx="250" cy="112" rx="11" ry="7" fill="#c8487f" transform="rotate(8 250 112)"/>
+      <ellipse cx="186" cy="142" rx="13" ry="7" fill="#a32a5c" transform="rotate(-8 186 142)"/><ellipse cx="216" cy="142" rx="12" ry="7" fill="#f6b73c" transform="rotate(12 216 142)"/>
+     </g>
+     <use href="#tub" x="-16" y="-48" width="32" height="96" transform="translate(200 196) rotate(90)"/>
+     <path d="M262 186l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z" fill="var(--flesh)" stroke="var(--ink)" stroke-width="1"/>
+     <text class="lb" x="10" y="24" style="stroke:var(--card)">씨앗</text>
+     <text class="lb" x="12" y="80" style="stroke:var(--card)">실생</text>
+     <text class="lb" x="12" y="116" style="stroke:var(--card)">계통</text>
+     <text class="lb" x="392" y="134" text-anchor="end" style="stroke:var(--card)">여러 해,</text>
+     <text class="lb" x="392" y="156" text-anchor="end" style="stroke:var(--card)">여러 곳</text>
+     <text class="lb" x="284" y="208" style="stroke:var(--card)">새 품종</text>
+    </svg>
+    <div class="tx"><h3>새 고구마 품종은 이렇게 태어나</h3>
+     <p class="kid">꽃가루를 옮겨 맺힌 씨앗을 심으면, 싹 하나하나가 모두 다른 고구마가 돼. 형제인데도 색도 맛도 크기도 제각각이야. 그중 맛있고 많이 달리고 병에 강한 것을 골라 순으로 늘리고, 여러 해 여러 곳에 심어 봐. 끝까지 남은 하나가 새 품종이야.</p></div>
+    <div class="memo"><b>연구사 메모</b>고구마는 이형접합성이 높은 타식성 6배체라 교배 첫 세대(실생)부터 모두 다르게 분리됩니다. 고른 개체는 영양번식으로 곧바로 고정되므로, 콩처럼 세대를 진전시키지 않고 실생 선발 → 계통 선발 → 생산력검정 → 지역적응시험으로 갑니다. 예: '모닝퍼플'은 신천미×Hi-dry 교배 뒤 2005~2006년 실생·계통 선발을 거쳤습니다. 진율미(밤), 호풍미(호박), 소담미(꿀), 단자미(자색)는 농촌진흥청 육성 품종입니다.</div>
+    <div class="pno">11쪽</div>
+   </article>
+
+   <article class="pg">
+    <svg viewBox="0 0 400 220" aria-hidden="true">
+     <rect width="400" height="220" fill="var(--card)"/>
+     <g id="chromo"></g>
+     <text class="lb" x="146" y="208" text-anchor="middle" style="stroke:var(--card)">15종류 × 6벌 = 90개</text>
+     <rect x="300" y="52" width="70" height="34" rx="17" fill="light-dark(#9fd3a8,#4c8a58)" stroke="var(--ink)" stroke-width="2"/>
+     <g stroke="var(--ink)" stroke-width="2" fill="none"><path d="M370 69c8-6 14 6 22 0"/><path d="M300 64c-6-4-10 2-14-2M300 76c-6 4-10-2-14 2"/></g>
+     <path d="M298 120c10-8 20 8 30 0s20 8 30 0" stroke="var(--skin)" stroke-width="3" fill="none"/>
+     <path d="M334 90v20" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 3"/>
+     <text class="lb" x="334" y="152" text-anchor="middle" style="stroke:var(--card)">세균이 남긴</text>
+     <text class="lb" x="334" y="174" text-anchor="middle" style="stroke:var(--card)">유전자 조각</text>
+    </svg>
+    <div class="tx"><h3>내 몸속 비밀 두 가지</h3>
+     <p class="kid">첫째, 내 세포 속 염색체는 90개야. 비슷한 것끼리 여섯 벌씩, 열다섯 종류가 있어. 그래서 유전 공부가 콩보다 훨씬 복잡해. 둘째, 아주 옛날 흙 속 세균이 내 몸에 유전자 조각을 남겼어. 사람이 넣은 게 아니라 자연이 만든 유전자 변형 작물인 셈이야.</p></div>
+    <div class="memo"><b>연구사 메모</b>2n=6x=90(x=15)의 6배체. 기원은 동질배수설(Roullier 외 2013)과 부분 이질배수(B1B1B2B2B2B2) 견해(Yang 외 2017)가 함께 논의됩니다. 6배체 유전 분석은 Mollinari 외(2020), 2배체 근연종 <i>I. trifida</i>·<i>I. triloba</i> 유전체는 Wu 외(2018). 재배 고구마 유전체에는 아그로박테리움 T-DNA가 들어 있고 발현됩니다(Kyndt 외 2015).</div>
+    <div class="pno">12쪽</div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band mapband">
+ <div class="wrap">
+  <h2>연구사를 위한 공부 지도</h2>
+  <p>그림책 내용을 콩·수수에서 이미 아는 것에 붙이고, 1년 일정과 육종 단계를 본 다음, 읽을거리를 네 계단으로 올라가는 순서입니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="compare">
+ <div class="wrap">
+  <h2>콩·수수와 비교하면</h2>
+  <p class="intro">가장 크게 다른 줄은 노란색입니다. 고구마는 씨앗이 아니라 몸(클론)으로 품종을 잇기 때문에 육종 순서와 종자 관리가 모두 달라집니다.</p>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>항목</th><th>콩</th><th>수수</th><th>고구마</th></tr></thead>
+   <tbody>
+    <tr><td>수확 부위</td><td>종실(씨앗)</td><td>종실</td><td>덩이뿌리</td></tr>
+    <tr class="hl"><td>번식</td><td>종자</td><td>종자</td><td>영양번식(씨고구마, 순)</td></tr>
+    <tr><td>수분 방식</td><td>자가수분</td><td>주로 자가수분, 일부 타가수분</td><td>타가수분, 자가불화합성</td></tr>
+    <tr><td>염색체</td><td>2n=40</td><td>2n=20</td><td>2n=6x=90 (6배체)</td></tr>
+    <tr class="hl"><td>품종 고정</td><td>여러 세대 자식시켜 고정</td><td>자식계통, F1 잡종 품종도 있음</td><td>좋은 실생 한 개체를 클론으로 바로 고정</td></tr>
+    <tr><td>개화</td><td>단일식물</td><td>대부분 단일식물</td><td>단일에서 개화, 우리나라에서는 잘 안 핌</td></tr>
+    <tr class="hl"><td>씨(묘) 관리의 고민</td><td>종자 순도, 발아</td><td>종자 순도</td><td>바이러스 누적, 무병묘 생산</td></tr>
+    <tr><td>연구 단위</td><td>개체·계통</td><td>개체·계통</td><td>클론(영양계)</td></tr>
+   </tbody>
+  </table>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="year">
+ <div class="wrap">
+  <h2>고구마의 1년</h2>
+  <p class="intro">대략적인 흐름입니다. 지역, 품종, 작형(조기·보통·만기 재배)에 따라 달라지니 소속 기관의 표준 재배 일정을 기준으로 삼으세요. 노란 칸이 이번 달입니다.</p>
+  <div class="cal">
+   <div class="crow"><span class="clab">월</span><div class="trk mh" id="months"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div></div>
+   <div class="crow"><span class="clab">씨고구마·수확물 저장<small>12~15℃, 습도 85~90%</small></span><div class="trk"><i style="--s:1;--e:4;--c:var(--skind)"></i><i style="--s:10;--e:13;--c:var(--skind)"></i></div></div>
+   <div class="crow"><span class="clab">육묘<small>씨고구마 묻기, 순 기르기</small></span><div class="trk"><i style="--s:3;--e:6;--c:var(--leafd)"></i></div></div>
+   <div class="crow"><span class="clab">아주심기<small>4월 중순~6월 중순</small></span><div class="trk"><i style="--s:4;--e:7;--c:var(--leaf)"></i></div></div>
+   <div class="crow"><span class="clab">덩이뿌리 비대<small>정식 50~60일부터 눈에 띄게</small></span><div class="trk"><i style="--s:6;--e:10;--c:var(--skin)"></i></div></div>
+   <div class="crow"><span class="clab">수확·큐어링<small>첫서리 전, 수확 1주 안에 큐어링</small></span><div class="trk"><i style="--s:9;--e:11;--c:var(--flesh)"></i></div></div>
+   <div class="crow"><span class="clab">온실 개화·교배<small>겨울 자연단일에서 개화가 잘 됨, 실제 일정은 기관 확인</small></span><div class="trk"><i style="--s:11;--e:13;--c:var(--petal)"></i><i style="--s:1;--e:3;--c:var(--petal)"></i></div></div>
+  </div>
+  <p class="calnote">근거: 아주심기 시기와 비대 시점은 농사로, 저장·큐어링 조건은 농촌진흥청 자료, 겨울 개화는 한국작물학회지(2009). 육묘와 교배 막대는 일반적인 흐름을 표시한 것입니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="breed">
+ <div class="wrap">
+  <h2>고구마 육종은 이렇게</h2>
+  <p class="intro">단계 이름과 걸리는 해 수는 기관마다 다릅니다. 처음에는 순서와 각 단계에서 무엇을 보는지만 잡으면 충분합니다.</p>
+  <div class="two">
+   <ol class="route">
+    <li><span class="dot">1</span><h3>부모 고르기</h3><p>목표(밤·호박·꿀·자색 같은 식미, 병 저항성, 조기 비대)를 정하고, 그 형질을 가진 품종과 유전자원을 고릅니다. 짝이 맞는지(교잡불화합군)를 미리 확인합니다.</p><span class="tag">유전자원: 농업유전자원센터 IT 번호 자원</span></li>
+    <li><span class="dot">2</span><h3>꽃 피우기</h3><p>나팔꽃 대목에 접목하고 단일 조건(겨울 자연단일)에서 개화를 유도합니다.</p><span class="tag">한국작물학회지 2009, Katayama 외 2017</span></li>
+    <li><span class="dot">3</span><h3>교배</h3><p>원하는 짝끼리 손으로 꽃가루를 옮기는 인공교배, 또는 여러 부모를 한곳에 모아 곤충이 섞게 하는 집단교배(polycross)를 합니다.</p><span class="tag">교배 전략: Mwanga 외 2017</span></li>
+    <li><span class="dot">4</span><h3>실생 기르기</h3><p>씨껍질이 단단해 상처를 내는 등 처리 후 파종합니다. 싹 하나하나가 모두 새로운 유전형입니다.</p></li>
+    <li><span class="dot">5</span><h3>실생·계통 선발</h3><p>첫해는 반복 없이 한 포기씩 보고 고르고, 고른 것은 순으로 늘려 이듬해 여러 포기 계통으로 봅니다. 해마다 개수는 줄이고 포기 수와 반복은 늘립니다.</p></li>
+    <li><span class="dot">6</span><h3>생산력검정, 지역적응시험</h3><p>난괴법 반복 시험으로 수량과 품질을 표준 품종과 비교하고, 여러 지역·여러 해에 심어 환경과의 상호작용(G×E)을 봅니다.</p><span class="tag">R 분석: 난괴법 분산분석, 다환경 분석</span></li>
+    <li><span class="dot">7</span><h3>품종 등록과 보급</h3><p>품종보호 출원(국립종자원)을 하고, 무병묘를 만들어 씨고구마와 묘로 보급합니다.</p></li>
+   </ol>
+   <div class="side">
+    <div class="box">
+     <h3>콩·수수 육종과 가장 다른 점</h3>
+     <ol>
+      <li><b>세대 진전이 없습니다.</b> F2~F6처럼 자식시키며 고정하지 않고, 첫 세대에서 고른 한 개체가 곧 품종 후보입니다.</li>
+      <li><b>꽃 피우기부터 기술입니다.</b> 접목, 단일, 짝 맞추기를 거쳐야 교배를 시작할 수 있습니다.</li>
+      <li><b>품종을 '건강하게' 이어 가야 합니다.</b> 바이러스가 묘로 쌓이므로 무병묘 생산과 계통 유지가 육종의 일부입니다.</li>
+     </ol>
+    </div>
+    <div class="box">
+     <h3>수량은 유전력이 낮아 여러 해·여러 곳 시험이 필요합니다</h3>
+     <div class="bars">
+      <div class="bar"><span>β-카로틴</span><span class="tr"><i style="width:90%"></i></span><b>0.90</b></div>
+      <div class="bar"><span>전분</span><span class="tr"><i style="width:70%"></i></span><b>0.70</b></div>
+      <div class="bar"><span>건물률</span><span class="tr"><i style="width:68%"></i></span><b>0.68</b></div>
+      <div class="bar lo"><span>수량</span><span class="tr"><i style="width:24%"></i></span><b>0.24</b></div>
+     </div>
+     <p class="src">넓은 의미 유전력(H²). 우간다 'New Kawogo'×'Beauregard' 287개체, 2작기 3지역 시험(Yada 외 2017). 같은 집단에서 β-카로틴은 전분과 r=−0.93, 건물률과 r=−0.59의 음의 상관을 보였습니다. 한 집단의 값이라 일반화에는 주의가 필요합니다.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="read">
+ <div class="wrap">
+  <h2>읽을거리: 네 계단</h2>
+  <p class="intro">왼쪽 계단부터 올라가세요. <span class="star">먼저</span> 표시가 각 계단에서 가장 먼저 읽을 자료입니다. 논문 서지는 PubMed와 각 학회지에서 확인했고, 책·장(chapter)은 도서관이나 기관 구독으로 보는 경우가 많습니다.</p>
+  <div class="toolbar"><button type="button" id="copyRefs">참고문헌 목록 복사</button><span id="copied" aria-live="polite"></span></div>
+  <div class="ladder" id="refs">
+   <div class="step" style="--c:var(--leafd)"><header><h3>1계단: 한국어 기초</h3><p>재배 용어와 국내 현황 익히기</p></header>
+    <ul>
+     <li><span class="star">먼저</span>농촌진흥청(2011). 고구마 농업소득 향상 매뉴얼(건전묘, 무병묘, 병해충). 농사로. <a href="https://www.nongsaro.go.kr/cms_contents/937/100166_MF_ATTACH_01.pdf">PDF</a><span class="why">재배 전 과정을 한국어로 한 번에 훑기. 2011년 자료라 품종 정보는 오래됨.</span></li>
+     <li>농촌진흥청 농사로, 고구마 이달의 농업기술(본밭 관리, 수확 후 관리). <a href="https://www.nongsaro.go.kr/">nongsaro.go.kr</a><span class="why">아주심기, 김매기, 큐어링·저장 기준. 사이트에서 '고구마'로 검색.</span></li>
+     <li>농촌진흥청(2012). 인테러뱅 92호, 희망을 캐는 고구마. <a href="https://agri.jeju.go.kr/files/board/%EC%B5%9C%EC%A2%85-92%ED%98%B8_%EA%B3%A0%EA%B5%AC%EB%A7%88.pdf">PDF</a><span class="why">국내 고구마 연구와 산업을 읽기 쉽게 정리한 소책자.</span></li>
+     <li>고구마 품종별 개화성 및 화기특성(2009). 한국작물학회지. <a href="https://koreascience.kr/article/JAKO200912368299989.page">KoreaScience</a><span class="why">국내 품종의 개화, 나팔꽃 접목, 단일 처리 효과. 교배 준비의 기초.</span></li>
+     <li>조기재배용 분질고구마 '진다미'(2024). 한국육종학회지 56(4):559. <a href="https://doi.org/10.9787/KJBS.2024.56.4.559">doi:10.9787/KJBS.2024.56.4.559</a><span class="why">다호미×진율미. 국내 품종 육성 논문의 형식(교배 조합, 선발 경과, 특성 표) 익히기.</span></li>
+     <li>개화성 고구마 신품종 '모닝퍼플'(2008). <a href="https://scholar.kyobobook.co.kr/article/detail/4010027156554">교보 스칼라</a><span class="why">신천미×Hi-dry, 실생·계통 선발 연도가 나와 있는 짧은 사례.</span></li>
+    </ul></div>
+   <div class="step" style="--c:var(--skin)"><header><h3>2계단: 생리와 생육</h3><p>덩이뿌리가 어떻게 생기나</p></header>
+    <ul>
+     <li><span class="star">먼저</span>Villordon AQ 외(2009). Characterization of adventitious root development in sweetpotato. HortScience 44(3):651–655. <a href="https://doi.org/10.21273/HORTSCI.44.3.651">doi:10.21273/HORTSCI.44.3.651</a><span class="why">5쪽 내용의 원전. 정식 직후 뿌리가 수량을 정한다.</span></li>
+     <li>Ravi V, Indira P (1999). Crop physiology of sweetpotato. Horticultural Reviews 23:277–338.<span class="why">생리 교과서 격 리뷰. 광합성, 비대, 환경 반응 전반.</span></li>
+     <li>Firon N 외(2013). Transcriptional profiling of sweetpotato roots… BMC Genomics 14:460. <a href="https://doi.org/10.1186/1471-2164-14-460">doi:10.1186/1471-2164-14-460</a><span class="why">리그닌은 줄고 녹말은 늘어나는 초기 변화.</span></li>
+     <li>Villordon AQ, Ginzberg I, Firon N (2014). Root architecture and root and tuber crop productivity. Trends Plant Sci 19(7):419–425. <a href="https://doi.org/10.1016/j.tplants.2014.02.002">doi:10.1016/j.tplants.2014.02.002</a><span class="why">뿌리 구조와 수량을 잇는 관점.</span></li>
+     <li>Mathura SR 외(2023). Deciphering the hormone regulatory mechanisms of storage root initiation in sweet potato. AoB Plants 15:plad027. <a href="https://doi.org/10.1093/aobpla/plad027">doi:10.1093/aobpla/plad027</a><span class="why">덩이뿌리 개시의 호르몬 조절 정리.</span></li>
+     <li>Singh V 외(2019). Gibberellin promotes sweetpotato root vascular lignification and reduces storage-root formation. Front Plant Sci 10:1320. <a href="https://doi.org/10.3389/fpls.2019.01320">doi:10.3389/fpls.2019.01320</a><span class="why">6쪽 '세 갈래 뿌리'의 호르몬 근거.</span></li>
+     <li>Loebenstein G, Thottappilly G (편, 2009). The Sweetpotato. Springer. <a href="https://doi.org/10.1007/978-1-4020-9475-0">doi:10.1007/978-1-4020-9475-0</a><span class="why">생리·병해·육종 전 분야 참고서. 필요한 장만 골라 읽기.</span></li>
+    </ul></div>
+   <div class="step" style="--c:var(--skind)"><header><h3>3계단: 육종 기본</h3><p>품종은 어떻게 만드나</p></header>
+    <ul>
+     <li><span class="star">먼저</span>Katayama K 외(2017). Recent progress in sweetpotato breeding and cultivars for diverse applications in Japan. Breed Sci 67(1):3–14. <a href="https://doi.org/10.1270/jsbbs.16129">doi:10.1270/jsbbs.16129</a><span class="why">온대·식용 중심이라 국내와 가장 비슷한 육종 체계. 접목 개화, 불화합군 확인.</span></li>
+     <li><span class="star">먼저</span>Mwanga ROM 외(2017). Sweetpotato (<i>Ipomoea batatas</i> L.). In: Genetic Improvement of Tropical Crops. Springer, pp 181–218. <a href="https://doi.org/10.1007/978-3-319-59819-2_6">doi:10.1007/978-3-319-59819-2_6</a><span class="why">생물학, 육종의 어려움, 교배 전략, 유전자원까지 한 장에.</span></li>
+     <li>Grüneberg WJ 외(2015). Advances in sweetpotato breeding from 1992 to 2012. In: Potato and Sweetpotato in Africa. CABI, pp 3–68. <a href="https://doi.org/10.1079/9781780644202.0003">doi:10.1079/9781780644202.0003</a><span class="why">20년간 세계 고구마 육종 방법의 변화. 길지만 지도처럼 쓰기 좋음.</span></li>
+     <li>Okada Y 외(2017). Review of major sweetpotato pests in Japan, with information on resistance breeding programs. Breed Sci 67(1):73–82. <a href="https://doi.org/10.1270/jsbbs.16145">doi:10.1270/jsbbs.16145</a><span class="why">병해충 저항성 검정 방법.</span></li>
+     <li>Kitahara K 외(2017). Carbohydrate components in sweetpotato storage roots. Breed Sci 67(1):62–72. <a href="https://doi.org/10.1270/jsbbs.16135">doi:10.1270/jsbbs.16135</a><span class="why">전분, 당, 식감. 밤·호박 고구마 품질의 바탕.</span></li>
+     <li>Tanaka M 외(2017). Functional components in sweetpotato and their genetic improvement. Breed Sci 67(1):52–61. <a href="https://doi.org/10.1270/jsbbs.16125">doi:10.1270/jsbbs.16125</a><span class="why">안토시아닌, 카로티노이드 등 기능성 육종.</span></li>
+     <li>Yada B 외(2017). Genetic analysis and association of SSR markers with storage root yield, dry matter, starch and β-carotene content in sweetpotato. Breed Sci 67(2):140–150. <a href="https://doi.org/10.1270/jsbbs.16089">doi:10.1270/jsbbs.16089</a><span class="why">유전력과 형질 상관의 실제 예(위 막대그래프).</span></li>
+    </ul></div>
+   <div class="step" style="--c:#3d4f8f"><header><h3>4계단: 유전체·분자육종</h3><p>6배체 유전을 다루는 법</p></header>
+    <ul>
+     <li><span class="star">먼저</span>Yan M 외(2022). Exploring and exploiting genetics and genomics for sweetpotato improvement: status and perspectives. Plant Commun 3(5):100332. <a href="https://doi.org/10.1016/j.xplc.2022.100332">doi:10.1016/j.xplc.2022.100332</a><span class="why">유전체 자료, 기원, 형질 지도, 분자육종을 한 번에. 4계단의 입구.</span></li>
+     <li>Yang J 외(2017). Haplotype-resolved sweet potato genome traces back its hexaploidization history. Nat Plants 3:696–703. <a href="https://doi.org/10.1038/s41477-017-0002-z">doi:10.1038/s41477-017-0002-z</a><span class="why">재배 고구마 유전체와 6배체 형성 과정.</span></li>
+     <li>Wu S 외(2018). Genome sequences of two diploid wild relatives of cultivated sweetpotato… Nat Commun 9:4580. <a href="https://doi.org/10.1038/s41467-018-06983-8">doi:10.1038/s41467-018-06983-8</a><span class="why"><i>I. trifida</i>, <i>I. triloba</i> 참조 유전체.</span></li>
+     <li>Wu S 외(2025). Phased chromosome-level assembly provides insight into the genome architecture of hexaploid sweetpotato. Nat Plants 11(9):1951–1959. <a href="https://doi.org/10.1038/s41477-025-02079-6">doi:10.1038/s41477-025-02079-6</a><span class="why">가장 최근의 염색체 수준 유전체.</span></li>
+     <li>Mollinari M 외(2020). Unraveling the hexaploid sweetpotato inheritance using ultra-dense multilocus mapping. G3 10(1):281–292. <a href="https://doi.org/10.1534/g3.119.400620">doi:10.1534/g3.119.400620</a><span class="why">6배체 유전 지도 작성 방법.</span></li>
+     <li>Gemenet DC 외(2020). QTL and differential gene expression analyses reveal the genetic basis for negatively associated β-carotene and starch content… Theor Appl Genet 133:23–36. <a href="https://doi.org/10.1007/s00122-019-03437-7">doi:10.1007/s00122-019-03437-7</a><span class="why">주황 속살과 전분이 왜 반대로 가는지.</span></li>
+     <li>Kyndt T 외(2015). The genome of cultivated sweet potato contains <i>Agrobacterium</i> T-DNAs with expressed genes. PNAS 112(18):5844–5849. <a href="https://doi.org/10.1073/pnas.1419685112">doi:10.1073/pnas.1419685112</a><span class="why">12쪽 '자연이 만든 유전자 변형'의 원전.</span></li>
+     <li>Roullier C 외(2013). PLoS One 8(5):e62707. <a href="https://doi.org/10.1371/journal.pone.0062707">doi:10.1371/journal.pone.0062707</a>, Muñoz-Rodríguez P 외(2018). Curr Biol 28(8):1246–1256. <a href="https://doi.org/10.1016/j.cub.2018.03.020">doi:10.1016/j.cub.2018.03.020</a><span class="why">고구마의 기원 논쟁 두 편.</span></li>
+     <li>Meng 외(2024). First systematic review of the last 30 years of research on sweetpotato. Front Plant Sci 15:1428975. <a href="https://doi.org/10.3389/fpls.2024.1428975">doi:10.3389/fpls.2024.1428975</a><span class="why">연구 동향 지도. 과제 주제를 고를 때 참고.</span></li>
+     <li>Kim JH 외(2017). Construction of a genetic map using EST-SSR markers and QTL analysis… in hexaploid sweet potato. PLoS One 12(10):e0185073. <a href="https://doi.org/10.1371/journal.pone.0185073">doi:10.1371/journal.pone.0185073</a><span class="why">국내 연구진의 유전지도 사례.</span></li>
+    </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="plan">
+ <div class="wrap">
+  <h2>첫 12주 공부 계획</h2>
+  <p class="intro">12월에 시작해 2월 말까지, 봄 육묘가 시작되기 전에 기초를 마치는 일정입니다. 한 주에 2~3시간을 기준으로 잡았습니다.</p>
+  <ol class="plan">
+   <li><span class="wk">1~2주<small>12월</small></span><div><h3>그림책과 한국어 기초</h3><p>이 그림책을 다 읽고, 1계단의 농촌진흥청 매뉴얼(2011)과 농사로 자료로 재배 용어를 익힙니다.</p><span class="fld">현장: 원내 고구마 과제, 시험포, 온실, 저장고 위치 확인. 저장고 온습도(12~15℃, 85~90%) 직접 보기. 협력 기관(소득식량작물연구소) 담당자 파악.</span></div></li>
+   <li><span class="wk">3~4주<small>12~1월</small></span><div><h3>덩이뿌리가 생기는 원리</h3><p>Villordon 외(2009), Firon 외(2013), Mathura 외(2023)를 읽고 5·6쪽 메모를 내 말로 다시 써 봅니다. Ravi &amp; Indira(1999)는 도서관에서 필요한 절만.</p></div></li>
+   <li><span class="wk">5~6주<small>1월</small></span><div><h3>육종 체계 잡기</h3><p>Katayama 외(2017), Mwanga 외(2017), 개화성 논문(2009)을 읽고 위의 '육종은 이렇게' 7단계를 우리 원 상황에 맞게 고쳐 적습니다.</p><span class="fld">현장: 겨울 온실 개화·교배 작업이 있다면 하루 참관.</span></div></li>
+   <li><span class="wk">7~8주<small>1~2월</small></span><div><h3>국내 품종 논문과 조사 항목</h3><p>'진다미'(2024)와 '모닝퍼플'(2008) 육성 논문의 표를 따라 그려 보며 조사 형질과 단위를 정리합니다. 조사 방법은 농촌진흥청 「농업과학기술 연구조사분석기준」에서 확인합니다.</p></div></li>
+   <li><span class="wk">9~10주<small>2월</small></span><div><h3>유전과 통계 감 잡기</h3><p>Yan 외(2022) 리뷰로 6배체 유전의 큰 그림을 보고, Yada 외(2017)로 유전력과 형질 상관을 읽는 법을 익힙니다.</p></div></li>
+   <li><span class="wk">11~12주<small>2월 말</small></span><div><h3>첫 시험 계획서 초안</h3><p>품종 비교 시험(난괴법) 설계와 조사 항목, R 분석 틀(분산분석, 평균 비교)을 준비합니다. 씨고구마와 무병묘 확보 일정도 이때 확인합니다.</p></div></li>
+  </ol>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p>자료 확인일: 2026년 12월 8일. 수치는 각 출처에 적힌 그대로 옮겼고, 재배 기준은 지역·품종·작형에 따라 다르므로 소속 기관의 표준 재배법을 우선하세요.</p>
+  <p>국내 고구마 육종의 중심 기관인 전남 무안의 국립식량과학원 연구소는 2025년 2월 '바이오에너지작물연구소'에서 '소득식량작물연구소'로 이름이 바뀌었습니다. 예전 자료는 옛 이름으로 검색하세요. 국산 품종 점유율은 2016년 14.9%에서 2020년 37.1%로 높아졌습니다(농촌진흥청 보도자료).</p>
+ </div>
+</footer>
+
+<script>
+{
+ const NS='http://www.w3.org/2000/svg';
+ let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ const sp=document.getElementById('specks');
+ if(sp){let h='';for(let i=0;i<70;i++){h+=`<circle cx="${(rnd()*760).toFixed(1)}" cy="${(214+rnd()*260).toFixed(1)}" r="${(1+rnd()*2.2).toFixed(1)}"/>`}sp.innerHTML=h}
+ const sr=document.getElementById('sprouts');
+ if(sr){let h='';for(let i=0;i<15;i++){h+=`<use href="#spr" x="-12" y="-22" width="24" height="24" transform="translate(${60+i*20} 44)"/>`}sr.innerHTML=h}
+ const ch=document.getElementById('chromo');
+ if(ch){let h='';for(let c=0;c<15;c++){const hue=(c*24)%360;for(let r=0;r<6;r++){const len=12+((c*7)%9);h+=`<rect x="${26+c*17}" y="${28+r*26+(18-len)/2}" width="9" height="${len}" rx="4.5" fill="hsl(${hue} 55% 55%)"/>`}}ch.innerHTML=h}
+ const mo=document.getElementById('months');
+ if(mo){const m=new Date().getMonth();const s=mo.children[m];if(s)s.className='now'}
+ const btn=document.getElementById('copyRefs'),out=document.getElementById('copied');
+ if(btn){btn.addEventListener('click',async()=>{
+  const items=[...document.querySelectorAll('#refs li')].map(li=>{const c=li.cloneNode(true);c.querySelectorAll('.why,.star').forEach(e=>e.remove());c.querySelectorAll('a').forEach(a=>{a.textContent=a.href.startsWith('https://doi.org/')?a.textContent:`${a.textContent} (${a.href})`});return c.textContent.replace(/\s+/g,' ').trim()});
+  try{await navigator.clipboard.writeText(items.join('\n'));out.textContent=`${items.length}개 항목을 복사했습니다.`}
+  catch(e){out.textContent='복사가 막혔습니다. 목록을 직접 선택해 복사해 주세요.'}
+ })}
+}
+</script>
+</body>
+</html>
