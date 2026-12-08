@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>고구마 육종 이해하기</title>
-<meta name="claude:search" content="콩 육종과 나란히 놓고 고구마 육종을 설명하는 학습 페이지. 두 작물의 육종 단계를 한 줄씩 비교한 그림, 실생이 모두 다른 이유, 꽃 피우기와 짝 맞추기, 일본과 아프리카 육종 기관의 실제 일정과 규모, 단계별로 무엇을 고르는지, 집단 개량, 국내 담당자에게 물어볼 질문, 순서대로 고른 참고문헌과 용어 사전이 이어진다. 자주색 고구마와 콩 꼬투리 색의 그림책 같은 화면.">
+<meta name="claude:search" content="콩 육종과 나란히 놓고 고구마 육종을 설명하는 학습 페이지. 두 작물의 육종 단계를 한 줄씩 비교한 그림, 실생이 모두 다른 이유, 꽃 피우기와 짝 맞추기, 나팔꽃 대목에 고구마 순을 접목하는 여섯 단계 그림과 대목 비교표, 일본과 아프리카 육종 기관의 실제 일정과 규모, 단계별로 무엇을 고르는지, 집단 개량, 국내 담당자에게 물어볼 질문, 순서대로 고른 참고문헌과 용어 사전이 이어진다. 자주색 고구마와 콩 꼬투리 색의 그림책 같은 화면.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -23,7 +23,9 @@
 --flesh:light-dark(#f6b73c,#f2c05a);--memo:light-dark(#fff4d6,#33270f);--memoline:light-dark(#f1d68f,#5e4a1d);
 --petal:light-dark(#b98ad6,#c79ae0);--petall:light-dark(#efe2f7,#e9dcf3);--throat:light-dark(#6b2f86,#8a45a8);
 --soy:light-dark(#8fae3e,#a3c255);--soyd:light-dark(#5f7a22,#7f9c36);--soyt:light-dark(#c9a95a,#b7984e);--soyb:light-dark(#f1f6e3,#1f2614);
---spb:light-dark(#fbeef3,#2a1420);--band:light-dark(#5b1838,#3d0f25)}
+--spb:light-dark(#fbeef3,#2a1420);--band:light-dark(#5b1838,#3d0f25);
+--mg:light-dark(#7aa63a,#8dbb4d);--mgd:light-dark(#4f7a22,#6f9e37);--pot:light-dark(#c4743f,#a8602f);--potd:light-dark(#9a5528,#7d4520);
+--film:light-dark(#eef3f6,#a9b8c2);--stake:light-dark(#b08a55,#9a7848);--gbg:light-dark(#f3f8ee,#19201a);--seed:light-dark(#3b2a20,#8a6a52)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -112,6 +114,17 @@ td:first-child{font-weight:700;white-space:nowrap}
 button{font:500 16px "Noto Sans KR",sans-serif;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--skin);background:var(--skin);color:#fff;cursor:pointer}
 button:hover{background:var(--skind);border-color:var(--skind)}
 #copied{font-size:14px;color:var(--muted);margin-left:10px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps>li{counter-increment:st;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 16px 16px}
+.steps h3{font-size:21px;display:flex;align-items:center;gap:10px;margin:0 0 8px}
+.steps h3::before{content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:var(--skin);color:#fff;font:17px/30px Jua,sans-serif;text-align:center}
+.steps svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--gbg);margin-bottom:10px}
+.steps p{margin:0;font-size:15px}
+.steps .s{font-size:13px;color:var(--muted);margin-top:6px}
+.gt{font:500 13px "Noto Sans KR",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--gbg);stroke-width:4px;stroke-linejoin:round}
+.gx{stroke:var(--skin);stroke-width:3;stroke-linecap:round;fill:none}
 footer{font-size:14px;color:var(--muted)}
 footer p{max-width:60em;margin:0 0 8px}
 @media(max-width:600px){
@@ -138,6 +151,10 @@ footer p{max-width:60em;margin:0 0 8px}
   <symbol id="leaf" viewBox="-32 -32 64 64"><path d="M0-30C14-16 28-2 26 12C24 26 10 28 0 18C-10 28-24 26-26 12C-28-2-14-16 0-30Z" fill="var(--leaf)"/></symbol>
   <symbol id="pod" viewBox="-34 -12 68 24"><path d="M-30 2C-30-8-20-9-12-7C-6-10 0-10 6-7C12-10 20-10 26-6C32-2 32 6 24 8C14 10-20 11-30 2Z"/><g fill="#fff" opacity=".35"><circle cx="-15" cy="-1" r="4"/><circle cx="0" cy="-2" r="4"/><circle cx="15" cy="-1" r="4"/></g></symbol>
   <symbol id="plots" viewBox="0 0 80 56"><g fill="var(--leaf)" opacity=".85"><rect x="6" y="6" width="20" height="12" rx="2"/><rect x="30" y="6" width="20" height="12" rx="2"/><rect x="54" y="6" width="20" height="12" rx="2"/><rect x="6" y="22" width="20" height="12" rx="2"/><rect x="30" y="22" width="20" height="12" rx="2"/><rect x="54" y="22" width="20" height="12" rx="2"/><rect x="6" y="38" width="20" height="12" rx="2"/><rect x="30" y="38" width="20" height="12" rx="2"/><rect x="54" y="38" width="20" height="12" rx="2"/></g><path d="M2 2H78V54H2Z" fill="none" stroke="var(--muted)" stroke-dasharray="3 3"/></symbol>
+  <symbol id="mgl" viewBox="-30 -30 60 60"><path d="M0 27C-7 19-25 19-27 5C-28-5-19-10-12-6C-14-18-8-28 0-29C8-28 14-18 12-6C19-10 28-5 27 5C25 19 7 19 0 27Z" fill="var(--mg)"/><path d="M0 25V-20M0 5L-16-1M0 5L16-1" stroke="var(--mgd)" stroke-width="1.6" fill="none"/></symbol>
+  <symbol id="potS" viewBox="0 0 60 44"><path d="M3 2H57V10H3Z" fill="var(--potd)"/><path d="M6 10H54L49 43H11Z" fill="var(--pot)"/></symbol>
+  <symbol id="cut" viewBox="-20 -20 40 40"><g fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"><circle cx="-9" cy="11" r="5"/><circle cx="9" cy="11" r="5"/><path d="M-5 7L9-17M5 7L-9-17"/></g></symbol>
+  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="var(--ink)"/></marker>
  </defs>
 </svg>
 
@@ -205,6 +222,7 @@ footer p{max-width:60em;margin:0 0 8px}
      <li>일본은 키가 작은 나팔꽃 품종 '기다치아사가오'를 대목으로 씁니다. 줄기가 굵어 접목이 쉽고, 꽃 피는 기간이 길어 꽃 수가 많기 때문입니다.</li>
      <li>접목하고 3주면 꽃눈이 생기고, 두 달 넘게 꽃이 핍니다.</li>
      <li>국내 33품종도 나팔꽃 대목에 접목하자 모두 개화했고, 겨울 자연단일에서 개화가 더 좋았습니다(한국작물학회지 2009).</li>
+     <li>접목하는 순서와 대목 고르는 법은 <a href="#graft">바로 아래 그림</a>에 있습니다.</li>
     </ul></div>
    <div class="box"><h3>둘째 문: 짝 맞추기</h3>
     <ul>
@@ -224,6 +242,175 @@ footer p{max-width:60em;margin:0 0 8px}
     </table></div>
     <p class="src">실제 규모 예: 모잠비크에서 수 부모 8 × 암 부모 60을 짝지어(NC Design II) 손으로 교배해 씨앗 12,858개를 얻고, 150가계에서 20알씩 골라 약 3,000개를 키웠습니다(Mwanga 외 2021). 일본 NARO는 봄·가을 두 번, 200~300조합을 교배해 해마다 씨앗 5만~7만 개를 얻습니다(Katayama 외 2017).</p>
    </div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="graft">
+ <div class="wrap">
+  <h2>접목으로 꽃 피우기, 순서대로</h2>
+  <p class="intro">짧은 낮을 느끼는 나팔꽃을 뿌리 쪽(대목)으로, 고구마 순을 위쪽(접수)으로 이어 붙입니다. 나팔꽃 잎이 만든 '꽃 피우라는 신호'가 접목 부위를 지나 고구마로 넘어가서 고구마에도 꽃이 핍니다. 아래 순서는 국내 연구(안영섭 외 2009)의 방법을 중심으로 그렸습니다.</p>
+  <ol class="steps">
+   <li>
+    <h3>대목 기르기</h3>
+    <svg viewBox="0 0 260 210" role="img" aria-label="상처 낸 나팔꽃 씨앗을 싹 틔워 작은 포트에 심고, 큰 화분에 세 포기씩 옮겨 심는 그림">
+     <g transform="translate(38 118)"><path d="M-17 11C-17-6-7-15 0-15C7-15 17-6 17 11Z" fill="var(--seed)"/><path d="M-3-15L2-5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+     <path d="M38 76V96" stroke="var(--muted)" stroke-width="1.5"/>
+     <text class="gt" x="38" y="70" text-anchor="middle">상처 내기</text>
+     <text class="gt" x="38" y="156" text-anchor="middle">씨앗</text>
+     <path d="M64 122H82" stroke="var(--ink)" stroke-width="2" marker-end="url(#ah)"/>
+     <path d="M112 140V112" stroke="var(--mgd)" stroke-width="3"/>
+     <ellipse cx="103" cy="108" rx="10" ry="6" fill="var(--mg)" transform="rotate(-25 103 108)"/>
+     <ellipse cx="121" cy="108" rx="10" ry="6" fill="var(--mg)" transform="rotate(25 121 108)"/>
+     <use href="#potS" x="88" y="136" width="48" height="36"/>
+     <text class="gt" x="112" y="88" text-anchor="middle">25~30℃</text>
+     <text class="gt" x="112" y="192" text-anchor="middle">싹 틔워 심기</text>
+     <path d="M142 146H160" stroke="var(--ink)" stroke-width="2" marker-end="url(#ah)"/>
+     <g stroke="var(--mgd)" stroke-width="3" fill="none"><path d="M188 142V92"/><path d="M210 142V80"/><path d="M232 142V94"/></g>
+     <use href="#mgl" x="176" y="78" width="22" height="22"/><use href="#mgl" x="199" y="66" width="22" height="22"/><use href="#mgl" x="221" y="80" width="22" height="22"/>
+     <use href="#mgl" x="190" y="108" width="18" height="18"/><use href="#mgl" x="212" y="100" width="18" height="18"/>
+     <use href="#potS" x="168" y="138" width="84" height="62"/>
+     <text class="gt" x="210" y="56" text-anchor="middle">큰 화분에 3포기</text>
+    </svg>
+    <p>나팔꽃 씨앗을 소독하고 손톱깎이로 씨껍질에 상처를 냅니다. 25~30℃에서 하루 싹을 틔워 작은 포트에 심고, 15~20cm가 되면 큰 화분(지름 30cm)에 3포기씩 옮깁니다.</p>
+    <p class="s">소독: 베노람 수화제 0.5%에 4시간. 안영섭 외 2009</p>
+   </li>
+   <li>
+    <h3>줄기 굵게 키우기</h3>
+    <svg viewBox="0 0 260 210" role="img" aria-label="나팔꽃 줄기 끝을 가위로 자르고 곁순과 꽃봉오리를 따서 잎 6~7장을 남긴 그림">
+     <path d="M130 174C128 140 132 80 130 40" stroke="var(--mgd)" stroke-width="7" fill="none" stroke-linecap="round"/>
+     <path d="M130 40C130 30 127 22 132 12" stroke="var(--muted)" stroke-width="3" fill="none" stroke-dasharray="3 4"/>
+     <path d="M116 40H144" stroke="var(--skin)" stroke-width="2.5" stroke-dasharray="4 3"/>
+     <use href="#cut" x="142" y="18" width="30" height="30"/>
+     <g stroke="var(--mgd)" stroke-width="2"><path d="M130 160L120 160M130 142L140 142M130 124L120 124M130 106L140 106M130 88L120 88M130 70L140 70"/></g>
+     <use href="#mgl" x="100" y="149" width="22" height="22"/><use href="#mgl" x="138" y="131" width="22" height="22"/>
+     <use href="#mgl" x="100" y="113" width="22" height="22"/><use href="#mgl" x="138" y="95" width="22" height="22"/>
+     <use href="#mgl" x="100" y="77" width="22" height="22"/><use href="#mgl" x="138" y="59" width="22" height="22"/>
+     <path d="M131 124q7-1 10-7" stroke="var(--mg)" stroke-width="2.5" fill="none"/><path d="M137 115l4 4M141 115l-4 4" class="gx"/>
+     <ellipse cx="139" cy="86" rx="5" ry="3.5" fill="var(--petal)"/><path d="M135 82l8 8M143 82l-8 8" class="gx"/>
+     <path d="M92 58V168M92 58h5M92 168h5" stroke="var(--muted)" stroke-width="1.5" fill="none"/>
+     <use href="#potS" x="96" y="170" width="68" height="40"/>
+     <text class="gt" x="86" y="118" text-anchor="end">잎 6~7장</text>
+     <text class="gt" x="86" y="134" text-anchor="end">남기기</text>
+     <text class="gt" x="178" y="38">순지르기</text>
+     <text class="gt" x="166" y="91">봉오리 따기</text>
+     <text class="gt" x="166" y="122">곁순 따기</text>
+    </svg>
+    <p>줄기가 50~60cm가 되면 끝을 자르고(순지르기), 2~3일마다 곁순과 꽃봉오리를 따서 원줄기를 굵게 만듭니다. 대목의 잎은 떼지 않습니다.</p>
+    <p class="s">안영섭 외 2009. 잎 6~7장: Kobayashi·Miyazaki 1976(같은 논문에서 재인용)</p>
+   </li>
+   <li>
+    <h3>고구마 순 준비</h3>
+    <svg viewBox="0 0 260 210" role="img" aria-label="고구마 순 아래 끝을 양쪽에서 비스듬히 깎아 쐐기 모양으로 만든 그림과 확대 원">
+     <path d="M72 28C76 70 66 112 72 158" stroke="var(--skin)" stroke-width="5" fill="none"/>
+     <path d="M69.5 156L72 178L74.5 156Z" fill="var(--skin)"/>
+     <g stroke="var(--skin)" stroke-width="2"><path d="M73 40L60 46M71 72L84 78M70 104L58 108"/></g>
+     <use href="#leaf" x="34" y="30" width="30" height="30"/><use href="#leaf" x="80" y="62" width="30" height="30"/><use href="#leaf" x="32" y="92" width="30" height="30"/>
+     <path d="M108 28V178M104 28h8M104 178h8" stroke="var(--muted)" stroke-width="1.5" fill="none"/>
+     <text class="gt" x="116" y="64">약 15cm</text>
+     <path d="M76 172L160 152" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+     <circle cx="200" cy="150" r="42" fill="var(--card)" stroke="var(--muted)" stroke-width="1.5"/>
+     <rect x="188" y="114" width="24" height="26" fill="var(--skin)"/>
+     <path d="M188 140L200 184L212 140Z" fill="var(--skin)"/>
+     <path d="M192 140L200 176L208 140Z" fill="light-dark(#e6f0d4,#c9d9b0)"/>
+     <path d="M200 140V176" stroke="var(--mgd)" stroke-width="1"/>
+     <text class="gt" x="200" y="206" text-anchor="middle">쐐기 모양으로 깎기</text>
+    </svg>
+    <p>다 자란 고구마 포기에서 순을 약 15cm 잘라, 아래 끝 양쪽을 비스듬히 깎아 쐐기 모양으로 만듭니다.</p>
+    <p class="s">CIP 증식 지침</p>
+   </li>
+   <li>
+    <h3>쪼개서 꽂기(할접)</h3>
+    <svg viewBox="0 0 260 210" role="img" aria-label="자른 나팔꽃 줄기 끝을 세로로 쪼개고 쐐기 모양 고구마 순을 위에서 꽂는 확대 그림">
+     <rect x="110" y="112" width="30" height="98" fill="var(--mgd)"/>
+     <ellipse cx="125" cy="112" rx="15" ry="4" fill="light-dark(#e6f0d4,#c9d9b0)"/>
+     <path d="M120 112L125 152L130 112Z" fill="light-dark(#e6f0d4,#c9d9b0)"/>
+     <path d="M125 112V152" stroke="var(--ink)" stroke-width="1.5"/>
+     <path d="M110 168L92 172M140 190L158 194" stroke="var(--mgd)" stroke-width="3"/>
+     <use href="#mgl" x="62" y="152" width="34" height="34"/><use href="#mgl" x="154" y="178" width="30" height="30"/>
+     <rect x="118" y="26" width="14" height="50" fill="var(--skin)"/>
+     <path d="M118 76L125 102L132 76Z" fill="var(--skin)"/>
+     <path d="M121 76L125 96L129 76Z" fill="light-dark(#e6f0d4,#c9d9b0)"/>
+     <path d="M132 36L146 30" stroke="var(--skin)" stroke-width="2"/>
+     <use href="#leaf" x="140" y="8" width="30" height="30"/>
+     <path d="M96 60V98" stroke="var(--ink)" stroke-width="2" marker-end="url(#ah)"/>
+     <text class="gt" x="146" y="70">고구마 순(접수)</text>
+     <text class="gt" x="104" y="140" text-anchor="end">나팔꽃 줄기</text>
+     <text class="gt" x="104" y="156" text-anchor="end">(대목)</text>
+     <path d="M128 132H150" stroke="var(--muted)" stroke-width="1.5"/>
+     <text class="gt" x="154" y="137">세로로 쪼개기</text>
+    </svg>
+    <p>나팔꽃 줄기 끝 쪽을 자르고 가운데를 세로로 쪼갠 뒤, 쐐기를 끝까지 꽂습니다. 줄기 끝 쪽에 높게 접목할수록 꽃이 잘 핀다는 보고가 있습니다.</p>
+    <p class="s">높게 접목: Kobayashi·Miyazaki 1976(안영섭 외 2009에서 재인용)</p>
+   </li>
+   <li>
+    <h3>감고, 그늘에서 붙이기</h3>
+    <svg viewBox="0 0 260 210" role="img" aria-label="접목 부위를 필름으로 감고 지주대에 묶어 그늘막 아래에 둔 그림">
+     <rect x="10" y="10" width="240" height="14" fill="var(--muted)" opacity=".28"/>
+     <path d="M14 10l14 14M34 10l14 14M54 10l14 14M74 10l14 14M94 10l14 14M114 10l14 14M134 10l14 14M154 10l14 14M174 10l14 14M194 10l14 14M214 10l14 14M234 10l14 14" stroke="var(--muted)" stroke-width="1" opacity=".6"/>
+     <text class="gt" x="246" y="44" text-anchor="end">그늘</text>
+     <path d="M136 56V190" stroke="var(--stake)" stroke-width="4" stroke-linecap="round"/>
+     <path d="M120 172V112" stroke="var(--mgd)" stroke-width="8"/>
+     <path d="M118 150L104 154M122 134L134 130" stroke="var(--mgd)" stroke-width="2"/>
+     <use href="#mgl" x="84" y="140" width="26" height="26"/><use href="#mgl" x="138" y="116" width="26" height="26"/>
+     <path d="M120 102C118 86 124 72 120 56" stroke="var(--skin)" stroke-width="5" fill="none"/>
+     <path d="M121 70L108 66M120 88L106 92" stroke="var(--skin)" stroke-width="2"/>
+     <use href="#leaf" x="84" y="50" width="28" height="28"/><use href="#leaf" x="84" y="82" width="26" height="26"/>
+     <rect x="112" y="98" width="16" height="18" rx="3" fill="var(--film)" stroke="var(--muted)" stroke-width="1.2"/>
+     <path d="M121 66Q129 60 136 66M120 124Q128 118 136 124" stroke="var(--ink)" stroke-width="1.5" fill="none"/>
+     <use href="#potS" x="86" y="170" width="68" height="40"/>
+     <path d="M129 107H168" stroke="var(--muted)" stroke-width="1.5"/>
+     <text class="gt" x="172" y="112">파라핀 필름</text>
+     <path d="M139 164H168" stroke="var(--muted)" stroke-width="1.5"/>
+     <text class="gt" x="172" y="169">지주대</text>
+    </svg>
+    <p>접목 부위를 파라핀 필름으로 감고, 50cm 지주대를 세워 붙을 때까지 그늘에서 흔들리지 않게 둡니다. 붙은 뒤 고구마 줄기가 50~60cm 자라면 초롱 모양 지주에 줄기를 감아 올립니다.</p>
+    <p class="s">안영섭 외 2009</p>
+   </li>
+   <li>
+    <h3>짧은 낮으로 꽃 피우기</h3>
+    <svg viewBox="0 0 260 210" role="img" aria-label="하루 중 빛 10시간과 어둠 14시간을 나타낸 막대와, 접목한 고구마에 꽃이 핀 그림">
+     <rect x="20" y="14" width="92" height="22" rx="4" fill="#f6b73c"/>
+     <rect x="112" y="14" width="128" height="22" rx="4" fill="#2d3566"/>
+     <text x="66" y="30" text-anchor="middle" style="font:500 12.5px 'Noto Sans KR',sans-serif;fill:#26161f">빛 10시간</text>
+     <text x="176" y="30" text-anchor="middle" style="font:500 12.5px 'Noto Sans KR',sans-serif;fill:#fff">어둠 14시간</text>
+     <text class="gt" x="246" y="58" text-anchor="end">하루 24시간</text>
+     <path d="M130 174V122" stroke="var(--mgd)" stroke-width="8"/>
+     <path d="M128 160L114 164M132 144L144 140" stroke="var(--mgd)" stroke-width="2"/>
+     <use href="#mgl" x="94" y="150" width="24" height="24"/><use href="#mgl" x="142" y="128" width="24" height="24"/>
+     <rect x="122" y="108" width="16" height="16" rx="3" fill="var(--film)" stroke="var(--muted)" stroke-width="1.2"/>
+     <path d="M130 108C128 96 134 86 130 76" stroke="var(--skin)" stroke-width="5" fill="none"/>
+     <path d="M130 96L114 98M131 88L146 92" stroke="var(--skin)" stroke-width="2"/>
+     <use href="#leaf" x="96" y="88" width="22" height="22"/><use href="#leaf" x="144" y="82" width="22" height="22"/>
+     <path d="M130 78V70M128 84L108 80M132 82L152 80" stroke="var(--stem)" stroke-width="2"/>
+     <use href="#fl" x="114" y="52" width="32" height="32"/><use href="#fl" x="92" y="68" width="24" height="24"/><use href="#fl" x="146" y="68" width="24" height="24"/>
+     <use href="#potS" x="96" y="170" width="68" height="40"/>
+    </svg>
+    <p>하루 빛을 10시간 안팎으로 줄여 짧은 낮을 만듭니다. 국내 연구에서는 암실로 옮겨 10시간을 맞춘 것보다 겨울 자연 단일에서 꽃이 더 잘 피었습니다. 일본은 접목 3주 뒤 꽃눈이 생겨 두 달 넘게 핀다고 합니다.</p>
+    <p class="s">안영섭 외 2009, Katayama 외 2017. 2025년 개론서는 어둠 16시간·빛 8시간, 20~50일 뒤 꽃눈(Morales 외 2025)</p>
+   </li>
+  </ol>
+
+  <div class="box" style="margin-top:28px">
+    <h3>어떤 나팔꽃을 대목으로 쓸까</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>대목</th><th>쓰는 곳</th><th>좋은 점</th><th>구하는 법</th></tr></thead>
+     <tbody>
+      <tr><td>키 작은 나팔꽃<br>'Kidachi-asagao'</td><td data-l="쓰는 곳">일본 NARO, CIP 지침</td><td data-l="좋은 점">줄기가 굵어 접목이 쉽고 꽃 피는 기간이 깁니다. CIP 지침은 가장 효율적인 대목으로 소개합니다.</td><td data-l="구하는 법">국내 판매처는 확인하지 못했습니다. 일본 NBRP 나팔꽃 자원센터(규슈대)에 연구용 분양을 문의할 수 있고, 들여올 때 수출국 식물검역증명서가 필요합니다.</td></tr>
+      <tr><td>일반 나팔꽃</td><td data-l="쓰는 곳">국내 2009 연구, 중국 쓰촨대 2019</td><td data-l="좋은 점">씨앗을 쉽게 구합니다. 순지르기로 줄기를 굵게 키워 국내 33품종이 모두 피었습니다.</td><td data-l="구하는 법">국내 종묘상</td></tr>
+      <tr><td>관목성 나팔꽃<br><i>I. carnea</i> subsp. <i>fistulosa</i></td><td data-l="쓰는 곳">미국('Inducer', 1988년 등록), 2025년 개론서</td><td data-l="좋은 점"><span>여러해살이라 꺾꽂이로 계속 늘릴 수 있습니다. 개론서는 일반 나팔꽃이나 <i>I. setosa</i>보다 접목 효과가 좋다고 합니다.</span></td><td data-l="구하는 법">국내 분양처는 확인하지 못했습니다. 미국 유전자원은행(GRIN) 등에 문의가 필요합니다.</td></tr>
+     </tbody>
+    </table></div>
+    <p class="src">세 대목 모두 나팔꽃속(<i>Ipomoea</i>)이고, 위 두 줄은 <i>I. nil</i>입니다. 일본어 'キダチアサガオ'로 찾으면 관목성 나팔꽃이 나오기도 하니 학명으로 확인하세요.</p>
+  </div>
+  <div class="box" style="margin-top:16px">
+    <h3>알아 둘 점</h3>
+    <ul>
+     <li><b>대목 잎은 남깁니다.</b> 짧은 낮을 느끼는 것은 나팔꽃 잎이고, 신호가 접목 부위를 지나 고구마로 갑니다. 신호가 넘어가는 데 4일쯤 걸리고, 접목이 단단히 붙을수록 잘 넘어갑니다(Takeno 1991).</li>
+     <li><b>꽃과 씨 맺힘에는</b> 20~25℃, 상대습도 75% 이상이 좋습니다(CIP 지침).</li>
+     <li><b>흔들림을 줄입니다.</b> 국내 연구는 화분을 수레로 암실에 넣고 빼다가 흔들려 대목 뿌리가 스트레스를 받았을 수 있다고 추정했습니다.</li>
+     <li><b>안 되는 품종도 있습니다.</b> 국내 33품종 가운데 목계1호 등 8품종은 접목과 단일 처리에도 꽃이 잘 피지 않았습니다.</li>
+    </ul>
   </div>
  </div>
 </section>
@@ -319,7 +506,7 @@ footer p{max-width:60em;margin:0 0 8px}
   <p class="intro">위의 일본·아프리카 사례와 비교하면서 들으면 이해가 훨씬 빨라집니다. 국내 사례로는 '모닝퍼플'(신천미×Hi-dry, 2005~2006년 실생·계통 선발, 2007년 개발)과 '진다미'(다호미×진율미, 조기재배 상품 수량 28.6 t/ha로 진율미보다 19.2% 많음, 뿌리혹선충·덩굴쪼김병 저항성)의 육성 논문을 먼저 읽어 두면 좋습니다.</p>
   <ol class="qs">
    <li>한 해에 몇 조합을 교배하고 씨앗은 몇 개쯤 얻나요? 인공교배와 집단교배는 어떻게 나눠 쓰나요?</li>
-   <li>개화 유도는 어떻게 하나요? 나팔꽃 접목, 온실 단일 처리, 교배 시기는?</li>
+   <li>개화 유도는 어떻게 하나요? 대목은 어떤 나팔꽃(또는 관목성 나팔꽃)을 쓰고, 씨앗이나 묘를 나눠 받을 수 있나요? 단일 처리와 교배 시기는?</li>
    <li>국내 품종의 교잡불화합군은 정리되어 있나요? 부모를 고를 때 어떻게 쓰나요?</li>
    <li>실생 1년차에는 무엇을 보고 몇 퍼센트쯤 남기나요?</li>
    <li>계통 선발부터 생산력검정, 지역적응시험까지 각각 몇 년, 몇 반복, 몇 곳인가요?</li>
@@ -350,7 +537,10 @@ footer p{max-width:60em;margin:0 0 8px}
    <li>Okada Y 외(2017). Review of major sweetpotato pests in Japan, with information on resistance breeding programs. Breed Sci 67(1):73–82. <a href="https://doi.org/10.1270/jsbbs.16145">doi:10.1270/jsbbs.16145</a><span>병해충 저항성 검정 방법.</span></li>
    <li>Yada B 외(2017). Breed Sci 67(2):140–150. <a href="https://doi.org/10.1270/jsbbs.16089">doi:10.1270/jsbbs.16089</a><span>유전력과 형질 상관의 실제 값.</span></li>
    <li>Gemenet DC 외(2020). Sequencing depth and genotype quality: accuracy and breeding operation considerations for genomic selection applications in autopolyploid crops. Theor Appl Genet 133:3345–3363. <a href="https://doi.org/10.1007/s00122-020-03673-2">doi:10.1007/s00122-020-03673-2</a><span>6배체 고구마에서 유전체 선발을 쓸 때의 고려 사항.</span></li>
-   <li>고구마 품종별 개화성 및 화기특성(2009). 한국작물학회지. <a href="https://koreascience.kr/article/JAKO200912368299989.page">KoreaScience</a><span>국내 품종의 개화와 나팔꽃 접목 효과.</span></li>
+   <li>안영섭 외(2009). 고구마 품종별 개화성 및 화기특성. 한국작물학회지 54(4):433–440. <a href="https://koreascience.kr/article/JAKO200912368299989.page">KoreaScience</a><span>국내 품종의 개화와 나팔꽃 접목 방법. 접목 그림 1·2·5·6단계의 출처.</span></li>
+   <li>Morales A 외(2025). Sweet potato (<i>Ipomoea batatas</i> [L.] Lam.) breeding: from reproductive biology to variety development. IntechOpen. <a href="https://doi.org/10.5772/intechopen.1011992">doi:10.5772/intechopen.1011992</a><span>무료. 개화 유도, 인공교배, 육종 7단계를 정리한 최근 개론. 관목성 나팔꽃 대목을 권함.</span></li>
+   <li>국제감자센터(CIP). 고구마 유전자원 증식 지침. Crop Genebank Knowledge Base. <a href="https://cropgenebank.sgrp.cgiar.org/index.php/regeneration-guidelines-of-crops/sweet-potato-mainmenu-413">웹 페이지</a><span>접목 방법, 단일 처리, 개화·결실 온습도.</span></li>
+   <li>Wei C 외(2019). Transcriptome analysis reveals the effects of grafting on sweetpotato scions during the full blooming stages. Genes Genomics 41(8):895–907. <a href="https://doi.org/10.1007/s13258-019-00823-9">doi:10.1007/s13258-019-00823-9</a><span>나팔꽃 대목 접목으로 핀 고구마의 유전자 발현.</span></li>
    <li>조기재배용 분질고구마 '진다미'(2024). 한국육종학회지 56(4):559. <a href="https://doi.org/10.9787/KJBS.2024.56.4.559">doi:10.9787/KJBS.2024.56.4.559</a><span>국내 품종 육성 논문의 형식.</span></li>
    <li>개화성 고구마 신품종 '모닝퍼플'(2008). <a href="https://scholar.kyobobook.co.kr/article/detail/4010027156554">교보 스칼라</a><span>짧은 국내 육성 사례.</span></li>
    <li>고구마 유전체 연구 현황 및 전망(2015). <a href="https://koreascience.or.kr/article/JAKO201505555187774.page">KoreaScience</a><span>국립농업과학원, 한국생명공학연구원, 국립식량과학원 연구진의 국내 리뷰.</span></li>
@@ -388,6 +578,7 @@ footer p{max-width:60em;margin:0 0 8px}
 <footer class="band">
  <div class="wrap">
   <p>자료 확인일: 2026년 12월 8일. 일본 사례는 Katayama 외(2017) 본문, 아프리카 사례는 Mwanga 외(2021) 본문과 Andrade 외(2017) 초록, 잡종강세 수치는 Grüneberg 외(2022) 초록에서 옮겼습니다. 영어 논문 서지는 PubMed와 각 출판사 기록으로 확인했습니다.</p>
+  <p>접목 그림은 안영섭 외(2009), CIP 증식 지침, Katayama 외(2017), Morales 외(2025)를 바탕으로 새로 그렸습니다. 대목 구하는 방법은 2026년 12월에 찾아본 범위의 정보입니다.</p>
   <p>"단계마다 무엇을 고르나" 표는 유전력과 재료량의 원리로 정리한 일반 흐름이고, 국내 기관의 실제 기준은 아닙니다.</p>
  </div>
 </footer>
