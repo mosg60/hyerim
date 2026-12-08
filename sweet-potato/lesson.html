@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고구마 육종 수업 노트</title>
+<meta name="claude:search" content="콩 육종을 아는 연구사를 위한 고구마 육종 수업 노트. 1교시부터 6교시까지 콩과 고구마의 차이, 꽃 피우기, 짝 맞추기, 실생에서 품종까지 거르는 과정을 선생님이 설명하듯 풀었고, 3교시 꽃 피우기는 여섯 걸음과 꽃 신호가 가는 길 그림으로 자세히 다룬다. 교시마다 확인 문제와 답 보기, 숙제가 있다. 자주색 고구마와 초록 잎 색의 수업 유인물 같은 화면.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a patient teacher's handout for a working researcher: one idea per step, soybean first, then sweet potato
+   IDEA the printed lesson sheet a professor hands out, with numbered periods, check questions and a fold-down answer
+   PICTURE the flower-signal diagram: morning glory leaves write the signal, it crosses the graft, sweet potato tip flowers
+   COLOUR white paper, sweet potato red-purple dominant, leaf green support, flesh yellow for answers and the one sentence
+   TYPE Jua (rounded Korean display) + Noto Sans KR, same as volumes 1 and 2
+   LAYOUT title band with period links, then one band per period; period 3 is the long one with the diagram beside its steps */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#160f14);--ink:light-dark(#26161f,#f4e9ef);--muted:light-dark(#6a5560,#bfaab5);
+--line:light-dark(#eadde3,#3a2b33);--card:light-dark(#ffffff,#20171d);--sky:light-dark(#d6ecfb,#1b2846);
+--leaf:light-dark(#3f8f3f,#5aac57);--skin:light-dark(#a32a5c,#c8487f);--skind:light-dark(#6e1a3f,#8f2a57);
+--flesh:light-dark(#f6b73c,#f2c05a);--memo:light-dark(#fff4d6,#33270f);--memoline:light-dark(#f1d68f,#5e4a1d);
+--petal:light-dark(#b98ad6,#c79ae0);--petall:light-dark(#efe2f7,#e9dcf3);--throat:light-dark(#6b2f86,#8a45a8);
+--soyb:light-dark(#f1f6e3,#1f2614);--spb:light-dark(#fbeef3,#2a1420);
+--mg:light-dark(#7aa63a,#8dbb4d);--mgd:light-dark(#4f7a22,#6f9e37);--pot:light-dark(#c4743f,#a8602f);--potd:light-dark(#9a5528,#7d4520);
+--film:light-dark(#eef3f6,#a9b8c2);--gbg:light-dark(#f3f8ee,#19201a);--sig:light-dark(#c58a12,#e0a93a);--env:light-dark(#fff4d6,#3b2e10)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--skin)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--flesh);outline-offset:2px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.top{background:var(--sky)}
+.top h1{font-size:clamp(36px,6vw,58px);color:var(--skind)}
+:root[data-theme=dark] .top h1{color:var(--flesh)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .top h1{color:var(--flesh)}}
+.lede{font-size:18px;max-width:44em;margin:12px 0 0}
+.nav{display:flex;gap:8px;overflow-x:auto;margin-top:20px;padding-bottom:4px}
+.nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.nav a b{color:var(--skin);margin-right:4px}
+.sec{border-bottom:1px solid var(--line)}
+.alt{background:var(--spb)}
+.per{display:inline-block;font:16px/1 Jua,sans-serif;color:#fff;background:var(--skin);border-radius:999px;padding:7px 12px 6px;margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+h3{font-size:23px;margin:28px 0 8px}
+p{margin:0 0 12px;max-width:44em}
+.quote{border-left:6px solid var(--skin);background:var(--card);border-radius:0 12px 12px 0;padding:14px 18px;font-size:18px;font-weight:500;margin:6px 0 16px;max-width:44em}
+.one{background:var(--memo);border:1px solid var(--memoline);border-radius:14px;padding:16px 20px;font-size:18px;font-weight:500;max-width:44em}
+.box{border:1px solid var(--line);border-radius:14px;padding:16px 20px;background:var(--card)}
+.box h3{margin-top:0;font-size:21px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:8px 0 16px}
+ul,ol{padding-left:1.3em;margin:0 0 12px}li{margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;margin:6px 0 16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--muted);font-weight:700;border-bottom:2px solid var(--ink)}
+.scroll{overflow-x:auto}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:10px 0 16px;max-width:44em}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:8px 16px;font-weight:700;color:var(--skin)}
+details[open] summary{border-bottom:1px solid var(--line)}
+details>div{padding:12px 16px}
+details>div p:last-child,details>div ol:last-child{margin-bottom:0}
+.chk{background:var(--card);border:1px dashed var(--skin);border-radius:12px;padding:12px 16px;margin:16px 0 4px;max-width:44em}
+.chk b{color:var(--skin)}
+.step{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;margin:22px 0 0}
+.step .n{font:28px/1 Jua,sans-serif;color:var(--skin);padding-top:4px}
+.step h3{margin:0 0 6px}
+.bars{display:grid;gap:12px;margin:10px 0 8px;max-width:40em}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 3em;gap:10px;align-items:end;font-size:15px}
+.bar .tr{grid-column:1;height:16px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:4px}
+.bar .tr i{display:block;height:100%;background:var(--skin);border-radius:8px}
+.bar b{font:22px/1 Jua,sans-serif;color:var(--skin);text-align:right;grid-row:1/3;grid-column:2;align-self:end}
+.src{font-size:13.5px;color:var(--muted);margin:6px 0 12px}
+.figrow{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:24px;align-items:start;margin:12px 0}
+@media(max-width:720px){.figrow{grid-template-columns:minmax(0,1fr)}}
+.figrow svg{display:block;width:100%;height:auto;max-width:380px;margin:0 auto}
+.lb{font:500 17px "Noto Sans KR",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--gbg);stroke-width:5px;stroke-linejoin:round}
+.pin{font:15px Jua,sans-serif;fill:#fff}
+.legs{list-style:none;padding:0;counter-reset:g}
+.legs li{display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;margin-bottom:12px}
+.legs li::before{counter-increment:g;content:counter(g);width:28px;height:28px;border-radius:50%;background:var(--skin);color:#fff;font:15px/28px Jua,sans-serif;text-align:center}
+.flow{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px}
+.flow li{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:15px}
+.flow li.ar{border:0;background:none;padding:0;color:var(--muted)}
+.refs{font-size:14.5px}
+.refs li{margin-bottom:8px}
+.refs a{overflow-wrap:anywhere}
+footer{font-size:14px;color:var(--muted)}
+footer p{max-width:60em}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}.step{grid-template-columns:2.2em minmax(0,1fr);gap:8px}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+ <div class="wrap">
+  <h1>고구마 육종 수업 노트</h1>
+  <p class="lede">콩 육종을 아는 연구사를 위한 여섯 교시 수업입니다. 아는 콩에서 출발해 모르는 고구마로 한 칸씩 옮겨 갑니다. 3교시 '꽃 피우기'는 여섯 걸음과 그림으로 자세히 풀었습니다.</p>
+  <nav class="nav" aria-label="교시 바로 가기">
+   <a href="#c1"><b>1</b>콩 육종 한 줄</a>
+   <a href="#c2"><b>2</b>고구마의 두 성질</a>
+   <a href="#c3"><b>3</b>꽃 피우기</a>
+   <a href="#c4"><b>4</b>짝 맞추기</a>
+   <a href="#c5"><b>5</b>깔때기로 거르기</a>
+   <a href="#c6"><b>6</b>내 자리</a>
+   <a href="#hw">한 문장과 숙제</a>
+  </nav>
+ </div>
+</header>
+
+<section class="band sec" id="c1">
+ <div class="wrap">
+  <span class="per">1교시</span>
+  <h2>출발점: 콩 육종을 한 줄로 말하면</h2>
+  <p class="quote">두 부모를 교배하고, 여러 세대 자가수분으로 성질을 고정한 뒤, 고정된 계통 중에서 좋은 것을 고른다.</p>
+  <p>왜 고정해야 할까요? 콩은 <b>씨앗으로</b> 농가에 보급되기 때문입니다. 농가가 씨앗을 심을 때마다 똑같은 콩이 나와야 하니, 순계가 될 때까지 F2부터 F6쯤까지 자가수분을 되풀이합니다. 그래서 콩 육종의 앞쪽 몇 년은 사실 '고정하는 시간'입니다.</p>
+  <p>이 한 줄을 기억해 두세요. 고구마는 이 줄에서 두 군데가 바뀝니다.</p>
+ </div>
+</section>
+
+<section class="band sec alt" id="c2">
+ <div class="wrap">
+  <span class="per">2교시</span>
+  <h2>고구마가 콩과 다른 두 가지</h2>
+  <div class="grid2">
+   <div class="box">
+    <h3>① 씨앗이 아니라 '순'으로 번식한다</h3>
+    <p>농가는 고구마 씨앗을 뿌리지 않고 순을 잘라 심습니다. 순을 잘라 심으면 그 포기를 그대로 복사하는 셈입니다. 유전자가 아무리 뒤섞인 잡종이어도 복사본은 원본과 똑같습니다.</p>
+    <p>그래서 고구마는 <b>고정이 필요 없습니다.</b> 좋은 포기 하나를 찾으면 그 포기가 바로 품종 후보입니다.</p>
+   </div>
+   <div class="box">
+    <h3>② 6배체이고, 제 꽃가루로는 씨가 안 맺힌다</h3>
+    <p><b>6배체:</b> 콩은 유전자 한 자리에 카드가 2장인데, 고구마는 6장입니다. 교배하면 엄마 6장 중 3장, 아빠 6장 중 3장을 받아 새 패를 만듭니다. 섞는 경우의 수가 워낙 많아서 씨앗 하나하나가 모두 다른 패를 받습니다.</p>
+    <p><b>자가불화합:</b> 자기 꽃가루로는 씨를 거의 맺지 못합니다. 콩처럼 자가수분으로 순계를 만드는 길이 처음부터 막혀 있습니다.</p>
+   </div>
+  </div>
+  <div class="scroll"><table>
+   <thead><tr><th></th><th>콩</th><th>고구마</th></tr></thead>
+   <tbody>
+    <tr><td>교배 첫 세대</td><td>모두 똑같음</td><td>씨앗마다 모두 다름</td></tr>
+    <tr><td>차이가 드러나는 때</td><td>F2부터</td><td>첫 세대(실생)부터</td></tr>
+    <tr><td>고정</td><td>자가수분을 여러 세대</td><td>필요 없음(순으로 복사)</td></tr>
+    <tr><td>품종이 되는 것</td><td>고정된 계통</td><td>좋은 실생 한 포기의 복사본</td></tr>
+   </tbody>
+  </table></div>
+  <p>비유하면 콩 육종은 <b>레시피를 완성하는 일</b>입니다. 누가 만들어도 같은 맛이 나야 하니까요. 고구마 육종은 <b>빵을 수천 판 구워 보고, 가장 맛있는 한 판을 찾아 통째로 복제하는 일</b>입니다. 레시피는 필요 없지만, 많이 구워 봐야 맛있는 한 판을 만날 확률이 올라갑니다.</p>
+  <div class="chk"><b>확인</b> 콩은 F1 한 포기를 그대로 품종으로 쓸 수 없는데, 고구마는 왜 될까요?</div>
+  <details><summary>답 보기</summary><div><p>고구마는 순으로 복사하니까, 다음 해에도 그 포기와 똑같은 포기가 나오기 때문입니다. 콩 F1은 씨앗으로 다음 세대를 만들면 F2에서 성질이 갈라집니다.</p></div></details>
+ </div>
+</section>
+
+<section class="band sec" id="c3">
+ <div class="wrap">
+  <span class="per">3교시 · 자세히</span>
+  <h2>교배하려면 꽃이 있어야 하는데, 꽃이 안 핀다</h2>
+  <p>3교시는 여섯 걸음으로 잘게 나눴습니다. 한 걸음씩 읽고 넘어가세요.</p>
+
+  <div class="step"><div class="n">1</div><div>
+   <h3>왜 갑자기 꽃 이야기를 할까요?</h3>
+   <p>교배는 엄마 꽃의 암술에 아빠 꽃의 꽃가루를 묻히는 일입니다. 그래서 고구마 육종은 이렇게 이어집니다.</p>
+   <ol class="flow" aria-label="꽃에서 선발까지">
+    <li>꽃이 있어야 교배</li><li class="ar" aria-hidden="true">→</li><li>교배해야 씨앗</li><li class="ar" aria-hidden="true">→</li><li>씨앗이 있어야 실생</li><li class="ar" aria-hidden="true">→</li><li>실생이 있어야 선발</li>
+   </ol>
+   <p>콩은 밭에서 해마다 저절로 꽃이 피니 이걸 걱정할 일이 없었습니다. 고구마는 꽃이 안 피어서 첫 칸부터 막힙니다. 그래서 고구마 육종은 '꽃 피우기'부터 배웁니다.</p>
+  </div></div>
+
+  <div class="step"><div class="n">2</div><div>
+   <h3>식물은 '밤 길이'로 달력을 봅니다</h3>
+   <p>식물은 달력이 없어서 밤이 얼마나 긴지를 재서 계절을 압니다. 고구마는 "밤이 길어졌다 = 꽃 피울 때"로 읽는 식물(단일식물)입니다.</p>
+   <p>콩에서 이미 아시는 내용입니다. 콩도 낮 길이에 따라 꽃 피는 시기가 달라져서, 지역마다 맞는 숙기군이 따로 있습니다. 고구마도 같은 부류인데, 요구하는 밤이 훨씬 깁니다.</p>
+  </div></div>
+
+  <div class="step"><div class="n">3</div><div>
+   <h3>국내 실험이 보여 준 것</h3>
+   <p>무안에서 국내 33품종을 접목 없이 키우며, 낮 길이별로 꽃 핀 품종 수를 센 실험입니다.</p>
+   <div class="bars" role="list" aria-label="낮 길이별로 꽃 핀 품종 수, 33품종 중">
+    <div class="bar" role="listitem"><span>낮 12시간 넘음(8~9월)</span><div class="tr"><i style="width:0"></i></div><b>0</b></div>
+    <div class="bar" role="listitem"><span>낮 10.6~12시간(10~11월, 2~3월)</span><div class="tr"><i style="width:9.1%"></i></div><b>3</b></div>
+    <div class="bar" role="listitem"><span>낮 10~10.5시간(12~1월, 온실)</span><div class="tr"><i style="width:42.4%"></i></div><b>14</b></div>
+   </div>
+   <p class="src">33품종 중 꽃 핀 품종 수. 14품종도 대부분 포기당 1송이쯤이었습니다. 안영섭 외(2009) 표 1.</p>
+   <p>여기서 두 가지를 읽으면 됩니다.</p>
+   <ol>
+    <li><b>우리 밭에서는 안 핍니다.</b> 고구마를 키우는 여름은 낮이 12시간을 넘어서 꽃 스위치가 꺼져 있습니다.</li>
+    <li><b>밤을 길게 해 줘도 혼자서는 꽃이 적습니다.</b> 한겨울에도 33품종 중 14품종만, 그것도 한두 송이 폈습니다. 이걸로는 교배할 꽃이 모자랍니다.</li>
+   </ol>
+  </div></div>
+
+  <div class="step"><div class="n">4</div><div>
+   <h3>해결사: 나팔꽃</h3>
+   <p>나팔꽃(<i>Ipomoea nil</i>)은 밤 길이에 아주 예민한 식물입니다. 어린 싹에 긴 밤을 한 번만 줘도 꽃눈이 생길 만큼 예민해서, 식물학에서 밤 길이 실험용 표준 식물로 씁니다. 게다가 고구마와 같은 나팔꽃속 친척이라 접목이 붙습니다.</p>
+   <ul>
+    <li>고구마: 꽃을 피워야 하는데, 밤 길이를 잘 못 알아챕니다.</li>
+    <li>나팔꽃: 밤 길이를 기가 막히게 알아챕니다.</li>
+   </ul>
+   <p>그래서 둘을 한 몸으로 붙입니다.</p>
+  </div></div>
+
+  <div class="step"><div class="n">5</div><div>
+   <h3>신호가 넘어가는 길: 편지로 생각하기</h3>
+   <div class="figrow">
+    <svg viewBox="0 0 380 540" role="img" aria-label="나팔꽃 대목에 접목한 고구마. 아래쪽 나팔꽃 잎에서 꽃 신호가 만들어져 줄기를 타고 접목 부위를 넘어 위쪽 고구마 순 끝으로 가서 꽃이 핀다.">
+     <defs>
+      <radialGradient id="gF"><stop offset="0" style="stop-color:var(--petall)"/><stop offset=".55" style="stop-color:var(--petall)"/><stop offset="1" style="stop-color:var(--petal)"/></radialGradient>
+      <symbol id="leaf" viewBox="-32 -32 64 64"><path d="M0-30C14-16 28-2 26 12C24 26 10 28 0 18C-10 28-24 26-26 12C-28-2-14-16 0-30Z" fill="var(--leaf)"/></symbol>
+      <symbol id="mgl" viewBox="-30 -30 60 60"><path d="M0 27C-7 19-25 19-27 5C-28-5-19-10-12-6C-14-18-8-28 0-29C8-28 14-18 12-6C19-10 28-5 27 5C25 19 7 19 0 27Z" fill="var(--mg)"/><path d="M0 25V-20M0 5L-16-1M0 5L16-1" stroke="var(--mgd)" stroke-width="1.6" fill="none"/></symbol>
+      <symbol id="fl" viewBox="-32 -32 64 64"><circle r="28" fill="url(#gF)"/><path d="M0-28V28M-27-9L27 9M-17 23L17-23M27-9L-27 9M17 23L-17-23" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/><circle r="8" fill="var(--throat)"/></symbol>
+      <symbol id="potS" viewBox="0 0 60 44"><path d="M3 2H57V10H3Z" fill="var(--potd)"/><path d="M6 10H54L49 43H11Z" fill="var(--pot)"/></symbol>
+      <symbol id="env" viewBox="0 0 26 18"><rect x="1" y="1" width="24" height="16" rx="2" fill="var(--env)" stroke="var(--sig)" stroke-width="1.6"/><path d="M1.5 2L13 10L24.5 2" fill="none" stroke="var(--sig)" stroke-width="1.6"/></symbol>
+      <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="var(--sig)"/></marker>
+     </defs>
+     <rect x="0" y="0" width="380" height="540" rx="16" fill="var(--gbg)"/>
+     <circle cx="38" cy="40" r="15" fill="var(--flesh)"/><circle cx="46" cy="34" r="12" fill="var(--gbg)"/>
+     <text class="lb" x="60" y="46">긴 밤</text>
+     <use href="#potS" x="90" y="452" width="120" height="88"/>
+     <path d="M150 458V250" stroke="var(--mgd)" stroke-width="11" stroke-linecap="round"/>
+     <path d="M148 410L122 402M152 366L178 358M148 322L122 314" stroke="var(--mgd)" stroke-width="3.5" stroke-linecap="round"/>
+     <use href="#mgl" x="72" y="372" width="56" height="56"/>
+     <use href="#mgl" x="172" y="330" width="56" height="56"/>
+     <use href="#mgl" x="72" y="286" width="56" height="56"/>
+     <rect x="136" y="232" width="28" height="24" rx="4" fill="var(--film)" stroke="var(--muted)" stroke-width="1.2"/>
+     <path d="M150 234C147 204 154 178 150 152C148 138 151 126 152 118" stroke="var(--skin)" stroke-width="7" fill="none" stroke-linecap="round"/>
+     <path d="M151 200L176 192M149 172L126 164M151 144L174 136" stroke="var(--skin)" stroke-width="3" stroke-linecap="round"/>
+     <use href="#leaf" x="166" y="164" width="38" height="38"/>
+     <use href="#leaf" x="92" y="136" width="38" height="38"/>
+     <path d="M152 122V104M152 122L182 112" stroke="var(--skin)" stroke-width="3" stroke-linecap="round"/>
+     <use href="#fl" x="130" y="60" width="46" height="46"/>
+     <use href="#fl" x="174" y="92" width="36" height="36"/>
+     <path d="M100 402C120 410 136 410 140 394" stroke="var(--sig)" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+     <path d="M200 358C186 368 172 366 164 354" stroke="var(--sig)" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+     <path d="M100 314C120 322 136 322 140 306" stroke="var(--sig)" stroke-width="2.5" fill="none" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+     <path d="M166 440V134" stroke="var(--sig)" stroke-width="3" fill="none" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+     <use href="#env" x="81" y="392" width="26" height="18"/>
+     <use href="#env" x="197" y="344" width="26" height="18"/>
+     <use href="#env" x="81" y="304" width="26" height="18"/>
+     <use href="#env" x="172" y="236" width="26" height="18"/>
+     <g>
+      <circle cx="262" cy="384" r="14" fill="var(--skin)"/><text class="pin" x="262" y="390" text-anchor="middle">1</text>
+      <text class="lb" x="282" y="390">나팔꽃 잎</text>
+      <circle cx="262" cy="300" r="14" fill="var(--skin)"/><text class="pin" x="262" y="306" text-anchor="middle">2</text>
+      <text class="lb" x="282" y="306">줄기 길</text>
+      <circle cx="262" cy="244" r="14" fill="var(--skin)"/><text class="pin" x="262" y="250" text-anchor="middle">3</text>
+      <text class="lb" x="282" y="250">접목 부위</text>
+      <circle cx="262" cy="96" r="14" fill="var(--skin)"/><text class="pin" x="262" y="102" text-anchor="middle">4</text>
+      <text class="lb" x="282" y="102">고구마</text><text class="lb" x="282" y="124">순 끝</text>
+     </g>
+     <text class="lb" x="20" y="200">위: 고구마</text>
+     <text class="lb" x="20" y="466">아래:</text><text class="lb" x="20" y="490">나팔꽃</text>
+    </svg>
+    <div>
+     <ol class="legs">
+      <li><span><b>나팔꽃 잎</b>이 밤이 길어진 걸 알아채고 "꽃 피워"라는 편지(꽃 신호)를 씁니다. 잎이 안테나입니다.</span></li>
+      <li><span>편지는 양분이 다니는 <b>줄기 속 길(체관)</b>을 타고 위쪽으로 배달됩니다. 그림의 점선입니다.</span></li>
+      <li><span><b>접목 부위</b>는 두 동네를 잇는 다리입니다. 잘 붙어야 편지가 건너가고, 건너는 데 4일쯤 걸립니다(Takeno 1991).</span></li>
+      <li><span>편지를 받은 <b>고구마 순 끝</b>이 "꽃 피울 때구나" 하고 꽃눈을 만들고, 고구마 꽃이 핍니다.</span></li>
+     </ol>
+     <p>실제로 짧은 낮을 줘도 꽃눈을 하나도 안 만들던 고구마 품종이 나팔꽃에 접목하자 꽃을 피운 실험이 있습니다(Takeno 1991). 국내 실험에서도 혼자서는 거의 안 피던 품종들이 접목하자 대부분 피었습니다(안영섭 외 2009).</p>
+    </div>
+   </div>
+   <p>이 비유를 알면 2권 그림의 작업 규칙이 왜 그런지 저절로 풀립니다.</p>
+   <div class="scroll"><table>
+    <thead><tr><th>2권의 작업</th><th>이유</th></tr></thead>
+    <tbody>
+     <tr><td>고구마는 위, 나팔꽃은 아래</td><td>꽃은 줄기 끝 쪽에 생기니, 꽃을 얻고 싶은 고구마를 위에 둡니다.</td></tr>
+     <tr><td>나팔꽃 잎은 따지 않기</td><td>편지 쓰는 사람을 없애면 편지가 안 옵니다.</td></tr>
+     <tr><td>그늘에서 흔들리지 않게 붙이기</td><td>다리가 다 놓여야 편지가 건넙니다.</td></tr>
+     <tr><td>나팔꽃 곁순·꽃봉오리 따기</td><td>힘이 원줄기로 가서 줄기가 굵어지고, 굵어야 쪼개서 꽂기 쉽습니다.</td></tr>
+     <tr><td>빛 10시간, 어둠 14시간</td><td>나팔꽃 잎에게 "밤이 길다"고 알려 주는 일입니다.</td></tr>
+    </tbody>
+   </table></div>
+  </div></div>
+
+  <div class="step"><div class="n">6</div><div>
+   <h3>시간 순서</h3>
+   <ol class="flow" aria-label="접목에서 교배까지">
+    <li>접목</li><li class="ar" aria-hidden="true">→</li><li>그늘에서 붙이기</li><li class="ar" aria-hidden="true">→</li><li>짧은 낮 처리</li><li class="ar" aria-hidden="true">→</li><li>꽃봉오리</li><li class="ar" aria-hidden="true">→</li><li>꽃이 피면 교배(4교시)</li>
+   </ol>
+   <p>일본 NARO 현장에서는 접목하고 한 달쯤 지나면 꽃이 핀다고 합니다. 국내 실험에서는 매일 수레로 암실에 넣고 빼는 것보다, 겨울의 짧은 낮에 그대로 두었을 때 꽃이 더 잘 피었습니다. 날마다 옮기다 보면 빼먹는 날이 생기고, 화분이 흔들려 나팔꽃 뿌리가 스트레스를 받았을 거라고 연구진은 추정했습니다.</p>
+   <p>다만 33품종 중 목계1호 등 8품종은 접목해도 꽃이 잘 피지 않았습니다. 모든 품종이 되는 건 아닙니다.</p>
+  </div></div>
+
+  <h3>3교시 한 줄 정리</h3>
+  <p class="one">고구마는 혼자서는 꽃 신호를 잘 못 만들어서, 밤 길이를 잘 느끼는 나팔꽃 잎의 신호를 빌린다. 접목은 그 신호가 건너오는 다리다.</p>
+  <div class="chk"><b>확인 문제</b>
+   <ol style="margin:6px 0 0">
+    <li>무안 실험에서 8~9월에 꽃 핀 품종이 0이었던 이유는 무엇일까요?</li>
+    <li>짧은 낮 처리는 고구마와 나팔꽃 중 누구에게 "밤이 길다"를 알려 주려는 걸까요?</li>
+    <li>접목한 뒤 나팔꽃 잎을 모두 따 버리면 어떻게 될까요?</li>
+   </ol>
+  </div>
+  <details><summary>답 보기</summary><div><ol>
+   <li>8~9월은 낮이 12시간을 넘어서 밤이 짧기 때문입니다. 고구마는 긴 밤을 느껴야 꽃을 피웁니다.</li>
+   <li>나팔꽃입니다. 밤 길이를 재고 꽃 신호를 만드는 쪽이 나팔꽃 잎이기 때문입니다.</li>
+   <li>긴 밤을 느낄 안테나가 없어져 꽃 신호가 만들어지지 않으니, 고구마에 꽃이 잘 피지 않습니다.</li>
+  </ol></div></details>
+ </div>
+</section>
+
+<section class="band sec alt" id="c4">
+ <div class="wrap">
+  <span class="per">4교시</span>
+  <h2>꽃이 피면: 짝 맞추기</h2>
+  <p>꽃이 폈다고 아무 품종끼리나 교배되지는 않습니다.</p>
+  <h3>교잡불화합군</h3>
+  <p>고구마 품종들은 몇 개의 '군'으로 나뉘고, 같은 군끼리는 씨가 거의 맺히지 않습니다. 자물쇠와 열쇠가 맞지 않는 것과 같습니다. 그래서 부모를 고를 때 "좋은 성질"을 본 다음 "서로 다른 군인가"를 확인합니다.</p>
+  <h3>교배 방법 두 가지</h3>
+  <div class="grid2">
+   <div class="box">
+    <h3>인공교배</h3>
+    <p>고구마꽃은 아침에 피어 낮에 오므라듭니다. 그래서 전날 오후에 봉오리를 묶어 두고, 다음 날 아침 꽃가루를 묻힌 뒤 다시 묶고 이름표를 답니다. 엄마와 아빠를 모두 압니다.</p>
+   </div>
+   <div class="box">
+    <h3>집단교배</h3>
+    <p>여러 부모를 한곳에 심어 벌이 꽃가루를 섞게 합니다. 엄마만 알고 아빠는 모르지만, 씨앗을 많이 얻습니다.</p>
+   </div>
+  </div>
+  <p>꼬투리 하나에 씨앗은 최대 4개, 인공교배로는 보통 1~2개입니다. 씨껍질이 단단해서 상처를 내거나 처리한 뒤 뿌립니다.</p>
+  <p>규모를 감으로 잡아 보면, 일본 NARO는 봄·가을 두 번 200~300조합을 교배해 해마다 씨앗 5만~7만 개를 얻습니다(Katayama 외 2017).</p>
+ </div>
+</section>
+
+<section class="band sec" id="c5">
+ <div class="wrap">
+  <span class="per">5교시</span>
+  <h2>씨앗에서 품종까지: 깔때기로 거르기</h2>
+  <p>이제 2교시의 핵심이 힘을 씁니다. 씨앗 하나가 곧 품종 후보 하나이니, 육종은 "아주 많이 키워 보고 해마다 걸러 내는 깔때기"가 됩니다. 아래는 일본 NARO의 실제 숫자입니다.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>연차</th><th>하는 일</th><th>남는 수</th><th>시험 규모</th></tr></thead>
+   <tbody>
+    <tr><td>1년차</td><td>교배</td><td>씨앗 5만 개쯤</td><td>–</td></tr>
+    <tr><td>2년차</td><td>실생 선발</td><td>3,000포기</td><td>한 포기씩, 반복 없음</td></tr>
+    <tr><td>3년차</td><td>계통 선발</td><td>300</td><td>8포기씩</td></tr>
+    <tr><td>4년차</td><td>계통 선발</td><td>50</td><td>20포기씩</td></tr>
+    <tr><td>5년차</td><td>예비 생산력검정</td><td>15</td><td>2반복</td></tr>
+    <tr><td>6~10년차</td><td>생산력검정 → 품종 등록</td><td>8 미만</td><td>3반복</td></tr>
+   </tbody>
+  </table></div>
+  <p class="src">Katayama 외(2017) 그림 2. 자세한 수치는 <a href="https://claude.ai/artifact/DKN6crsyQFVkVPRFoKWY4V">Katayama 2017 한국어 읽기 안내</a>에 있습니다.</p>
+  <p>콩 전문가가 여기서 자주 걸려 넘어지는 곳이 두 군데 있습니다.</p>
+  <div class="grid2">
+   <div class="box">
+    <h3>① '계통'의 뜻이 다릅니다</h3>
+    <p>콩의 계통은 자가수분으로 고정해 가는 <b>집단</b>입니다. 고구마의 계통은 실생 <b>한 포기를 순으로 늘린 복사본 묶음</b>입니다.</p>
+    <p>그래서 고구마 계통은 해가 지나도 성질이 바뀌지 않고, 해마다 하는 일은 "더 정확하게 재 보기"뿐입니다.</p>
+   </div>
+   <div class="box">
+    <h3>② 고정이 없는데 왜 10년이나 걸릴까요?</h3>
+    <p>순을 늘리는 속도가 느리기 때문입니다. 실생 한 포기에서 얻는 순은 몇 개뿐이라, 첫해에는 한 포기만 보고 겉모습으로 큰 결점만 거릅니다. 순이 늘어날 때마다 포기 수와 반복을 키워 수량과 맛을 정밀하게 잽니다.</p>
+    <p>고구마 육종의 시간은 '고정'이 아니라 '증식과 정밀 평가'에 들어갑니다.</p>
+   </div>
+  </div>
+  <p>하나 더 있습니다. 순으로 계속 복사하면 바이러스도 함께 복사됩니다. 그래서 좋은 계통은 <b>무병묘</b>로 깨끗하게 유지해야 합니다. 콩에는 없는 일입니다.</p>
+  <div class="chk"><b>확인</b> 실생 1년차의 수량 순위를 그대로 믿으면 안 되는 이유는?</div>
+  <details><summary>답 보기</summary><div><p>한 포기에 반복도 없어서 환경 오차가 크기 때문입니다. 그래서 첫해에는 겉모습과 큰 결점 위주로 거릅니다.</p></div></details>
+ </div>
+</section>
+
+<section class="band sec alt" id="c6">
+ <div class="wrap">
+  <span class="per">6교시</span>
+  <h2>그럼 연구사님 자리에서는?</h2>
+  <p>교배와 초기 선발은 보통 중앙 기관(무안 소득식량작물연구소)이 맡습니다. 도 농업기술원은 지역적응시험, 우리 지역에 맞는 계통 평가, 재배법 시험 쪽에 참여할 가능성이 높습니다.</p>
+  <p>다만 이것은 추측이니, <a href="https://claude.ai/artifact/GrbYDP7BLsRzz7AjehbJ4v">2권</a>의 '담당자에게 물어볼 일곱 가지'로 직접 확인하세요. 특히 6번 질문(도원이 참여할 수 있는 단계)이 업무 범위를 정해 줄 질문입니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="hw">
+ <div class="wrap">
+  <h2>오늘의 한 문장</h2>
+  <p class="one">고구마 육종은 접목으로 꽃을 피우고 → 서로 맞는 짝끼리 교배해 씨앗을 많이 받고 → 씨앗 하나하나를 품종 후보로 보고 → 순으로 늘려 가며 몇 년 동안 걸러 내는 일이다. 고정은 필요 없다.</p>
+  <h3>숙제 3문제</h3>
+  <ol>
+   <li>콩 육종에는 꼭 필요한데 고구마 육종에는 필요 없는 단계는 무엇이고, 왜 필요 없나요?</li>
+   <li>접목할 때 고구마가 위, 나팔꽃이 아래인 이유를 '잎'과 '신호'라는 말을 넣어 설명해 보세요.</li>
+   <li>집단교배로 받은 씨앗과 인공교배로 받은 씨앗은 무엇이 다른가요?</li>
+  </ol>
+  <details><summary>답 보기(먼저 스스로 적어 본 뒤에)</summary><div><ol>
+   <li>자가수분으로 성질을 고정하는 단계입니다. 고구마는 순으로 복사해 번식하니 한 포기의 성질이 그대로 이어지고, 자가불화합이라 자가수분 자체도 어렵습니다.</li>
+   <li>밤 길이를 잘 느끼는 나팔꽃 잎이 꽃 신호를 만들고, 신호는 줄기를 타고 위쪽 순 끝으로 갑니다. 꽃을 얻고 싶은 것은 고구마이므로 고구마를 위에 두고, 신호를 만드는 나팔꽃 잎은 아래에 남깁니다.</li>
+   <li>인공교배 씨앗은 엄마와 아빠를 모두 알고, 집단교배 씨앗은 엄마만 압니다. 집단교배는 대신 씨앗을 많이 얻습니다.</li>
+  </ol></div></details>
+ </div>
+</section>
+
+<section class="band" id="refs">
+ <div class="wrap">
+  <h2>이 수업에 쓴 자료</h2>
+  <ul class="refs">
+   <li>안영섭 외(2009). 고구마 품종별 개화성 및 화기특성. 한국작물학회지 54(4):433–440. <a href="https://koreascience.kr/article/JAKO200912368299989.page">KoreaScience</a> — 3교시의 33품종 실험, 접목 방법</li>
+   <li>Takeno(1991). Flowering response of <i>Ipomoea batatas</i> scions grafted onto <i>Pharbitis nil</i> stocks. Physiologia Plantarum. <a href="https://doi.org/10.1111/j.1399-3054.1991.tb02487.x">doi:10.1111/j.1399-3054.1991.tb02487.x</a> — 신호가 접목 부위를 넘는 데 걸리는 시간</li>
+   <li>Katayama K 외(2017). Recent progress in sweetpotato breeding and cultivars for diverse applications in Japan. Breed Sci 67(1):3–14. <a href="https://doi.org/10.1270/jsbbs.16129">doi:10.1270/jsbbs.16129</a> — 4·5교시의 일본 NARO 규모와 일정</li>
+   <li>NARO 직원 블로그 「サツマイモの花を咲かせてみせましょう!の巻」. <a href="https://www.naro.go.jp/diversity/narorin/blog/karc/060658.html">웹 페이지</a> — 접목 한 달쯤 뒤 개화</li>
+   <li>국제감자센터(CIP). 고구마 유전자원 증식 지침. <a href="https://cropgenebank.sgrp.cgiar.org/index.php/regeneration-guidelines-of-crops/sweet-potato-mainmenu-413">웹 페이지</a> — 접목, 단일 처리, 인공교배 방법</li>
+  </ul>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>작성일: 2026년 12월 8일. 공개된 논문과 기관 자료로 만든 공부용 노트이며, 그림은 새로 그렸습니다.</p>
+  <p>함께 보기: <a href="https://claude.ai/artifact/Q8GkQ1ukrvV43f8sXih59t">1권 고구마 공부 그림책</a> · <a href="https://claude.ai/artifact/GrbYDP7BLsRzz7AjehbJ4v">2권 고구마 육종 이해하기</a> · <a href="https://claude.ai/artifact/DKN6crsyQFVkVPRFoKWY4V">Katayama 2017 한국어 읽기 안내</a></p>
+ </div>
+</footer>
+
+<script>
+{
+ const calm=matchMedia('(prefers-reduced-motion: reduce)');
+ document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[href^="#"]');
+  if(!a)return;
+  const id=decodeURIComponent(a.getAttribute('href').slice(1));
+  const t=id&&document.getElementById(id);
+  if(!t)return;
+  e.preventDefault();
+  t.scrollIntoView({behavior:calm.matches?'auto':'smooth',block:'start'});
+  if(/^https?:$/.test(location.protocol)){try{history.replaceState(null,'','#'+id)}catch(err){}}
+ });
+}
+</script>
+</body>
+</html>
