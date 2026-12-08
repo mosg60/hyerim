@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katayama 2017 한국어 읽기 안내</title>
+<meta name="claude:search" content="일본 고구마 육종 리뷰 논문 Katayama 외 2017(Breeding Science)을 원문 순서대로 따라가며 한국어로 풀어 쓴 읽기 안내. 원문 구성과 중요도, 장별 요점, 그림 2의 연차별 계통 수와 포기·반복 수를 정리한 표, 용도별 일본 품종 요약표, 연구사 업무에 바로 쓸 점, 원문 용어 사전. 번역본이 아니라 해설이며 원문 무료 링크가 맨 위에 있다. 자주색 고구마 색의 그림책 시리즈 화면.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a reading companion volume: explains the paper in the reader's language, never stands in for it
+   IDEA the paper's own table of contents as the spine: each section gets a star rating, a few plain points, and the original heading to find it by
+   PICTURE one redrawn funnel of the NARO scheme (Fig. 2 numbers), nothing else decorative
+   COLOUR white paper, sweet potato red-purple dominant, flesh yellow for the not-a-translation note
+   TYPE Jua (rounded Korean display) + Noto Sans KR text
+   LAYOUT title band with source links, notice, section map table, one band per paper section, takeaways, glossary */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#160f14);--ink:light-dark(#26161f,#f4e9ef);--muted:light-dark(#6a5560,#bfaab5);
+--line:light-dark(#eadde3,#3a2b33);--card:light-dark(#ffffff,#20171d);--sky:light-dark(#d6ecfb,#1b2846);
+--leaf:light-dark(#3f8f3f,#5aac57);--skin:light-dark(#a32a5c,#c8487f);--skind:light-dark(#6e1a3f,#8f2a57);--skinl:light-dark(#d45f8d,#e07aa2);
+--flesh:light-dark(#f6b73c,#f2c05a);--memo:light-dark(#fff4d6,#33270f);--memoline:light-dark(#f1d68f,#5e4a1d);
+--spb:light-dark(#fbeef3,#2a1420);--band:light-dark(#5b1838,#3d0f25)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.2;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--skin)}
+a:focus-visible{outline:3px solid var(--flesh);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.top{background:var(--sky)}
+.top h1{font-size:clamp(34px,5.4vw,58px);color:var(--skind)}
+:root[data-theme=dark] .top h1{color:var(--flesh)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .top h1{color:var(--flesh)}}
+.cite0{font-size:17px;margin:14px 0 0;max-width:52em}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:var(--skin);color:#fff;text-decoration:none;font-weight:500}
+.links a.sec2{background:transparent;color:var(--skin);border:2px solid var(--skin)}
+.links a:hover{background:var(--skind);color:#fff}
+.note{background:var(--memo);border:1px solid var(--memoline);border-radius:12px;padding:14px 18px;margin-top:22px;max-width:52em}
+.note b{display:block;font-size:17px;margin-bottom:4px}
+.note p{margin:0 0 8px}.note p:last-child{margin:0}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav.scroll a:hover{background:var(--memo)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.sec{border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,38px)}
+.orig{display:block;font:500 14px "Noto Sans KR",sans-serif;color:var(--muted);margin:6px 0 4px;letter-spacing:0}
+.stars{color:var(--skin);font-size:18px;letter-spacing:2px}
+.why{color:var(--muted);margin:6px 0 18px;max-width:50em}
+.pts{margin:0;padding-left:1.25em;max-width:52em}
+.pts li{margin-bottom:10px}
+.pts li::marker{color:var(--skin)}
+.pts b{font-weight:700}
+h3{font-size:22px;margin:26px 0 10px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--muted);font-weight:700;border-bottom:2px solid var(--ink)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.map td:first-child{font-weight:700}
+.map a{text-decoration:none}
+.funnel{display:grid;gap:8px;margin:8px 0 4px}
+.fr{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;align-items:center}
+.fr .y{font:20px/1.1 Jua,sans-serif;color:var(--skin);text-align:right}
+.fr .bx{position:relative;border-radius:10px;background:var(--spb);border:1px solid var(--line);padding:9px 12px;overflow:hidden}
+.fr .bx i{position:absolute;inset:0 auto 0 0;background:light-dark(#f3c9da,#4a1d33);z-index:0}
+.fr .bx>*{position:relative;z-index:1}
+.fr .bx b{font-size:16px}
+.fr .bx .cnt{float:right;font-weight:700;font-variant-numeric:tabular-nums}
+.fr .bx small{display:block;color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:2px}
+.fnote{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card)}
+.box h3{margin-top:0}
+.cv td:first-child{font-weight:700;white-space:nowrap}
+.cv td:first-child span{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.use{list-style:none;margin:0;padding:0;counter-reset:u;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.use li{counter-increment:u;border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;position:relative;background:var(--card)}
+.use li::before{content:counter(u);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--skin);color:#fff;font:16px/28px Jua,sans-serif;text-align:center}
+.use b{display:block}
+.mapband{background:var(--band);color:#fff}
+.mapband h2{color:#fff}
+.mapband p{color:#f6e4ec;max-width:50em;margin:8px 0 0;font-size:17px}
+.gl td:first-child{font-weight:700}
+.gl td:nth-child(2){white-space:nowrap}
+footer{font-size:14px;color:var(--muted)}
+footer p{max-width:60em;margin:0 0 8px}
+@media(max-width:640px){
+ table{font-size:14px}th,td{padding:8px 6px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .stack td{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:10px;border:0;padding:3px 0;white-space:normal}
+ .stack td::before{content:attr(data-l);color:var(--muted);font-weight:500}
+ .stack td:first-child{display:block;font-size:16.5px;padding-bottom:4px}
+ .stack td:first-child::before{content:none}
+ .fr{grid-template-columns:3.6em minmax(0,1fr);gap:8px}.fr .y{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header class="band top">
+ <div class="wrap">
+  <h1>일본 고구마 육종 리뷰, 한국어로 읽기</h1>
+  <p class="cite0">Katayama K, Kobayashi A, Sakai T, Kuranouchi T, Kai Y (2017). Recent progress in sweetpotato breeding and cultivars for diverse applications in Japan. <i>Breeding Science</i> 67(1):3–14. <a href="https://doi.org/10.1270/jsbbs.16129">doi:10.1270/jsbbs.16129</a></p>
+  <div class="links">
+   <a href="https://www.jstage.jst.go.jp/article/jsbbs/67/1/67_16129/_pdf">원문 PDF 받기 (J-STAGE, 무료)</a>
+   <a class="sec2" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5407919/">웹에서 원문 보기 (PMC)</a>
+  </div>
+  <div class="note">
+   <b>이 페이지는 번역본이 아니라 읽기 안내입니다</b>
+   <p>공식 한국어 번역본은 찾지 못했습니다. 이 논문은 무료로 공개되어 있지만, 이용 조건(CC BY-NC-ND 3.0)이 원문을 고쳐 만든 결과물의 배포를 막고 있어 번역본을 만들어 드릴 수 없습니다. 대신 원문의 장 순서를 그대로 따라가며 요점을 한국어로 풀어 썼습니다.</p>
+   <p>원문 PDF를 옆에 띄워 두고, 각 장의 영어 제목으로 위치를 찾아 함께 읽으세요. 혼자 읽을 때 브라우저의 '한국어로 번역' 기능을 써도 되지만, 병 이름·품종 이름·육종 용어가 엉뚱하게 옮겨지는 일이 많습니다. 맨 아래 용어 사전과 맞춰 보세요.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="이 페이지의 부분">
+ <a href="#map">원문 지도</a><a href="#s1">서론</a><a href="#s2">육종 절차</a><a href="#s3">식용 품종</a><a href="#s4">가공용 품종</a><a href="#s5">소주·전분용</a><a href="#s6">앞으로의 과제</a><a href="#use">우리 일에 쓸 점</a><a href="#words">용어 사전</a>
+</nav>
+
+<main>
+<section class="band sec" id="map">
+ <div class="wrap">
+  <h2>원문 지도</h2>
+  <p class="why">본문은 여섯 장과 그림 3개, 표 3개로 되어 있습니다. 육종을 이해하려면 2장과 그림 2가 핵심이고, 3~5장의 품종 소개는 표만 봐도 충분합니다.</p>
+  <div class="scroll"><table class="map stack">
+   <thead><tr><th>원문 장 제목</th><th>우리말</th><th>중요도</th><th>먼저 볼 것</th></tr></thead>
+   <tbody>
+    <tr><td><a href="#s2">Breeding procedure in Japan</a></td><td data-l="우리말">일본의 육종 절차</td><td data-l="중요도"><span class="stars">★★★</span></td><td data-l="먼저 볼 것">본문 다섯 문단 전부, 그림 2</td></tr>
+    <tr><td><a href="#s6">Future prospects</a></td><td data-l="우리말">앞으로의 과제</td><td data-l="중요도"><span class="stars">★★</span></td><td data-l="먼저 볼 것">생산비, 저장, 기후변화, 유전체 문단</td></tr>
+    <tr><td><a href="#s3">Breeding objectives and cultivars for table use</a></td><td data-l="우리말">식용 품종의 육종 목표</td><td data-l="중요도"><span class="stars">★★</span></td><td data-l="먼저 볼 것">첫 문단(단맛의 원리), 표 1, 그림 3</td></tr>
+    <tr><td><a href="#s1">Introduction</a></td><td data-l="우리말">서론</td><td data-l="중요도"><span class="stars">★</span></td><td data-l="먼저 볼 것">첫 문단(6배체·불화합성), 일본 생산 문단, 그림 1</td></tr>
+    <tr><td><a href="#s4">… for processed foods</a></td><td data-l="우리말">가공용 품종</td><td data-l="중요도"><span class="stars">★</span></td><td data-l="먼저 볼 것">표 2, 안토시아닌 문단</td></tr>
+    <tr><td><a href="#s5">… for raw materials of alcohol and starch</a></td><td data-l="우리말">소주·전분 원료용 품종</td><td data-l="중요도"><span class="stars">★</span></td><td data-l="먼저 볼 것">표 3</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band sec" id="s1">
+ <div class="wrap">
+  <h2>1. 서론</h2><span class="orig">원문: Introduction</span>
+  <p class="why">고구마가 어떤 작물이고 일본에서 어떻게 쓰여 왔는지 정리한 장입니다.</p>
+  <ul class="pts">
+   <li><b>유전적 특징:</b> 메꽃과, 같은 종의 염색체가 여섯 벌인 동질6배체(2n=6x=90)입니다. 2배체 야생종 <i>Ipomoea trifida</i>가 가장 유력한 조상으로 꼽힙니다. 대부분 품종이 자가·교잡불화합이고, 꽃이 잘 안 피고, 씨가 잘 안 맺힙니다. 타가수분, 배수성, 영양번식이 겹쳐 유전적으로 매우 섞여 있습니다(이형접합성이 높음).</li>
+   <li><b>전파:</b> 중남미 열대 저지대가 기원지로 추정됩니다. 콜럼버스 이후 세계로 퍼졌고, 일본에는 1597~1609년 사이 중국을 거쳐 들어와 17~18세기에 구황작물로 퍼졌습니다.</li>
+   <li><b>재배 특성:</b> 온대에서는 서리 없는 기간이 5개월 이상 필요합니다. 손이 덜 가고, 척박한 땅과 태풍·가뭄에 강합니다. 줄기와 잎에서 질소를 고정하는 내생 미생물이 보고되었습니다.</li>
+   <li><b>생산:</b> 2013년 세계 생산 약 1억 300만 t, 그중 중국이 68.6%입니다. 일본은 약 94만 t(약 3.8만 ha, ha당 24.4 t)입니다. 일본 생산은 전후 식량난 때인 1955년 약 700만 t으로 정점을 찍은 뒤 줄어 지금은 100만 t 안팎입니다.</li>
+   <li><b>용도 변화(그림 1):</b> 전쟁 전에는 자급 작물, 전후에는 전분 원료였습니다. 지금은 식용이 소비의 약 45%로 가장 많고, 가공식품용이 약 10%까지 늘었습니다. 전분용은 값싼 수입 옥수수·카사바에 밀려 줄었고, 2005년에는 소주용 소비가 전분용을 넘었습니다.</li>
+   <li><b>육종 주체:</b> 일본의 고구마 육종은 주로 농연기구(NARO)의 두 육종 그룹이 용도별로 나눠 맡습니다.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band sec" id="s2">
+ <div class="wrap">
+  <h2>2. 일본의 육종 절차</h2><span class="orig">원문: Breeding procedure in Japan · 그림 2</span>
+  <p class="why">이 논문에서 가장 중요한 장입니다. 요점은 다섯 가지입니다.</p>
+  <div class="two">
+   <ol class="pts">
+    <li><b>누가 하나:</b> NARO 안의 두 그룹이 나눠 맡습니다. 쓰쿠바의 NICS는 식용, 규슈 미야코노조의 KARC/NARO는 가공·원료용이 중심입니다.</li>
+    <li><b>왜 어렵나:</b> 6벌 염색체가 같은 종류라 유전 비율이 독특합니다. 유전자 하나짜리 형질도 양적 형질처럼 보일 수 있어, 자손의 분리를 미리 계산해 보는 일이 중요하다고 합니다.</li>
+    <li><b>재료는 어디서:</b> 두 그룹이 품종·계통·재래종·외국 도입종 약 3,000점을 대부분 덩이뿌리로 해마다 심어 이어 가며, 해마다 일부를 특성 평가합니다.</li>
+    <li><b>교배 준비:</b> 키 작은 나팔꽃 '기다치아사가오'에 접목해 꽃을 피웁니다(3주 뒤 꽃눈, 두 달 넘게 개화). 불화합군은 A~P 16개이고, 검정 품종과 교배해 꽃가루관을 형광현미경으로 보는 방법으로 A~E와 '그 밖의 군'을 가립니다. 교배는 KARC/NARO가 두 그룹 몫을 맡아 봄·가을에 하고, 씨앗은 해마다 5만~7만 개입니다.</li>
+    <li><b>선발과 검정:</b> 해마다 계통 수를 줄이고 남은 계통의 양을 늘립니다(그림 2 표). 6년차부터 지방번호를 붙여 저항성 검정과 여러 현의 시험을 거치고, 교배부터 품종까지 8년 넘게 걸립니다. 저항성 검정은 검은무늬병, 덩굴쪼김병, soil rot, 뿌리혹선충, 뿌리썩이선충입니다.</li>
+   </ol>
+   <div class="box" aria-label="NARO 고구마 육종 연차별 규모">
+    <h3>그림 2를 표로 옮기면</h3>
+    <div class="funnel">
+     <div class="fr"><span class="y">1년차</span><div class="bx"><i style="width:100%"></i><span class="cnt">씨앗 50,000</span><b>교배</b><small>부모·조합 선정, 접목으로 개화 유도, 자가·교잡불화합성 판별</small></div></div>
+     <div class="fr"><span class="y">2년차</span><div class="bx"><i style="width:74%"></i><span class="cnt">3,000포기</span><b>실생 개체 선발</b><small>1포기 · 반복 1 · 덩이뿌리 겉모습</small></div></div>
+     <div class="fr"><span class="y">3년차</span><div class="bx"><i style="width:53%"></i><span class="cnt">300계통</span><b>계통 선발</b><small>계통당 8포기 · 반복 1 · 건물률, 식미</small></div></div>
+     <div class="fr"><span class="y">4년차</span><div class="bx"><i style="width:36%"></i><span class="cnt">50계통</span><b>계통 선발</b><small>20포기 · 반복 1 · 수량, 건물률, 병 저항성, 식미</small></div></div>
+     <div class="fr"><span class="y">5년차</span><div class="bx"><i style="width:25%"></i><span class="cnt">15계통</span><b>예비 생산력검정</b><small>32·48포기 · 반복 2 · 수량, 건물률, 전분 함량, 병 저항성, 저장성, 식미</small></div></div>
+     <div class="fr"><span class="y">6년차</span><div class="bx"><i style="width:19%"></i><span class="cnt">8계통 미만</span><b>생산력검정</b><small>40·48포기 · 반복 3 · 지역적응시험, 특정 형질 시험, 지방번호 계통으로 선발</small></div></div>
+     <div class="fr"><span class="y">7~10년차</span><div class="bx"><i style="width:19%"></i><span class="cnt">8계통 미만</span><b>생산력검정</b><small>40·48포기 · 반복 3 · 현의 장려품종 결정 시험, 가공 적성 평가 → 신품종 등록</small></div></div>
+    </div>
+    <p class="fnote">원문 그림 2의 수치를 우리말 표로 다시 정리했습니다. 괄호 속 숫자는 '포기 수/반복 수'라고 그림 설명에 적혀 있습니다. 숫자가 둘(32·48, 40·48)인 칸의 이유는 원문에 없습니다. 분홍 막대 길이는 개수의 자릿수(로그 눈금)에 맞췄습니다.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="s3">
+ <div class="wrap">
+  <h2>3. 식용 품종의 육종 목표</h2><span class="orig">원문: Breeding objectives and cultivars for table use · 표 1 · 그림 3</span>
+  <ul class="pts">
+   <li><b>목표:</b> 식미, 겉모습, 병해충 저항성, 수량. 식미는 단맛과 질감 두 가지로 갈립니다.</li>
+   <li><b>단맛의 원리:</b> 가열하면 전분이 호화(풀처럼 풀림)되고, 베타아밀레이스가 이를 맥아당으로 바꿉니다. 그래서 익히면 달아집니다. 맥아당이 얼마나 생기는지는 <b>베타아밀레이스 활성</b>과 <b>전분 호화 온도</b>에 달려 있습니다.</li>
+   <li><b>연작 문제:</b> 식용 고구마 단작이 늘면서 soil rot와 뿌리혹선충 같은 토양 병해가 늘었고, 이 저항성도 중요한 목표입니다.</li>
+   <li><b>소비자 취향 변화:</b> 지난 20년 동안 단맛이 강하고 약간 촉촉한 질감이 선호되었습니다. 군고구마(야키이모)가 인기를 얻었고, 아시아 수출도 늘고 있습니다.</li>
+   <li><b>그림 3:</b> 찐 고구마의 당도(brix%)와 질감으로 품종을 나눈 그림입니다. 최근 품종 대부분이 고당도·약간 촉촉 쪽에 모여 있고, 이들은 베타아밀레이스 활성이 높거나 전분 호화 온도가 낮습니다. 고당도 품종을 만들 때 이 두 특성을 보라는 뜻입니다.</li>
+  </ul>
+  <h3>품종 한눈에 보기 (본문과 표 1 요약)</h3>
+  <div class="scroll"><table class="cv stack">
+   <thead><tr><th>품종</th><th>육성</th><th>요점</th></tr></thead>
+   <tbody>
+    <tr><td>Kokei No.14<span>고계14호</span></td><td data-l="육성">1945, 고치현</td><td data-l="요점">서일본 주력. 무난한 당도·질감, 적응성 넓음. soil rot·뿌리혹선충에 약함</td></tr>
+    <tr><td>Beniazuma<span>베니아즈마</span></td><td data-l="육성">1984, 현 NICS</td><td data-l="요점">동일본 주력. 분질(포슬포슬), 맛 좋음. 싹은 잘 나지만 저장성 낮음</td></tr>
+    <tr><td>Annou-beni 등<span>안노이모 계열</span></td><td data-l="육성">1998, 가고시마현</td><td data-l="요점">다네가시마 재래종에서 선발. 매우 달고 촉촉해 고당도 유행의 출발점</td></tr>
+    <tr><td>Benimasari<span>베니마사리</span></td><td data-l="육성">2001, KARC</td><td data-l="요점">수량 고계14호의 115%(표 1). 검은무늬병 저항</td></tr>
+    <tr><td>Quick Sweet<span>퀵 스위트</span></td><td data-l="육성">2002, NICS</td><td data-l="요점">전분 호화 온도가 약 20℃ 낮아 전자레인지로 빨리 익혀도 맛있음. 열성 유전자 하나가 정하는 형질</td></tr>
+    <tr><td>Purple Sweet Lord<span>퍼플 스위트 로드</span></td><td data-l="육성">2002, NICS</td><td data-l="요점">자색. 다섯 계통의 꽃가루를 섞어 교배했고, 나중에 DNA 마커로 아빠가 Kanto No.99임을 확인</td></tr>
+    <tr><td>Beniharuka<span>베니하루카</span></td><td data-l="육성">2007, KARC</td><td data-l="요점">대표 고당도 품종. 수확 직후엔 약간 분질이지만 한 달쯤 저장하면 더 달고 촉촉해짐. 적응성 넓음</td></tr>
+    <tr><td>Himeayaka<span>히메아야카</span></td><td data-l="육성">2009, NICS</td><td data-l="요점">한 끼용 작은 덩이뿌리(평균 약 140 g). 군고구마용</td></tr>
+    <tr><td>Aikomachi<span>아이코마치</span></td><td data-l="육성">2012, NICS</td><td data-l="요점">조리 후 검게 변하는 일이 적고 건물률 높아 전통 과자 가공에 적합</td></tr>
+   </tbody>
+  </table></div>
+  <p class="fnote">육성 연도는 본문 기준입니다. Benimasari와 Beniharuka는 표 1의 연도가 본문보다 1년 늦게 적혀 있습니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="s4">
+ <div class="wrap">
+  <h2>4. 가공용 품종</h2><span class="orig">원문: Breeding objectives and cultivars for processed foods · 표 2</span>
+  <ul class="pts">
+   <li><b>배경:</b> 1980년대 후반부터 남규슈에서 줄어드는 전분용 품종을 대신할 가공용 품종을 육성했습니다. 결과물이 베타카로틴·안토시아닌이 많은 품종으로, 천연 색소, 페이스트, 가루, 주스에 쓰입니다.</li>
+   <li><b>주황 속살(베타카로틴):</b> 카로틴이 적은 재래종과 많은 미국 품종을 교배해 시작했고, 최근에는 맛 좋은 Ayakomachi(건물 100 g당 30 mg)와 50 mg이 넘는 Tamaakane가 나왔습니다.</li>
+   <li><b>자색 속살(안토시아닌):</b> 1980년대 중반 발견된 Yamagawamurasaki가 출발점입니다. 안토시아닌 발현은 우성이라 부모보다 함량 높은 자손을 고르기 쉬웠고, 그 2세대 후대인 Ayamurasaki는 면적당 색소 생산이 약 10배입니다. 지금은 색소 함량을 높이고, 건물률이 낮은 계통으로 비용을 줄이고, 빛·열 안정성과 안토시아닌 조성을 다양하게 만드는 쪽을 봅니다.</li>
+   <li><b>호시이모(찐 고구마 말랭이):</b> 더운 여름 탓에 '시로타'라는 흰 불투명 결함이 늘어 상품성이 떨어집니다. 시로타가 적고, 색이 다양하고, 맛 좋은 품종이 목표입니다.</li>
+  </ul>
+  <h3>품종 한눈에 보기 (본문과 표 2 요약)</h3>
+  <div class="scroll"><table class="cv stack">
+   <thead><tr><th>품종</th><th>육성</th><th>요점</th></tr></thead>
+   <tbody>
+    <tr><td>Tamayutaka<span>다마유타카</span></td><td data-l="육성">1960</td><td data-l="요점">오랫동안 호시이모 주력. 수량 많지만 시로타가 잘 생김</td></tr>
+    <tr><td>Ayamurasaki<span>아야무라사키</span></td><td data-l="육성">1995, KARC</td><td data-l="요점">자색 천연 색소 주력. 색가가 Yamagawamurasaki의 약 5배</td></tr>
+    <tr><td>Murasakimasari<span>무라사키마사리</span></td><td data-l="육성">2001, KARC</td><td data-l="요점">자색, 소주·가공용. 씨고구마 직파에 적합</td></tr>
+    <tr><td>Ayakomachi<span>아야코마치</span></td><td data-l="육성">2003, KARC</td><td data-l="요점">주황 속살(베타카로틴), 조리 재료·식용</td></tr>
+    <tr><td>Okikogane<span>오키코가네</span></td><td data-l="육성">2004, KARC</td><td data-l="요점">부모 중 하나가 베타아밀레이스가 없는 비감미 품종(Satsumahikari). 찌어도 달지 않아 감자처럼 크로켓·튀김에</td></tr>
+    <tr><td>Akemurasaki<span>아케무라사키</span></td><td data-l="육성">2005, KARC</td><td data-l="요점">안토시아닌이 Ayamurasaki보다 15~30% 많고 색이 더 푸른 쪽</td></tr>
+    <tr><td>Tamaakane<span>다마아카네</span></td><td data-l="육성">2009, KARC</td><td data-l="요점">주황 속살, 소주에 열대과일 향. 씨고구마가 자라면서 없어져 직파에 적합</td></tr>
+    <tr><td>Hoshikogane<span>호시코가네</span></td><td data-l="육성">2012, NICS</td><td data-l="요점">시로타가 거의 생기지 않는 호시이모용</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band sec" id="s5">
+ <div class="wrap">
+  <h2>5. 소주·전분 원료용 품종</h2><span class="orig">원문: Breeding objectives and cultivars for raw materials of alcohol and starch · 표 3</span>
+  <ul class="pts">
+   <li><b>소주용:</b> 기준 품종은 1966년의 Koganesengan(고가네센간)입니다. 수량과 소주 맛이 좋지만 병 저항성, 저장성, 모양이 약점입니다. 그래서 수량과 양조 적성에 더해 병 저항성, 저장성, 모양을 함께 개량하는 것이 목표입니다. 젊은 층을 겨냥해 자색·주황 품종으로 향이 다른 소주를 만드는 흐름도 소개합니다.</li>
+   <li><b>전분용:</b> 고구마 전분의 70~80%는 당화 원료로 쓰여 값싼 수입 옥수수·타피오카 전분과 경쟁합니다. 그래서 수량과 전분 함량이 최우선 목표이고, 전분 품질을 바꿔 새 용도를 찾는 것도 목표입니다.</li>
+  </ul>
+  <h3>품종 한눈에 보기 (본문과 표 3 요약)</h3>
+  <div class="scroll"><table class="cv stack">
+   <thead><tr><th>품종</th><th>육성</th><th>요점</th></tr></thead>
+   <tbody>
+    <tr><td>Koganesengan<span>고가네센간</span></td><td data-l="육성">1966</td><td data-l="요점">소주 원료 주력. 남규슈 약 8,300 ha(2013)</td></tr>
+    <tr><td>Shiroyutaka<span>시로유타카</span></td><td data-l="육성">1985</td><td data-l="요점">전분 원료 주력. 수량이 Koganesengan의 124%</td></tr>
+    <tr><td>Konahomare<span>고나호마레</span></td><td data-l="육성">2000</td><td data-l="요점">전분 함량 27.3%로 높음</td></tr>
+    <tr><td>Daichinoyume<span>다이치노유메</span></td><td data-l="육성">2003</td><td data-l="요점">전분용. 싹 내는 힘과 저장성이 Shiroyutaka보다 나음</td></tr>
+    <tr><td>Tokimasari<span>도키마사리</span></td><td data-l="육성">2008</td><td data-l="요점">소주용. 알코올 수율 높고 향 성분(모노테르펜 알코올)이 4배</td></tr>
+    <tr><td>Satsumamasari<span>사쓰마마사리</span></td><td data-l="육성">2010</td><td data-l="요점">소주용. 달고 과일 같은 향</td></tr>
+    <tr><td>Konamizuki<span>고나미즈키</span></td><td data-l="육성">2010</td><td data-l="요점">호화 온도가 약 20℃ 낮고, 냉장해도 잘 굳지 않는 전분. 장기 멀칭 재배에서는 수량이 떨어짐</td></tr>
+    <tr><td>Koganemasari<span>고가네마사리</span></td><td data-l="육성">2012</td><td data-l="요점">소주 맛은 Koganesengan과 비슷하면서 전분 수량 120%</td></tr>
+   </tbody>
+  </table></div>
+  <p class="fnote">육성 기관은 모두 규슈 쪽(현 KARC/NARO)입니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="s6">
+ <div class="wrap">
+  <h2>6. 앞으로의 과제</h2><span class="orig">원문: Future prospects</span>
+  <ul class="pts">
+   <li><b>생산비 절감:</b> 기계화가 덜 되어 육묘와 정식에 드는 시간이 다른 작물보다 많습니다. 기계 이식에 맞는 묘 형태, 씨고구마를 바로 심는 직파에 맞는 품종이 필요합니다.</li>
+   <li><b>안정 생산과 저장:</b> 덩이뿌리는 휴면이 없어 6~7개월 넘게 저장하기 어렵고, 저장 중 당화되어 품질이 바뀝니다. 가을에 캐서 다음 여름까지 저장하는데, 큐어링은 30~33℃, 상대습도 90~100%에서 4~7일입니다. 여름 공급이 모자라 저장성이 좋거나 일찍 굵어지는 품종이 필요합니다.</li>
+   <li><b>기후변화:</b> 고구마바구미 같은 열대 해충이 새 위협입니다(일본 남서제도·오가사와라에는 이미 발생). 반대로 재배 북쪽 한계가 올라가 추운 지역용 품종, 낮은 지온을 견디는 계통이 필요합니다.</li>
+   <li><b>품질과 기능성:</b> 식미와 함께 안토시아닌, 베타카로틴, 식이섬유 같은 건강 기능 성분을 높이고, 가공업체와 함께 새 계통의 가공 적성을 평가합니다.</li>
+   <li><b>유전체:</b> 2배체 조상 <i>I. trifida</i>의 전장 유전체가 2015년 해독되었고, 6배체 고구마의 유전체 해독과 연관지도 작업이 진행 중입니다. 앞으로 DNA 마커 선발이 가능해지고, 열성 대립유전자를 모아 색소·전분을 바꾸는 육종도 기대된다고 합니다.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band mapband">
+ <div class="wrap">
+  <h2>읽고 나서 기억할 한 줄</h2>
+  <p>일본은 씨앗 5만 개에서 시작해 3,000포기 → 300 → 50 → 15 → 8계통 미만으로 줄이고, 반복은 1에서 3으로 늘리며 8년 넘게 걸려 품종을 냅니다. 처음엔 겉모습, 다음엔 건물률과 식미, 그다음에 수량·병·저장성을 봅니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="use">
+ <div class="wrap">
+  <h2>우리 일에 바로 쓸 점</h2>
+  <p class="why">연구사 업무와 연결해 본 메모입니다. 논문의 내용이 아니라 제 해석입니다.</p>
+  <ol class="use">
+   <li><b>국내 체계와 비교할 기준표</b>그림 2의 연차별 계통 수와 포기·반복 수는 무안 소득식량작물연구소 담당자에게 국내 체계를 물을 때 그대로 비교 기준이 됩니다(2권의 질문 5번).</li>
+   <li><b>단계별 평가 형질 순서</b>겉모습 → 건물률·식미 → 수량·병 → 전분·저장성 → 지역 적응·가공 적성. 시험 설계 때 어느 단계에서 무엇을 조사할지 정하는 틀로 쓸 수 있습니다.</li>
+   <li><b>식용 품종의 단맛 = 두 가지 특성</b>베타아밀레이스 활성과 전분 호화 온도. 식미 평가 항목을 정할 때 brix%와 함께 볼 생리 지표입니다.</li>
+   <li><b>큐어링 조건은 자료마다 조금 다름</b>이 논문은 30~33℃, 습도 90~100%, 4~7일입니다. 1권에 적은 값(3~5일, 90~95%)과 차이가 있으니 국내 표준 재배법 자료로 확인하세요.</li>
+   <li><b>도 농업기술원이 할 수 있는 연구 주제</b>기계 이식에 맞는 묘, 씨고구마 직파, 조기 비대와 여름 공급, 저장성, 연작 토양병(뿌리혹선충 등), 추운 지역 적응. 육종보다 재배법 시험으로 접근할 수 있는 주제들입니다.</li>
+   <li><b>집단교배와 DNA 마커</b>Purple Sweet Lord는 꽃가루를 섞어 교배한 뒤 DNA 마커로 아빠를 찾아냈습니다. 집단교배의 단점(아빠를 모름)을 마커로 메운 실제 예입니다.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band sec" id="words">
+ <div class="wrap">
+  <h2>원문 용어 사전</h2>
+  <p class="why">원문에 나오는 순서대로 모았습니다. 기계 번역이 틀리기 쉬운 말 위주입니다.</p>
+  <div class="scroll"><table class="gl stack">
+   <thead><tr><th>원문 표현</th><th>우리말</th><th>쉬운 풀이</th></tr></thead>
+   <tbody>
+    <tr><td>autohexaploid</td><td data-l="우리말">동질6배체</td><td data-l="풀이">같은 종의 염색체가 여섯 벌</td></tr>
+    <tr><td>hexasomic inheritance</td><td data-l="우리말">6염색체성 유전</td><td data-l="풀이">여섯 벌 중 아무 세 벌이 자손에게 감</td></tr>
+    <tr><td>heterozygosity</td><td data-l="우리말">이형접합성</td><td data-l="풀이">한 유전자 자리에 서로 다른 형태가 섞여 있는 정도</td></tr>
+    <tr><td>self-/cross-incompatibility</td><td data-l="우리말">자가·교잡불화합성</td><td data-l="풀이">자기 꽃가루나 같은 무리 꽃가루로는 씨가 안 맺힘</td></tr>
+    <tr><td>sporophytic type</td><td data-l="우리말">포자체형</td><td data-l="풀이">꽃가루를 만든 어버이 포기의 유전형이 거부 여부를 정하는 방식</td></tr>
+    <tr><td>cross-incompatibility group</td><td data-l="우리말">교잡불화합군</td><td data-l="풀이">서로 교배해도 씨가 안 맺히는 품종 무리(A~P)</td></tr>
+    <tr><td>incompatibility tester</td><td data-l="우리말">불화합성 검정 품종</td><td data-l="풀이">군을 판정할 때 기준으로 쓰는 대표 품종</td></tr>
+    <tr><td>top grafting</td><td data-l="우리말">위접(정접)</td><td data-l="풀이">대목 꼭대기에 접수를 붙이는 접목</td></tr>
+    <tr><td>rootstock / scion</td><td data-l="우리말">대목 / 접수</td><td data-l="풀이">아래 뿌리 쪽 식물 / 위에 붙이는 식물</td></tr>
+    <tr><td>pollen tube, aniline blue</td><td data-l="우리말">꽃가루관, 아닐린블루</td><td data-l="풀이">꽃가루관을 형광으로 보이게 하는 염색약</td></tr>
+    <tr><td>accession</td><td data-l="우리말">유전자원(점)</td><td data-l="풀이">보존 중인 자원 하나하나</td></tr>
+    <tr><td>landrace</td><td data-l="우리말">재래종</td><td data-l="풀이">지역에서 오래 길러 온 토종</td></tr>
+    <tr><td>individual selection of seedlings</td><td data-l="우리말">실생 개체 선발</td><td data-l="풀이">씨앗에서 자란 포기를 한 포기씩 보고 고름</td></tr>
+    <tr><td>line selection</td><td data-l="우리말">계통 선발</td><td data-l="풀이">순으로 늘린 클론 단위로 고름</td></tr>
+    <tr><td>(preliminary) performance yield trial</td><td data-l="우리말">(예비) 생산력검정</td><td data-l="풀이">반복을 두고 수량·품질을 표준 품종과 비교</td></tr>
+    <tr><td>local number line</td><td data-l="우리말">지방번호 계통</td><td data-l="풀이">'규슈 ○호', '간토 ○호'처럼 번호를 받은 유망 계통</td></tr>
+    <tr><td>local adaptability trial</td><td data-l="우리말">지역적응시험</td><td data-l="풀이">여러 지역에 심어 적응성을 봄</td></tr>
+    <tr><td>performance trial for recommendable cultivars</td><td data-l="우리말">장려품종 결정 시험</td><td data-l="풀이">현(도)이 보급할 품종을 정하려고 하는 시험</td></tr>
+    <tr><td>processing aptitude</td><td data-l="우리말">가공 적성</td><td data-l="풀이">가공품 원료로서 알맞은 정도</td></tr>
+    <tr><td>sprouting ability</td><td data-l="우리말">싹 내는 힘(맹아성)</td><td data-l="풀이">씨고구마에서 순이 잘 나오는 정도</td></tr>
+    <tr><td>storage ability</td><td data-l="우리말">저장성</td><td data-l="풀이">오래 저장해도 썩거나 변하지 않는 정도</td></tr>
+    <tr><td>dry matter content</td><td data-l="우리말">건물률</td><td data-l="풀이">물을 뺀 나머지의 비율</td></tr>
+    <tr><td>brix%</td><td data-l="우리말">당도</td><td data-l="풀이">굴절당도계로 잰 값</td></tr>
+    <tr><td>β-amylase</td><td data-l="우리말">베타아밀레이스</td><td data-l="풀이">익힌 전분을 맥아당으로 바꾸는 효소</td></tr>
+    <tr><td>gelatinization / pasting temperature</td><td data-l="우리말">호화 / 호화 온도</td><td data-l="풀이">전분이 열과 물로 풀처럼 풀리는 일과 그 온도</td></tr>
+    <tr><td>retrogradation</td><td data-l="우리말">노화</td><td data-l="풀이">풀린 전분이 식으며 다시 굳는 일</td></tr>
+    <tr><td>amylopectin chain-length distribution</td><td data-l="우리말">아밀로펙틴 사슬 길이 분포</td><td data-l="풀이">전분 분자 가지의 길이 구성. 짧은 가지가 많으면 호화 온도가 낮아짐</td></tr>
+    <tr><td>direct planting</td><td data-l="우리말">씨고구마 직파</td><td data-l="풀이">순을 내 옮겨 심지 않고 씨고구마를 밭에 바로 심음</td></tr>
+    <tr><td>curing</td><td data-l="우리말">큐어링</td><td data-l="풀이">캔 직후 고온다습 처리로 상처를 아물게 함</td></tr>
+    <tr><td>black rot</td><td data-l="우리말">검은무늬병</td><td data-l="풀이"><i>Ceratocystis fimbriata</i></td></tr>
+    <tr><td>stem rot</td><td data-l="우리말">덩굴쪼김병</td><td data-l="풀이"><i>Fusarium oxysporum</i> f. sp. <i>batatas</i></td></tr>
+    <tr><td>soil rot</td><td data-l="우리말">국내 병명 확인 필요</td><td data-l="풀이">토양 방선균 <i>Streptomyces ipomoeae</i>가 일으키는 병. 국가농작물병해충관리시스템(NCPMS)에서 우리말 병명을 확인하세요</td></tr>
+    <tr><td>RKN (southern root-knot nematode)</td><td data-l="우리말">고구마뿌리혹선충</td><td data-l="풀이"><i>Meloidogyne incognita</i></td></tr>
+    <tr><td>RLN (root-lesion nematode)</td><td data-l="우리말">뿌리썩이선충</td><td data-l="풀이"><i>Pratylenchus coffeae</i>(원문에는 coffeaceae로 표기)</td></tr>
+    <tr><td>sweetpotato weevil</td><td data-l="우리말">고구마바구미</td><td data-l="풀이">열대·아열대 해충</td></tr>
+    <tr><td>shochu, imo-shochu</td><td data-l="우리말">소주, 고구마 소주</td><td data-l="풀이">일본식 증류주</td></tr>
+    <tr><td>hoshi-imo / shirota</td><td data-l="우리말">호시이모 / 시로타</td><td data-l="풀이">찐 고구마 말랭이 / 말랭이에 생기는 흰 불투명 결함</td></tr>
+    <tr><td>yaki-imo</td><td data-l="우리말">군고구마</td><td data-l="풀이">일본식 군고구마</td></tr>
+    <tr><td>mulching</td><td data-l="우리말">멀칭</td><td data-l="풀이">비닐 등으로 이랑을 덮는 재배</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p>원문: Katayama 외(2017), Breeding Science 67(1):3–14, <a href="https://doi.org/10.1270/jsbbs.16129">doi:10.1270/jsbbs.16129</a>. 원문은 일본육종학회 저작물이며 CC BY-NC-ND 3.0 조건으로 공개되어 있습니다. 이 페이지의 내용은 원문을 옮긴 것이 아니라 요점을 우리말로 풀어 쓴 해설이며, 숫자는 원문 본문·표·그림 2에서 확인했습니다. 원문 전문은 PubMed Central(PMC5407919)에서 받았습니다.</p>
+  <p>작성일: 2026년 12월 8일. 함께 보기: <a href="https://claude.ai/artifact/Q8GkQ1ukrvV43f8sXih59t">1권 고구마 그림책</a>, <a href="https://claude.ai/artifact/GrbYDP7BLsRzz7AjehbJ4v">2권 고구마 육종 이해하기</a>.</p>
+ </div>
+</footer>
+</body>
+</html>

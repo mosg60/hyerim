@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고구마 육종 이해하기</title>
+<meta name="claude:search" content="콩 육종과 나란히 놓고 고구마 육종을 설명하는 학습 페이지. 두 작물의 육종 단계를 한 줄씩 비교한 그림, 실생이 모두 다른 이유, 꽃 피우기와 짝 맞추기, 일본과 아프리카 육종 기관의 실제 일정과 규모, 단계별로 무엇을 고르는지, 집단 개량, 국내 담당자에게 물어볼 질문, 순서대로 고른 참고문헌과 용어 사전이 이어진다. 자주색 고구마와 콩 꼬투리 색의 그림책 같은 화면.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, the companion volume to the sweet potato picture book: patient, concrete, numbers from named sources
+   IDEA a two-lane comparison chart, the kind pinned on a breeding-station wall: soybean road above, sweet potato road below
+   PICTURE six stations per crop, drawn as small pods, flowers and tubers, the two stations where the roads part marked
+   COLOUR white paper, sweet potato red-purple dominant, soybean pod green support, flesh yellow for what to notice
+   TYPE Jua (rounded Korean display) + Noto Sans KR text
+   LAYOUT title band, lanes full width (crop rows on a laptop, step rows on a phone), then bands: why seedlings differ, crossing, real schedules, what to select when, population improvement, Korea questions, reading order, glossary */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#160f14);--ink:light-dark(#26161f,#f4e9ef);--muted:light-dark(#6a5560,#bfaab5);
+--line:light-dark(#eadde3,#3a2b33);--card:light-dark(#ffffff,#20171d);--sky:light-dark(#d6ecfb,#1b2846);
+--leaf:light-dark(#3f8f3f,#5aac57);--leafd:light-dark(#2b6b2d,#3d8a3d);--stem:light-dark(#4c8a3a,#5c9c48);
+--skin:light-dark(#a32a5c,#c8487f);--skind:light-dark(#6e1a3f,#8f2a57);--skinl:light-dark(#d45f8d,#e07aa2);
+--flesh:light-dark(#f6b73c,#f2c05a);--memo:light-dark(#fff4d6,#33270f);--memoline:light-dark(#f1d68f,#5e4a1d);
+--petal:light-dark(#b98ad6,#c79ae0);--petall:light-dark(#efe2f7,#e9dcf3);--throat:light-dark(#6b2f86,#8a45a8);
+--soy:light-dark(#8fae3e,#a3c255);--soyd:light-dark(#5f7a22,#7f9c36);--soyt:light-dark(#c9a95a,#b7984e);--soyb:light-dark(#f1f6e3,#1f2614);
+--spb:light-dark(#fbeef3,#2a1420);--band:light-dark(#5b1838,#3d0f25)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--skin)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--flesh);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky)}
+.top h1{font-size:clamp(38px,6vw,64px);color:var(--skind)}
+:root[data-theme=dark] .top h1{color:var(--flesh)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .top h1{color:var(--flesh)}}
+.lede{font-size:18px;max-width:48em;margin:12px 0 0}
+.back{display:inline-block;margin-top:12px;font-size:15px}
+.lanes{display:grid;grid-template-rows:auto auto auto;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;margin-top:26px}
+.lanes .hd{font:22px Jua,sans-serif;display:flex;align-items:center;padding-left:4px}
+.lanes .sn{font-size:14px;color:var(--muted);font-weight:700;padding:0 4px;align-self:end}
+.cell{border-radius:14px;padding:10px 12px 12px;background:var(--card);border:1px solid var(--line)}
+.cell svg{display:block;width:100%;max-width:120px;height:auto;margin:0 auto 6px}
+.cell b{display:block;font-size:15.5px;line-height:1.35}
+.cell span{display:block;font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:3px}
+.soy{background:var(--soyb)}
+.sp{background:var(--spb)}
+.diff{outline:3px solid var(--flesh);outline-offset:-3px}
+.lanes .c0{grid-template-columns:none}
+.lanes>.corner{visibility:hidden}
+.legend{font-size:14px;color:var(--muted);margin:12px 0 0}
+.legend i{display:inline-block;width:14px;height:14px;border:3px solid var(--flesh);border-radius:4px;vertical-align:-2px;margin-right:6px}
+@media(max-width:760px){
+ .lanes{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:3.4em minmax(0,1fr) minmax(0,1fr);grid-auto-columns:auto}
+ .lanes>.corner{visibility:visible}
+ .lanes .hd{justify-content:center;padding:0}
+ .lanes .sn{align-self:center;text-align:center}
+ .cell svg{max-width:84px}
+}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+.intro{color:var(--muted);max-width:46em;margin:0 0 24px}
+.sec{border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--card)}
+.box h3{font-size:22px;margin-bottom:8px}
+.box p{margin:0 0 10px}.box p:last-child{margin:0}
+.box ul,.box ol{margin:0;padding-left:1.25em}.box li{margin-bottom:7px}
+.note{background:var(--memo);border:1px solid var(--memoline);border-radius:12px;padding:12px 16px;font-size:15px}
+.fig{display:block;width:100%;height:auto}
+.lb{font:500 15px "Noto Sans KR",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.big{font:clamp(30px,4vw,44px)/1.05 Jua,sans-serif;color:var(--skin);white-space:nowrap}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl li:last-child{border-bottom:0}
+.tl .yr{font:24px/1.1 Jua,sans-serif;color:var(--skin);white-space:nowrap}
+.bars{display:grid;gap:12px;margin:8px 0 6px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.2em;gap:12px;align-items:center;font-size:15px}
+.bar .tr{position:relative;height:26px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}
+.bar b{text-align:right;white-space:nowrap}
+.axis{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.2em;gap:12px;font-size:13px;color:var(--muted)}
+.axis div{display:flex;justify-content:space-between}
+.src{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--muted);font-weight:700;border-bottom:2px solid var(--ink)}
+td:first-child{font-weight:700;white-space:nowrap}
+.scroll{overflow-x:auto}
+.qs{counter-reset:q;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.qs li{counter-increment:q;border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;position:relative;background:var(--card)}
+.qs li::before{content:counter(q);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--skin);color:#fff;font:16px/28px Jua,sans-serif;text-align:center}
+.read{list-style:none;margin:0;padding:0;counter-reset:r}
+.read>li{counter-increment:r;display:grid;grid-template-columns:3em minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.read>li::before{content:counter(r);font:34px/1 Jua,sans-serif;color:var(--skin)}
+.read .cite{font-size:15px}
+.read .get{display:block;margin-top:6px;font-size:15px}
+.read a{overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;border-radius:6px;padding:0 7px;margin-right:6px;vertical-align:1px}
+.free{background:light-dark(#dff2dc,#1f3a1f);color:light-dark(#1f5a1f,#bfe8bb)}
+.paid{background:var(--line);color:var(--ink)}
+.more{list-style:none;margin:0;padding:0}
+.more li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.more li span{display:block;color:var(--muted);font-size:13.5px}
+.mapband{background:var(--band);color:#fff}
+.mapband p{color:#f6e4ec;max-width:46em;margin:8px 0 0;font-size:17px}
+button{font:500 16px "Noto Sans KR",sans-serif;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--skin);background:var(--skin);color:#fff;cursor:pointer}
+button:hover{background:var(--skind);border-color:var(--skind)}
+#copied{font-size:14px;color:var(--muted);margin-left:10px}
+footer{font-size:14px;color:var(--muted)}
+footer p{max-width:60em;margin:0 0 8px}
+@media(max-width:600px){
+ table{font-size:13.5px}th,td{padding:8px 6px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .stack td{display:grid;grid-template-columns:6em minmax(0,1fr);gap:10px;border:0;padding:3px 0;white-space:normal}
+ .stack td::before{content:attr(data-l);color:var(--muted);font-weight:500}
+ .stack td:first-child{display:block;font-size:16.5px;padding-bottom:4px}
+ .stack td:first-child::before{content:none}
+ .tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .bar,.axis{grid-template-columns:6.5em minmax(0,1fr) 3.6em;gap:8px}
+ .read>li{grid-template-columns:2em minmax(0,1fr);gap:10px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs>
+  <linearGradient id="gT" x1="0" x2="1"><stop offset="0" style="stop-color:var(--skinl)"/><stop offset=".45" style="stop-color:var(--skin)"/><stop offset="1" style="stop-color:var(--skind)"/></linearGradient>
+  <radialGradient id="gF"><stop offset="0" style="stop-color:var(--petall)"/><stop offset=".55" style="stop-color:var(--petall)"/><stop offset="1" style="stop-color:var(--petal)"/></radialGradient>
+  <symbol id="tub" viewBox="-22 -64 44 128"><path d="M0 -60C14 -44 20 -16 19 12C18 38 9 54 0 60C-9 54-18 38-19 12C-20-16-14-44 0-60Z" fill="url(#gT)"/><path d="M-10-36C-14-12-14 14-8 36" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="fl" viewBox="-32 -32 64 64"><circle r="28" fill="url(#gF)"/><path d="M0-28V28M-27-9L27 9M-17 23L17-23M27-9L-27 9M17 23L-17-23" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/><circle r="8" fill="var(--throat)"/></symbol>
+  <symbol id="leaf" viewBox="-32 -32 64 64"><path d="M0-30C14-16 28-2 26 12C24 26 10 28 0 18C-10 28-24 26-26 12C-28-2-14-16 0-30Z" fill="var(--leaf)"/></symbol>
+  <symbol id="pod" viewBox="-34 -12 68 24"><path d="M-30 2C-30-8-20-9-12-7C-6-10 0-10 6-7C12-10 20-10 26-6C32-2 32 6 24 8C14 10-20 11-30 2Z"/><g fill="#fff" opacity=".35"><circle cx="-15" cy="-1" r="4"/><circle cx="0" cy="-2" r="4"/><circle cx="15" cy="-1" r="4"/></g></symbol>
+  <symbol id="plots" viewBox="0 0 80 56"><g fill="var(--leaf)" opacity=".85"><rect x="6" y="6" width="20" height="12" rx="2"/><rect x="30" y="6" width="20" height="12" rx="2"/><rect x="54" y="6" width="20" height="12" rx="2"/><rect x="6" y="22" width="20" height="12" rx="2"/><rect x="30" y="22" width="20" height="12" rx="2"/><rect x="54" y="22" width="20" height="12" rx="2"/><rect x="6" y="38" width="20" height="12" rx="2"/><rect x="30" y="38" width="20" height="12" rx="2"/><rect x="54" y="38" width="20" height="12" rx="2"/></g><path d="M2 2H78V54H2Z" fill="none" stroke="var(--muted)" stroke-dasharray="3 3"/></symbol>
+ </defs>
+</svg>
+
+<header class="band top">
+ <div class="wrap">
+  <h1>고구마 육종, 콩과 무엇이 다를까</h1>
+  <p class="lede">핵심은 한 문장입니다. 콩은 섞은 뒤 여러 세대에 걸쳐 순수하게 만들고 고르지만, 고구마는 섞자마자 나온 첫 세대에서 바로 고르고, 고른 포기를 순으로 복사해 그대로 품종으로 만듭니다.</p>
+  <a class="back" href="https://claude.ai/artifact/Q8GkQ1ukrvV43f8sXih59t">고구마 그림책(1권)으로 돌아가기</a>
+
+  <div class="lanes" role="table" aria-label="콩과 고구마 육종 단계 비교">
+   <div class="corner"></div><div class="hd">콩</div><div class="hd">고구마</div>
+
+   <div class="sn">1 시작</div>
+   <div class="cell soy"><svg viewBox="0 0 80 56" aria-hidden="true"><use href="#pod" x="4" y="10" width="72" height="24" fill="var(--soy)"/><use href="#pod" x="4" y="30" width="72" height="24" fill="var(--soyt)"/></svg><b>순계 부모 둘</b><span>부모 각각이 이미 순수(동형접합)한 계통</span></div>
+   <div class="cell sp"><svg viewBox="0 0 80 56" aria-hidden="true"><path d="M40 56V30" stroke="var(--stem)" stroke-width="4"/><rect x="35" y="34" width="10" height="7" fill="var(--flesh)"/><use href="#leaf" x="12" y="20" width="24" height="24"/><use href="#fl" x="24" y="0" width="32" height="32"/></svg><b>꽃 피우기, 짝 확인</b><span>나팔꽃에 접목해 꽃을 피우고 짝이 맞는지(불화합군) 확인</span></div>
+
+   <div class="sn">2 교배</div>
+   <div class="cell soy"><svg viewBox="0 0 80 56" aria-hidden="true"><g fill="var(--soyd)"><use href="#pod" x="2" y="6" width="38" height="14"/><use href="#pod" x="40" y="6" width="38" height="14"/><use href="#pod" x="2" y="24" width="38" height="14"/><use href="#pod" x="40" y="24" width="38" height="14"/><use href="#pod" x="2" y="42" width="38" height="14"/><use href="#pod" x="40" y="42" width="38" height="14"/></g></svg><b>F1은 모두 같다</b><span>순계끼리 섞어서 첫 세대는 하나같이 똑같음</span></div>
+   <div class="cell sp"><svg viewBox="0 0 80 56" aria-hidden="true"><use href="#fl" x="0" y="10" width="32" height="32"/><use href="#fl" x="48" y="10" width="32" height="32"/><path d="M30 20Q40 8 50 20" stroke="var(--skin)" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/><g fill="var(--ink)"><circle cx="34" cy="46" r="3"/><circle cx="42" cy="48" r="3"/><circle cx="50" cy="46" r="3"/></g></svg><b>교배해서 씨앗 받기</b><span>손으로 옮기는 인공교배, 또는 벌에게 맡기는 집단교배</span></div>
+
+   <div class="sn">3 첫 세대</div>
+   <div class="cell soy"><svg viewBox="0 0 80 56" aria-hidden="true"><use href="#pod" x="22" y="2" width="36" height="13" fill="var(--soyd)"/><path d="M40 16L14 30M40 16V30M40 16L66 30" stroke="var(--muted)" stroke-width="1.5"/><use href="#pod" x="0" y="30" width="30" height="12" fill="var(--soy)"/><use href="#pod" x="25" y="30" width="30" height="12" fill="var(--soyt)"/><use href="#pod" x="50" y="30" width="30" height="12" fill="var(--soyd)"/><text x="40" y="54" text-anchor="middle" style="font:500 9px 'Noto Sans KR';fill:var(--muted)">F2 → F6</text></svg><b>F2부터 갈라지고, 세대를 진전</b><span>제꽃가루받이로 보통 F5~F6까지 순수하게 만듦</span></div>
+   <div class="cell sp diff"><svg viewBox="0 0 80 56" aria-hidden="true"><g stroke="#fff" stroke-width="1.2"><ellipse cx="14" cy="16" rx="11" ry="7" fill="#a32a5c" transform="rotate(-15 14 16)"/><ellipse cx="40" cy="14" rx="11" ry="7" fill="#e58a2e"/><ellipse cx="66" cy="16" rx="11" ry="7" fill="#efe0c0" transform="rotate(15 66 16)"/><ellipse cx="24" cy="40" rx="11" ry="7" fill="#6b2f86" transform="rotate(10 24 40)"/><ellipse cx="54" cy="40" rx="11" ry="7" fill="#f6b73c" transform="rotate(-12 54 40)"/></g></svg><b>실생: 첫 세대부터 모두 다름</b><span>부모가 섞인 상태(이형접합)인 6배체라 씨앗 하나하나가 새 유전형</span></div>
+
+   <div class="sn">4 고르기</div>
+   <div class="cell soy"><svg viewBox="0 0 80 56" aria-hidden="true"><g fill="var(--soyt)"><use href="#pod" x="8" y="4" width="52" height="16"/><use href="#pod" x="8" y="20" width="52" height="16"/><use href="#pod" x="8" y="36" width="52" height="16"/></g><path d="M64 26l5 6 9-12" stroke="var(--leafd)" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg><b>고정계통 고르기</b><span>씨를 받아 심어도 그대로인 계통 중에서 선발</span></div>
+   <div class="cell sp diff"><svg viewBox="0 0 80 56" aria-hidden="true"><use href="#tub" x="-2" y="8" width="20" height="44" transform="rotate(-70 8 30)"/><path d="M28 30h12m-5-5 5 5-5 5" stroke="var(--ink)" stroke-width="2" fill="none"/><use href="#tub" x="44" y="-6" width="16" height="36" transform="rotate(-80 52 12)"/><use href="#tub" x="44" y="14" width="16" height="36" transform="rotate(-80 52 32)"/><use href="#tub" x="44" y="30" width="16" height="36" transform="rotate(-80 52 48)"/></svg><b>고른 포기를 순으로 복사</b><span>클론이라 고정 단계가 필요 없음. 대신 처음엔 순이 적음</span></div>
+
+   <div class="sn">5 시험</div>
+   <div class="cell soy"><svg viewBox="0 0 80 56" aria-hidden="true"><use href="#plots" width="80" height="56"/></svg><b>생산력·지역적응시험</b><span>씨앗이 넉넉해서 처음부터 여러 곳에 반복 시험 가능</span></div>
+   <div class="cell sp"><svg viewBox="0 0 80 56" aria-hidden="true"><use href="#plots" width="80" height="56"/></svg><b>생산력·지역적응시험</b><span>해마다 순을 늘려 가며 반복과 장소를 늘림</span></div>
+
+   <div class="sn">6 보급</div>
+   <div class="cell soy"><svg viewBox="0 0 80 56" aria-hidden="true"><path d="M22 14h36l6 38H16Z" fill="var(--soyt)"/><path d="M22 14l4-8h28l4 8" fill="none" stroke="var(--soyd)" stroke-width="2"/><g fill="var(--soyb)"><circle cx="34" cy="32" r="5"/><circle cx="46" cy="32" r="5"/><circle cx="40" cy="42" r="5"/></g></svg><b>씨앗으로 보급</b><span>종자 생산·순도 관리</span></div>
+   <div class="cell sp"><svg viewBox="0 0 80 56" aria-hidden="true"><rect x="8" y="38" width="64" height="14" rx="3" fill="light-dark(#c79a5e,#8a6a40)"/><g stroke="var(--stem)" stroke-width="3"><path d="M22 38V12M40 38V8M58 38V12"/></g><use href="#leaf" x="12" y="2" width="20" height="20"/><use href="#leaf" x="30" y="-2" width="20" height="20"/><use href="#leaf" x="48" y="2" width="20" height="20"/></svg><b>무병묘·씨고구마로 보급</b><span>바이러스 없는 묘를 만들어 계속 깨끗하게 유지</span></div>
+  </div>
+  <p class="legend"><i></i>노란 테두리가 두 작물의 길이 갈라지는 곳입니다.</p>
+ </div>
+</header>
+
+<main>
+<section class="band sec" id="why">
+ <div class="wrap two">
+  <div>
+   <h2>왜 첫 세대부터 모두 다를까</h2>
+   <p>콩 부모는 이미 순수한 계통이라, 각 유전자 자리에 같은 카드 두 장을 들고 있습니다. 그래서 어느 카드를 줘도 같고, F1은 모두 똑같습니다.</p>
+   <p>고구마 부모는 사정이 다릅니다. 염색체가 여섯 벌이고, 오랫동안 다른 포기와 섞여 온 터라 한 유전자 자리에 서로 다른 카드를 여섯 장까지 들고 있습니다. 씨앗을 만들 때 부모는 이 중 세 장을 건넵니다.</p>
+   <div class="note"><b>단순 계산:</b> 여섯 장에서 세 장을 고르는 방법은 20가지입니다. 엄마 20가지 × 아빠 20가지 = 한 유전자 자리에서만 최대 400가지 조합이 나옵니다. 이런 자리가 수만 개이니, 같은 부모의 씨앗이라도 똑같은 것은 사실상 없습니다. (모든 카드가 다르다고 가정한 계산이며, 실제 분리는 더 복잡합니다.)</div>
+   <p style="margin-top:14px">그래서 고구마 육종가는 <b>섞는 순간 이미 '품종 후보 수천 개'를 얻고</b>, 그중 좋은 것을 찾아 순으로 복사합니다. 콩에서 F6 고정계통 하나에 해당하는 것이 고구마에서는 실생 한 포기입니다. 다른 점은, 그 후보가 처음에는 단 한 포기뿐이라는 것입니다.</p>
+  </div>
+  <div class="box" aria-label="카드 비유 그림">
+   <svg class="fig" viewBox="0 0 420 330" aria-hidden="true" id="cards"></svg>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="cross">
+ <div class="wrap">
+  <h2>꽃 피우기와 짝 맞추기</h2>
+  <p class="intro">고구마 교배에는 두 개의 문이 있습니다. 꽃이 잘 안 피는 문, 그리고 아무하고나 씨가 맺히지 않는 문입니다. 일본 NARO의 방법이 가장 자세히 공개되어 있습니다(Katayama 외 2017).</p>
+  <div class="cmp">
+   <div class="box"><h3>첫째 문: 꽃 피우기</h3>
+    <ul>
+     <li>온대에서는 대부분의 품종이 꽃을 거의 피우지 않습니다.</li>
+     <li>일본은 키가 작은 나팔꽃 품종 '기다치아사가오'를 대목으로 씁니다. 줄기가 굵어 접목이 쉽고, 꽃 피는 기간이 길어 꽃 수가 많기 때문입니다.</li>
+     <li>접목하고 3주면 꽃눈이 생기고, 두 달 넘게 꽃이 핍니다.</li>
+     <li>국내 33품종도 나팔꽃 대목에 접목하자 모두 개화했고, 겨울 자연단일에서 개화가 더 좋았습니다(한국작물학회지 2009).</li>
+    </ul></div>
+   <div class="box"><h3>둘째 문: 짝 맞추기</h3>
+    <ul>
+     <li>자기 꽃가루로는 씨가 거의 맺히지 않습니다(강한 포자체형 자가불화합성).</li>
+     <li>품종끼리도 같은 무리면 씨가 맺히지 않습니다. 일본은 이 무리를 A~P의 16개 교잡불화합군으로 나눠 둡니다.</li>
+     <li>군을 모르는 품종은 검정 품종과 교배하고, 형광 현미경으로 꽃가루관이 자라는지 봅니다. 이 방법으로 A~E 다섯 군과 '그 밖의 군'을 가려냅니다.</li>
+     <li>결론: 부모를 고를 때 <b>서로 다른 군</b>에서 골라야 합니다.</li>
+    </ul></div>
+   <div class="box"><h3>교배하는 두 가지 방법</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th></th><th>인공교배</th><th>집단교배</th></tr></thead>
+     <tbody>
+      <tr><td>방법</td><td data-l="인공교배">손으로 꽃가루를 옮김</td><td data-l="집단교배">여러 부모를 한 포장에 모아 벌이 수분</td></tr>
+      <tr><td>아는 부모</td><td data-l="인공교배">엄마와 아빠 모두</td><td data-l="집단교배">엄마만</td></tr>
+      <tr><td>씨앗 수</td><td data-l="인공교배">손이 많이 들어 제한적</td><td data-l="집단교배">적은 노동으로 많이</td></tr>
+     </tbody>
+    </table></div>
+    <p class="src">실제 규모 예: 모잠비크에서 수 부모 8 × 암 부모 60을 짝지어(NC Design II) 손으로 교배해 씨앗 12,858개를 얻고, 150가계에서 20알씩 골라 약 3,000개를 키웠습니다(Mwanga 외 2021). 일본 NARO는 봄·가을 두 번, 200~300조합을 교배해 해마다 씨앗 5만~7만 개를 얻습니다(Katayama 외 2017).</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="time">
+ <div class="wrap two">
+  <div>
+   <h2>실제 육종 기관의 일정</h2>
+   <p class="intro">일본 NARO가 공개한 흐름입니다(Katayama 외 2017, 본문과 그림 2). 해마다 계통 수는 줄이고, 남은 계통의 포기 수와 반복은 늘립니다.</p>
+   <ol class="tl">
+    <li><span class="yr">1년차</span><div>교배. 봄·가을 두 번, 200~300조합. 씨앗 약 5만 개(해에 따라 7만 개까지).</div></li>
+    <li><span class="yr">2년차</span><div>실생 개체 선발 3,000포기(한 포기씩, 반복 없음). 덩이뿌리 겉모습을 보고 고른 포기만 캐서 겨울을 넘깁니다.</div></li>
+    <li><span class="yr">3~4년차</span><div>계통 선발. 3년차 300계통(계통당 8포기), 4년차 50계통(20포기), 둘 다 반복 없음. 건물률과 식미부터 보고, 4년차에 수량과 병 저항성을 더합니다.</div></li>
+    <li><span class="yr">5년차</span><div>예비 생산력검정 15계통(32·48포기, 2반복). 전분 함량과 저장성까지 봅니다.</div></li>
+    <li><span class="yr">6년차</span><div>생산력검정 8계통 미만(40·48포기, 3반복). 지방번호를 붙이고 병해충 저항성 검정, 지역적응시험, 특정 형질 시험을 합니다. 저항성 검정 대상은 검은무늬병, 덩굴쪼김병, soil rot(<i>Streptomyces</i>), 뿌리혹선충, 뿌리썩이선충입니다.</div></li>
+    <li><span class="yr">7~10년차</span><div>생산력검정을 이어 가며 현의 장려품종 결정 시험과 가공 적성 평가를 거쳐 신품종으로 등록합니다. 본문은 "교배 후 8년 넘게"라고 적습니다.</div></li>
+   </ol>
+  </div>
+  <div class="box">
+   <h3>시험 장소를 앞당기면 절반으로 줄어듭니다</h3>
+   <div class="bars">
+    <div class="bar"><span>일본 NARO</span><span class="tr"><i style="width:80%;background:var(--skind)"></i><i style="left:80%;width:20%;background:repeating-linear-gradient(90deg,var(--skind) 0 4px,transparent 4px 8px)"></i></span><b>8년 이상</b></div>
+    <div class="bar"><span>아프리카 기존 방식</span><span class="tr"><i style="width:80%;background:var(--skin)"></i><i style="left:80%;width:10%;background:var(--skinl)"></i></span><b>8~9년</b></div>
+    <div class="bar"><span>가속 육종(ABS)</span><span class="tr"><i style="width:40%;background:var(--leaf)"></i></span><b>약 4년</b></div>
+   </div>
+   <div class="axis"><span></span><div><span>0</span><span>5년</span><span>10년</span></div><span></span></div>
+   <p style="margin-top:14px">국제감자센터(CIP)의 가속 육종(ABS)은 <b>처음부터 여러 곳에서, 그중 한 곳은 가뭄 같은 스트레스 환경에서</b> 시험합니다(Mwanga 외 2021). 2009~2020년 연구 기간에 사하라 이남 아프리카 나라들이 낸 158품종 가운데 55품종이 이 방식으로 나왔습니다.</p>
+   <p>모잠비크 사례: 두 교배 블록의 씨앗 198,500개 이상을 4개 육종 지역에서 시험해, 주황 속살 다수확 클론 64개를 골라 냈습니다. 이 방식은 유전자형×연도 상호작용이 작을 때 잘 맞습니다(Andrade 외 2017).</p>
+   <p class="src">일본은 본문에 "8년 이상", 그림 2에 7~10년차까지 나와 있어 8년 뒤를 점선으로 표시했습니다.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="what">
+ <div class="wrap">
+  <h2>단계마다 무엇을 고르나</h2>
+  <p class="intro">처음에는 재료(순)가 적어 한 포기, 한 곳만 봅니다. 그래서 눈으로 확실히 보이는 형질을 먼저 고르고, 환경을 많이 타는 수량은 반복과 장소가 충분해진 뒤에 판단합니다. 아래는 이 원리로 정리한 일반적인 흐름이며, 기관마다 세부는 다릅니다.</p>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>단계</th><th>클론 하나에 있는 재료</th><th>시험 방식</th><th>주로 보는 것</th><th>왜 그때 보나</th></tr></thead>
+   <tbody>
+    <tr><td>실생(1년차)</td><td data-l="재료">한 포기 (NARO 2년차 3,000포기)</td><td data-l="방식">반복 없음, 한 곳</td><td data-l="보는 것">덩이뿌리 모양, 껍질·속살 색, 달린 개수, 뚜렷한 병징</td><td data-l="이유">한 포기로도 판단할 수 있는, 환경 영향이 적은 형질</td></tr>
+    <tr><td>관찰시험</td><td data-l="재료">순 몇 개. 예: 모잠비크 1m 구에 3포기, NARO 계통당 8~20포기</td><td data-l="방식">반복 없음. ABS는 처음부터 여러 곳</td><td data-l="보는 것">건물률, 찐 고구마 식미, 대략의 수량</td><td data-l="이유">건물률·전분은 유전력이 비교적 높음(0.68~0.70)</td></tr>
+    <tr><td>생산력검정</td><td data-l="재료">한 구를 여러 번 심을 만큼 (NARO 32~48포기)</td><td data-l="방식">난괴법 반복, 표준 품종과 비교 (NARO 2~3반복)</td><td data-l="보는 것">수량, 상품성, 저장성, 병해충 저항성 검정</td><td data-l="이유">수량은 유전력이 낮아(예: 0.24) 반복이 있어야 믿을 수 있음</td></tr>
+    <tr><td>지역적응시험</td><td data-l="재료">충분</td><td data-l="방식">여러 지역·여러 해</td><td data-l="보는 것">지역별 수량과 안정성, 유전자형×환경(G×E)</td><td data-l="이유">어디서나 잘 되는지, 특정 지역용인지 판단</td></tr>
+   </tbody>
+  </table></div>
+  <p class="src">재료 예시는 모잠비크 관찰시험(Mwanga 외 2021)과 일본 NARO 그림 2(Katayama 외 2017), 유전력은 우간다 한 집단의 값(Yada 외 2017). NARO도 2년차 겉모습 → 3년차 건물률·식미 → 4~5년차 수량·병·전분·저장성 순서로 봅니다. 통계 분석은 R의 난괴법 분산분석과 다환경 분석으로 연결됩니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="rrs">
+ <div class="wrap two">
+  <div>
+   <h2>한 걸음 더: 집단 개량과 잡종강세</h2>
+   <p>지금까지는 "한 번 교배해 좋은 한 포기를 찾는" 이야기였습니다. 최근 국제감자센터는 <b>부모 집단 자체를 해마다 좋게 만드는</b> 방법을 씁니다. 옥수수의 잡종 육종과 비슷한 생각입니다.</p>
+   <ol>
+    <li>유전적으로 서로 먼 두 부모 집단(A, B)을 만듭니다.</li>
+    <li>A×B로 교배한 자손 집단을 시험합니다.</li>
+    <li>자손 성적이 좋았던 부모만 각 집단에 남기고 다시 교배합니다(상반반복선발, RRS).</li>
+   </ol>
+   <p>페루에서 한 번 돌린 결과, 수량에서는 잡종강세가 최대 43.5% 나타났지만 품질 형질에서는 쓸 만한 잡종강세가 없었습니다. 기초 집단 대비 수량 향상은 81.5~132.4%였습니다(Grüneberg 외 2022). 우간다에서는 부모 50개 집단과 80개 집단으로 수량과 바이러스 저항성을 개량했습니다(Mwanga 외 2021).</p>
+  </div>
+  <div class="box" aria-label="두 부모 집단을 교배하고 좋은 부모를 다시 고르는 순환 그림">
+   <svg class="fig" viewBox="0 0 420 330" aria-hidden="true">
+    <text class="lb" x="90" y="22" text-anchor="middle">부모 집단 A</text>
+    <text class="lb" x="330" y="22" text-anchor="middle">부모 집단 B</text>
+    <circle cx="90" cy="100" r="62" fill="light-dark(#f6dbe6,#3a1a2a)" stroke="var(--skin)" stroke-width="2"/>
+    <circle cx="330" cy="100" r="62" fill="light-dark(#fde9c4,#3a2c10)" stroke="var(--flesh)" stroke-width="2"/>
+    <g id="poolA"></g><g id="poolB"></g>
+    <path d="M150 124C190 172 230 172 270 124" stroke="var(--ink)" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+    <text class="lb" x="210" y="146" text-anchor="middle">교배</text>
+    <rect x="140" y="214" width="140" height="50" rx="12" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+    <g id="hyb"></g>
+    <path d="M136 239C76 239 54 214 60 172" stroke="var(--leaf)" stroke-width="3" fill="none"/><path d="M53 181l7-10 7 10" stroke="var(--leaf)" stroke-width="3" fill="none" stroke-linejoin="round"/>
+    <path d="M284 239C344 239 366 214 360 172" stroke="var(--leaf)" stroke-width="3" fill="none"/><path d="M353 181l7-10 7 10" stroke="var(--leaf)" stroke-width="3" fill="none" stroke-linejoin="round"/>
+    <text class="lb" x="210" y="292" text-anchor="middle">A×B 자손을 시험</text>
+    <text class="lb" x="210" y="316" text-anchor="middle" style="fill:var(--leafd)">성적 좋은 부모만 남겨 다시 교배</text>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="band mapband">
+ <div class="wrap">
+  <h2>국내에서는</h2>
+  <p>국내 고구마 육종의 중심은 전남 무안의 소득식량작물연구소(2025년 2월 바이오에너지작물연구소에서 이름 변경)입니다. 국내 육종 단계별 연차와 규모는 공개 자료에서 정리된 형태로 찾지 못했습니다. 아래 질문을 들고 담당자와 한 번 이야기해 보시길 권합니다.</p>
+ </div>
+</section>
+
+<section class="band sec" id="ask">
+ <div class="wrap">
+  <h2>담당자에게 물어볼 일곱 가지</h2>
+  <p class="intro">위의 일본·아프리카 사례와 비교하면서 들으면 이해가 훨씬 빨라집니다. 국내 사례로는 '모닝퍼플'(신천미×Hi-dry, 2005~2006년 실생·계통 선발, 2007년 개발)과 '진다미'(다호미×진율미, 조기재배 상품 수량 28.6 t/ha로 진율미보다 19.2% 많음, 뿌리혹선충·덩굴쪼김병 저항성)의 육성 논문을 먼저 읽어 두면 좋습니다.</p>
+  <ol class="qs">
+   <li>한 해에 몇 조합을 교배하고 씨앗은 몇 개쯤 얻나요? 인공교배와 집단교배는 어떻게 나눠 쓰나요?</li>
+   <li>개화 유도는 어떻게 하나요? 나팔꽃 접목, 온실 단일 처리, 교배 시기는?</li>
+   <li>국내 품종의 교잡불화합군은 정리되어 있나요? 부모를 고를 때 어떻게 쓰나요?</li>
+   <li>실생 1년차에는 무엇을 보고 몇 퍼센트쯤 남기나요?</li>
+   <li>계통 선발부터 생산력검정, 지역적응시험까지 각각 몇 년, 몇 반복, 몇 곳인가요?</li>
+   <li>도 농업기술원이 참여할 수 있는 단계는 어디인가요? 지역적응시험, 지역 특화 계통 평가, 재배법 시험 등.</li>
+   <li>무병묘 생산과 육성 계통 유지는 어디서 맡나요? 우리 지역의 병해충·작형 문제를 육성 목표에 반영할 수 있나요?</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band sec" id="read">
+ <div class="wrap">
+  <h2>이 순서로 읽으세요</h2>
+  <p class="intro">처음 1번과 2번만 읽어도 이 페이지 내용이 대부분 원문으로 확인됩니다. <span class="tag free">무료</span>는 누구나 내려받을 수 있는 자료, <span class="tag paid">구독</span>은 도서관이나 기관 구독이 필요한 자료입니다.</p>
+  <p><button type="button" id="copyRefs">참고문헌 목록 복사</button><span id="copied" aria-live="polite"></span></p>
+  <ol class="read" id="refs">
+   <li><div><span class="cite"><span class="tag free">무료</span>Grüneberg W, Mwanga R, Andrade M, Espinoza J (2009). Selection methods. Part 5: Breeding clonally propagated crops. In: Ceccarelli S 외 (편) Plant Breeding and Farmer Participation. FAO, pp 275–322. <a href="https://www.fao.org/docrep/pdf/012/i1070e/i1070e04.pdf">FAO PDF</a></span><span class="get">영양번식 작물 육종의 원리를 처음부터 설명하는 교과서 같은 장입니다. 고구마 육종을 이끈 연구자들이 썼고, "교배로 클론 번식을 한 번 끊어 변이를 만들고 그 안에서 고른다"는 핵심을 잡기에 가장 좋습니다.</span></div></li>
+   <li><div><span class="cite"><span class="tag free">무료</span>Katayama K 외(2017). Recent progress in sweetpotato breeding and cultivars for diverse applications in Japan. Breed Sci 67(1):3–14. <a href="https://doi.org/10.1270/jsbbs.16129">doi:10.1270/jsbbs.16129</a></span><span class="get">이 페이지의 접목, 16개 불화합군, 8년 일정의 원문입니다. 그림 2(육종 흐름도)에 단계별 포기 수와 반복 수가 나옵니다. 원문 순서를 따라가는 <a href="https://claude.ai/artifact/DKN6crsyQFVkVPRFoKWY4V">한국어 읽기 안내</a>를 옆에 두고 읽으세요.</span></div></li>
+   <li><div><span class="cite"><span class="tag paid">구독</span>Mwanga ROM 외(2017). Sweetpotato (<i>Ipomoea batatas</i> L.). In: Campos H, Caligari PDS (편) Genetic Improvement of Tropical Crops. Springer, pp 181–218. <a href="https://doi.org/10.1007/978-3-319-59819-2_6">doi:10.1007/978-3-319-59819-2_6</a></span><span class="get">고구마 육종의 어려움, 교배 전략, 유전자원을 한 장에 정리한 개관입니다. CGSpace(국제농업연구협의그룹 자료실)에서 원문을 찾을 수 있는지도 확인해 보세요.</span></div></li>
+   <li><div><span class="cite"><span class="tag free">무료</span>Mwanga ROM 외(2021). Breeding progress for vitamin A, iron and zinc biofortification, drought tolerance, and sweetpotato virus disease resistance in sweetpotato. Front Sustain Food Syst 5:616674. <a href="https://doi.org/10.3389/fsufs.2021.616674">doi:10.3389/fsufs.2021.616674</a></span><span class="get">가속 육종, NC Design II 교배, 두 집단 상반반복선발이 실제로 어떻게 돌아가는지 숫자와 함께 나옵니다.</span></div></li>
+   <li><div><span class="cite"><span class="tag free">무료</span>Andrade MI 외(2017). Release of orange-fleshed sweetpotato (<i>Ipomoea batatas</i> [L.] Lam.) cultivars in Mozambique through an accelerated breeding scheme. J Agric Sci 155(6):919–929. <a href="https://doi.org/10.1017/S002185961600099X">doi:10.1017/S002185961600099X</a></span><span class="get">가속 육종을 처음부터 끝까지 적용해 품종을 낸 사례 논문입니다. 연도별로 몇 개를 어디에 심었는지 따라가 보세요.</span></div></li>
+   <li><div><span class="cite"><span class="tag paid">구독</span>Grüneberg WJ 외(2015). Advances in sweetpotato breeding from 1992 to 2012. In: Low J 외 (편) Potato and Sweetpotato in Africa. CABI, pp 3–68. <a href="https://doi.org/10.1079/9781780644202.0003">doi:10.1079/9781780644202.0003</a></span><span class="get">20년간 세계 고구마 육종 방법이 어떻게 바뀌었는지 정리한 긴 장입니다. 1~5번을 읽은 뒤 지도처럼 쓰세요.</span></div></li>
+   <li><div><span class="cite"><span class="tag free">무료</span>Grüneberg WJ 외(2022). Heterosis and responses to selection in orange-fleshed sweetpotato improved using reciprocal recurrent selection. Front Plant Sci 13:793904. <a href="https://doi.org/10.3389/fpls.2022.793904">doi:10.3389/fpls.2022.793904</a></span><span class="get">집단 개량과 잡종강세 결과(수량 잡종강세 최대 43.5%)의 원문입니다.</span></div></li>
+   <li><div><span class="cite"><span class="tag paid">구독</span>Martin FW (1965). Incompatibility in the sweet potato. A review. Econ Bot 19(4):406–415. <a href="https://doi.org/10.1007/BF02904812">doi:10.1007/BF02904812</a></span><span class="get">불화합성에 대한 고전 리뷰입니다. 짝 맞추기가 왜 필요한지 원리부터 알고 싶을 때 읽으세요.</span></div></li>
+  </ol>
+  <h3 style="font-size:24px;margin:30px 0 6px">더 깊이 볼 자료</h3>
+  <ul class="more">
+   <li>Early generation clonal selection of sweetpotato (<i>Ipomoea batatas</i> (L.) Lam) using an accelerated breeding scheme (2024). Euphytica 220:19. <a href="https://doi.org/10.1007/s10681-023-03276-0">doi:10.1007/s10681-023-03276-0</a><span>가속 육종의 초기 클론 선발을 다룬 최근 논문. 저자 목록은 원문에서 확인하세요.</span></li>
+   <li>Okada Y 외(2017). Review of major sweetpotato pests in Japan, with information on resistance breeding programs. Breed Sci 67(1):73–82. <a href="https://doi.org/10.1270/jsbbs.16145">doi:10.1270/jsbbs.16145</a><span>병해충 저항성 검정 방법.</span></li>
+   <li>Yada B 외(2017). Breed Sci 67(2):140–150. <a href="https://doi.org/10.1270/jsbbs.16089">doi:10.1270/jsbbs.16089</a><span>유전력과 형질 상관의 실제 값.</span></li>
+   <li>Gemenet DC 외(2020). Sequencing depth and genotype quality: accuracy and breeding operation considerations for genomic selection applications in autopolyploid crops. Theor Appl Genet 133:3345–3363. <a href="https://doi.org/10.1007/s00122-020-03673-2">doi:10.1007/s00122-020-03673-2</a><span>6배체 고구마에서 유전체 선발을 쓸 때의 고려 사항.</span></li>
+   <li>고구마 품종별 개화성 및 화기특성(2009). 한국작물학회지. <a href="https://koreascience.kr/article/JAKO200912368299989.page">KoreaScience</a><span>국내 품종의 개화와 나팔꽃 접목 효과.</span></li>
+   <li>조기재배용 분질고구마 '진다미'(2024). 한국육종학회지 56(4):559. <a href="https://doi.org/10.9787/KJBS.2024.56.4.559">doi:10.9787/KJBS.2024.56.4.559</a><span>국내 품종 육성 논문의 형식.</span></li>
+   <li>개화성 고구마 신품종 '모닝퍼플'(2008). <a href="https://scholar.kyobobook.co.kr/article/detail/4010027156554">교보 스칼라</a><span>짧은 국내 육성 사례.</span></li>
+   <li>고구마 유전체 연구 현황 및 전망(2015). <a href="https://koreascience.or.kr/article/JAKO201505555187774.page">KoreaScience</a><span>국립농업과학원, 한국생명공학연구원, 국립식량과학원 연구진의 국내 리뷰.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band sec" id="words">
+ <div class="wrap">
+  <h2>육종 용어 사전</h2>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>용어</th><th>뜻</th><th>콩에서는</th></tr></thead>
+   <tbody>
+    <tr><td>실생</td><td data-l="뜻">교배 씨앗에서 자란 포기. 하나하나가 새 유전형</td><td data-l="콩에서는">F1~F2 개체</td></tr>
+    <tr><td>클론(영양계)</td><td data-l="뜻">한 포기에서 순으로 늘린, 유전자가 같은 무리</td><td data-l="콩에서는">고정계통과 비슷한 위치</td></tr>
+    <tr><td>계통</td><td data-l="뜻">선발되어 번호를 받은 클론</td><td data-l="콩에서는">계통</td></tr>
+    <tr><td>이형접합</td><td data-l="뜻">한 유전자 자리에 서로 다른 형태가 섞여 있는 상태</td><td data-l="콩에서는">세대 진전으로 줄여 나가는 것</td></tr>
+    <tr><td>6배체</td><td data-l="뜻">염색체가 여섯 벌(2n=6x=90)</td><td data-l="콩에서는">2배체(2n=40)</td></tr>
+    <tr><td>자가불화합성</td><td data-l="뜻">자기 꽃가루로는 씨가 맺히지 않는 성질</td><td data-l="콩에서는">없음(자가수분)</td></tr>
+    <tr><td>교잡불화합군</td><td data-l="뜻">서로 교배해도 씨가 맺히지 않는 품종 무리. 일본은 A~P 16군</td><td data-l="콩에서는">해당 없음</td></tr>
+    <tr><td>인공교배</td><td data-l="뜻">손으로 꽃가루를 옮겨 부모를 모두 아는 교배</td><td data-l="콩에서는">인공교배</td></tr>
+    <tr><td>집단교배</td><td data-l="뜻">여러 부모를 한곳에 모아 곤충이 수분. 엄마만 앎</td><td data-l="콩에서는">거의 안 씀</td></tr>
+    <tr><td>NC Design II</td><td data-l="뜻">수 부모 여러 개 × 암 부모 여러 개를 모두 짝짓는 교배 설계. 부모의 조합능력을 볼 수 있음</td><td data-l="콩에서는">같은 개념</td></tr>
+    <tr><td>유전력</td><td data-l="뜻">겉으로 보이는 차이 중 유전 때문인 몫. 높을수록 한 번 보고 골라도 맞음</td><td data-l="콩에서는">같은 개념</td></tr>
+    <tr><td>G×E</td><td data-l="뜻">유전자형과 환경의 상호작용. 장소·해에 따라 순위가 바뀌는 정도</td><td data-l="콩에서는">같은 개념</td></tr>
+    <tr><td>가속 육종(ABS)</td><td data-l="뜻">초기부터 여러 장소에서 시험해 기간을 약 4년으로 줄인 방식</td><td data-l="콩에서는">해당 없음</td></tr>
+    <tr><td>상반반복선발(RRS)</td><td data-l="뜻">두 부모 집단을 교배하고 자손 성적으로 부모를 다시 고르는 집단 개량</td><td data-l="콩에서는">옥수수 잡종 육종에서 쓰는 방식</td></tr>
+    <tr><td>무병묘</td><td data-l="뜻">생장점 배양 등으로 바이러스를 없앤 묘</td><td data-l="콩에서는">종자 소독과 비슷한 역할</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p>자료 확인일: 2026년 12월 8일. 일본 사례는 Katayama 외(2017) 본문, 아프리카 사례는 Mwanga 외(2021) 본문과 Andrade 외(2017) 초록, 잡종강세 수치는 Grüneberg 외(2022) 초록에서 옮겼습니다. 영어 논문 서지는 PubMed와 각 출판사 기록으로 확인했습니다.</p>
+  <p>"단계마다 무엇을 고르나" 표는 유전력과 재료량의 원리로 정리한 일반 흐름이고, 국내 기관의 실제 기준은 아닙니다.</p>
+ </div>
+</footer>
+
+<script>
+{
+ const card=(x,y,c,w=14,h=30)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${c}" stroke="#fff" stroke-width="1"/>`;
+ const cv=document.getElementById('cards');
+ if(cv){
+  const A=['#a32a5c','#e58a2e','#6b2f86','#3f8f3f','#f6b73c','#5b6fd6'];
+  const B=['#c8487f','#8e5a3a','#2b9aa0','#d9c27a','#7a3fb0','#e2563b'];
+  const soy1='#8fae3e',soy2='#c9a95a';
+  let h='';
+  const T=(x,y,t,a='start')=>`<text class="lb" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+  h+=T(10,22,'콩: 부모가 순수');
+  h+=card(14,32,soy1)+card(30,32,soy1)+T(56,54,'×')+card(74,32,soy2)+card(90,32,soy2);
+  h+=`<path d="M112 48h22" stroke="var(--ink)" stroke-width="2"/><path d="M128 42l6 6-6 6" stroke="var(--ink)" stroke-width="2" fill="none"/>`;
+  for(let i=0;i<3;i++){h+=card(146+i*44,32,soy1)+card(162+i*44,32,soy2)}
+  h+=T(280,54,'F1 모두 같음');
+  h+=`<path d="M10 84H410" stroke="var(--line)" stroke-width="2"/>`;
+  h+=T(10,112,'고구마: 한 자리에 카드 여섯 장');
+  A.forEach((c,i)=>h+=card(14+i*16,124,c));
+  h+=T(118,146,'×');
+  B.forEach((c,i)=>h+=card(134+i*16,124,c));
+  h+=T(240,146,'부모가 세 장씩 건넴');
+  const kids=[[0,2,4,1,3,5],[1,3,5,0,2,4],[0,1,5,2,3,4]];
+  kids.forEach((k,j)=>{const x=14+j*136,y=200;for(let i=0;i<3;i++)h+=card(x+i*16,y,A[k[i]]);for(let i=0;i<3;i++)h+=card(x+48+i*16,y,B[k[3+i]]);h+=T(x+48,y+52,`실생 ${j+1}`,'middle')});
+  h+=`<path d="M120 160L60 194M200 160V194M280 160L334 194" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+  h+=T(10,300,'한 자리에서만 최대 20 × 20 = 400가지');
+  h+=T(10,322,'(모든 카드가 다르다고 가정한 단순 계산)');
+  cv.innerHTML=h;
+ }
+ const dots=(id,cx,cy,c,n,seed)=>{const g=document.getElementById(id);if(!g)return;let s=seed,h='';const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<n;i++){const a=r()*Math.PI*2,d=Math.sqrt(r())*44;h+=`<ellipse cx="${(cx+Math.cos(a)*d).toFixed(1)}" cy="${(cy+Math.sin(a)*d).toFixed(1)}" rx="8" ry="5" fill="${c}" stroke="#fff" stroke-width="1"/>`}g.innerHTML=h};
+ dots('poolA',90,100,'#a32a5c',14,11);dots('poolB',330,100,'#e58a2e',14,29);
+ const hy=document.getElementById('hyb');
+ if(hy){let h='';for(let i=0;i<6;i++){h+=`<ellipse cx="${162+i*19}" cy="239" rx="8" ry="5" fill="${i%2?'#c8487f':'#f2a14a'}" stroke="#fff" stroke-width="1"/>`}hy.innerHTML=h}
+ const btn=document.getElementById('copyRefs'),out=document.getElementById('copied');
+ if(btn){btn.addEventListener('click',async()=>{
+  const items=[...document.querySelectorAll('#refs .cite, .more li')].map(el=>{const c=el.cloneNode(true);c.querySelectorAll('.tag,span').forEach(e=>{if(!e.classList.contains('cite'))e.remove()});c.querySelectorAll('a').forEach(a=>{if(!a.href.startsWith('https://doi.org/'))a.textContent=`${a.textContent} (${a.href})`});return c.textContent.replace(/\s+/g,' ').trim()});
+  try{await navigator.clipboard.writeText(items.join('\n'));out.textContent=`${items.length}개 항목을 복사했습니다.`}
+  catch(e){out.textContent='복사가 막혔습니다. 목록을 직접 선택해 복사해 주세요.'}
+ })}
+}
+</script>
+</body>
+</html>
